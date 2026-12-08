@@ -150,6 +150,92 @@ const recipes = [
       { title: 'Pancakes ausbacken', text: 'Eine Pfanne leicht ölen und kleine Portionen bei mittlerer Hitze auf beiden Seiten goldbraun backen.', symbol: '🥞' },
     ],
   },
+  {
+    id: 'rinderschmorbraten', title: 'Rinderschmorbraten mit Rotwein', symbol: '🥩',
+    description: 'Zart geschmorte Rinderschulter mit Kartoffeln, Möhren und Staudensellerie in Rotweinsauce.',
+    cover: '<img src="./assets/rinderschmorbraten/anrichten.jpg" alt="Rinderschmorbraten mit Kartoffeln, Möhren und Kartoffelpüree" width="406" height="720">',
+    sourceUrl: 'https://www.instagram.com/reel/DePcI7bJ781/',
+    video: './assets/rinderschmorbraten/rezeptvideo.mp4',
+    poster: './assets/rinderschmorbraten/anrichten.jpg',
+    finishedPhoto: './assets/rinderschmorbraten/anrichten.jpg',
+    ingredients: [
+      ['Braten für 4 Portionen', [
+        'Ca. 1,13 kg Rinderschulter (Chuck Roast)',
+        'Olivenöl zum Anbraten',
+        '1½ TL Salz, bei Bedarf mehr',
+        '½–1 TL schwarzer Pfeffer',
+      ]],
+      ['Schmorsud', [
+        '1 große gelbe Zwiebel (ca. 250 g)',
+        '5 Knoblauchzehen',
+        '2 EL Tomatenmark',
+        'Ca. 180 ml trockener Rotwein',
+        'Ca. 475–710 ml salzarme Rinderbrühe, nach Bedarf',
+        '½ TL getrockneter Thymian oder 5 frische Zweige',
+        '¼ TL getrockneter Rosmarin oder 1 kleiner frischer Zweig',
+        '1 Lorbeerblatt',
+        '2 TL Worcestersauce (optional)',
+      ]],
+      ['Gemüse', [
+        '600 g kleine gelbfleischige Kartoffeln (Yukon Gold)',
+        '350 g Möhren',
+        '120 g Staudensellerie (ca. 2 Stangen)',
+      ]],
+      ['Sauce und Servieren', [
+        '1–2 TL Rotweinessig nach Geschmack',
+        '1½ EL weiche ungesalzene Butter (zum optionalen Binden)',
+        '2 EL Weizenmehl (zum optionalen Binden)',
+        'Frische Petersilie (optional)',
+      ]],
+    ],
+    steps: [
+      {
+        title: 'Fleisch vorbereiten',
+        text: 'Den Ofen auf 150 °C vorheizen (300 °F im Original). Die Rinderschulter in große Stücke schneiden, trocken tupfen und rundum mit Salz und Pfeffer würzen.',
+        symbol: '🧂', photo: './assets/rinderschmorbraten/wuerzen.jpg', photoAlt: 'Rindfleischstücke werden auf einem Teller gewürzt',
+      },
+      {
+        title: 'Fleisch anbraten',
+        text: 'Olivenöl in einem ofenfesten Bräter bei mittelhoher Hitze erhitzen. Das Fleisch auf den breiten Seiten je 4–5 Minuten anbraten, ohne es zu bewegen. Die Kanten kurz mitbräunen. Das Fleisch auf einen Teller legen.',
+        symbol: '🥩', photo: './assets/rinderschmorbraten/anbraten.jpg', photoAlt: 'Rindfleischstücke im heißen Bräter',
+      },
+      {
+        title: 'Zwiebel, Knoblauch und Tomatenmark anschwitzen',
+        text: 'Die Zwiebel in Streifen schneiden und im selben Bräter bei mittlerer Hitze 12–15 Minuten goldbraun braten. Gehackten Knoblauch 1 Minute mitbraten. Das Tomatenmark einrühren und unter Rühren weitere 2 Minuten rösten.',
+        symbol: '🧅', photo: './assets/rinderschmorbraten/zwiebeln.jpg', photoAlt: 'Goldbraune Zwiebelstreifen im Bräter',
+      },
+      {
+        title: 'Mit Rotwein ablöschen',
+        text: 'Den Rotwein angießen und den Bratensatz vom Boden lösen. Den Wein 3–5 Minuten einkochen lassen, bis etwa die Hälfte übrig ist.',
+        seconds: 3 * 60, symbol: '🍷', photo: './assets/rinderschmorbraten/abloeschen.jpg', photoAlt: 'Rotwein wird zu den Zwiebeln in den Bräter gegossen',
+      },
+      {
+        title: 'Braten im Ofen schmoren',
+        text: 'Das Fleisch samt ausgetretenem Saft in den Bräter zurückgeben. Thymian, Rosmarin, Lorbeer und nach Wunsch Worcestersauce zugeben. So viel Brühe angießen, dass sie etwa bis zur Hälfte des Fleisches reicht. Leise aufkochen und zugedeckt 2 Stunden im Ofen schmoren.',
+        seconds: 2 * 60 * 60, symbol: '♨️', photo: './assets/rinderschmorbraten/schmoren.jpg', photoAlt: 'Rinderbrühe wird zum angebratenen Fleisch gegossen',
+      },
+      {
+        title: 'Gemüse mitgaren',
+        text: 'Kartoffeln in etwa 4–5 cm große Stücke schneiden. Möhren längs halbieren und mit dem Sellerie in etwa 5 cm lange Stücke schneiden. Das Gemüse ums Fleisch verteilen und möglichst mit Sud bedecken. Zugedeckt 60–90 Minuten weiterschmoren. Nach 60 Minuten prüfen, ob sich das Fleisch mit einer Gabel leicht zerteilen lässt. Bei Bedarf jeweils 30 Minuten länger garen. Bereits weiches Gemüse herausnehmen und am Ende wieder erwärmen.',
+        seconds: 60 * 60, symbol: '🥕', photo: './assets/rinderschmorbraten/gemuese.jpg', photoAlt: 'Möhren und Sellerie kommen zum Schmorbraten in den Bräter',
+      },
+      {
+        title: 'Schmorsud abschmecken',
+        text: 'Fleisch und Gemüse herausheben und locker abdecken. Lorbeerblatt und Kräuterzweige entfernen. Überschüssiges Fett abschöpfen. Den Sud mit 1 TL Rotweinessig, Salz und Pfeffer abschmecken. Bei Bedarf einen weiteren TL Essig zugeben.',
+        symbol: '🥄',
+      },
+      {
+        title: 'Sauce nach Wunsch binden',
+        text: 'Für eine dickere Sauce weiche Butter und Mehl glatt verkneten. Die Mischung nach und nach in den köchelnden Sud einrühren. 5–8 Minuten köcheln lassen, bis die Sauce leicht bindet. Noch einmal abschmecken.',
+        seconds: 5 * 60, symbol: '🥣',
+      },
+      {
+        title: 'Braten anrichten',
+        text: 'Das Fleisch mit dem Gemüse anrichten und mit Schmorsud oder gebundener Sauce übergießen. Nach Wunsch mit gehackter Petersilie bestreuen und wie im Video auf Kartoffelpüree servieren.',
+        symbol: '🍽️', photo: './assets/rinderschmorbraten/anrichten.jpg', photoAlt: 'Schmorbraten mit Kartoffeln und Möhren auf Kartoffelpüree',
+      },
+    ],
+  },
 ];
 let selectedRecipe = 0;
 const checked = new Set();
