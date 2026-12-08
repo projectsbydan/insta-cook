@@ -30,14 +30,15 @@ main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block
 
 .placeholder{display:grid;place-content:center;justify-items:center;gap:8px;padding:18px;border:1px dashed #81766a;border-radius:12px;background:#f3eee6;color:#302820;text-align:center;font-size:16px}
 .placeholder-symbol{font-size:clamp(34px,7vw,68px);line-height:1.15}
-.detail-art .placeholder,.cook-art .placeholder{width:100%;aspect-ratio:9/16}
+.detail-art .placeholder{width:100%;aspect-ratio:9/16}
 
 .list{list-style:none;padding:0;margin:0;width:100%}
 .list label{display:flex;align-items:center;gap:14px;min-height:52px;padding:6px 0;border-bottom:1px solid #ddd;cursor:pointer}
 .list input{accent-color:#000;width:23px;height:23px;flex:none;margin:0}
 .list input:checked + span{text-decoration:line-through}
 .cook{touch-action:pan-y pinch-zoom;min-height:min(65vh,700px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
-.cook p.instruction{font-size:clamp(23px,3.8vw,40px)}
+.cook h1{font-size:clamp(26px,4vw,46px)}
+.cook p.instruction{font-size:clamp(17px,2.4vw,24px);max-width:65ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px;width:100%}
 .actions .primary{flex:1}
 .toolbar,.timer{flex:none;background:#fff;border-top:2px solid #000}
@@ -63,7 +64,7 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
   :root{--page-gutter:48px}
   main{padding-block:48px}
   .recipe{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,5vw,88px)}
-  .detail-layout,.cook-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
+  .detail-layout,.cook-layout:has(.cook-art){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
   .detail-art,.cook-art{grid-column:2;grid-row:1}
   .ingredients,.cook-text{grid-column:1;grid-row:1;min-width:0}
   .cook{min-height:min(65vh,700px)}
@@ -102,7 +103,6 @@ const originalSteps = [
   { title: 'Honigbutter zubereiten', photo: './assets/ribeye-honigbutter/honigbutter.jpg', photoAlt: 'Butter und Kräuter in der Pfanne', text: 'Hitze reduzieren. Butter in der Pfanne schmelzen und den gehackten Knoblauch kurz anschwitzen. Honig, Sojasauce, Thymian und nach Wunsch Chili unterrühren. Mit Salz und Pfeffer abschmecken.' },
   { title: 'Anrichten', photo: './assets/ribeye-honigbutter/anrichten.jpg', photoAlt: 'Ribeye-Würfel mit Kartoffelpüree und Möhren', text: 'Ribeye-Würfel in der Honigbutter schwenken und Petersilie darüberstreuen. Mit Kartoffelpüree und den Möhren servieren.' },
 ];
-const stepSymbols = ['🥔', '🥕', '🥣', '🥩', '🧈', '🍽️'];
 function placeholder(label, symbol) {
   return `<div class="placeholder" role="img" aria-label="Platzhalterbild: ${label}">
     <span class="placeholder-symbol" aria-hidden="true">${symbol}</span>
@@ -291,11 +291,9 @@ function render(focus = true, direction = 1) {
     const hasTimer = timers.has(timerKey(recipe.id, step));
     app.innerHTML = `<article class="cook">
       <div class="cook-layout">
-      <div class="cook-art">
-        ${current.photo
-          ? `<img src="${current.photo}" alt="${current.photoAlt}" width="405" height="720">`
-          : placeholder(current.title, current.symbol || stepSymbols[step])}
-      </div>
+      ${current.photo ? `<div class="cook-art">
+        <img src="${current.photo}" alt="${current.photoAlt}" width="405" height="720">
+      </div>` : ''}
       <div class="cook-text stack">
         <header class="stack"><p>Schritt ${step + 1} von ${steps.length}</p><h1 tabindex="-1">${current.title}</h1></header>
         <p class="instruction">${current.text}</p>
