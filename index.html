@@ -22,7 +22,7 @@ h2{font-size:clamp(25px,3vw,34px)}
 main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block:max(30px,env(safe-area-inset-top)) max(30px,env(safe-area-inset-bottom));padding-inline:var(--page-gutter)}
 .stack{display:grid;justify-items:start;gap:22px}
 .recipe{display:grid;align-items:center;gap:28px;grid-template-columns:1fr 1fr;width:100%}
-.recipe img,.detail-art img,.detail-art video,.cook-art img,.finished-photo{
+.recipe img,.detail-art img,.detail-art video,.step-photos img,.finished-photo{
   display:block;width:100%;height:auto;border-radius:12px;background:#f3eee6
 }
 .detail-art video{aspect-ratio:9/16;object-fit:contain}
@@ -55,8 +55,14 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 [hidden]{display:none!important}
 @media(max-width:620px){:root{--page-gutter:16px}.recipe{grid-template-columns:1fr}button{padding-inline:16px}}
 
-.detail-layout,.cook-layout,.ingredient-groups{display:grid;gap:24px;min-width:0}
-.detail-layout,.cook-layout{width:100%}
+.detail-layout,.ingredient-groups{display:grid;gap:24px;min-width:0}
+.detail-layout{width:100%}
+.step-photos{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0;width:100%}
+.step-photos li{flex:0 1 clamp(92px,15vw,184px);min-width:0}
+.step-photos img{aspect-ratio:9/16;object-fit:contain}
+@media(max-width:620px){
+  .step-photos li{flex-basis:calc((100% - 24px) / 3)}
+}
 .ingredient-group h3{margin:0 0 8px}
 .detail-art{min-width:0}
 .ingredients h2{margin-bottom:20px}
@@ -64,9 +70,9 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
   :root{--page-gutter:48px}
   main{padding-block:48px}
   .recipe{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,5vw,88px)}
-  .detail-layout,.cook-layout:has(.cook-art){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
-  .detail-art,.cook-art{grid-column:2;grid-row:1}
-  .ingredients,.cook-text{grid-column:1;grid-row:1;min-width:0}
+  .detail-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
+  .detail-art{grid-column:2;grid-row:1}
+  .ingredients{grid-column:1;grid-row:1;min-width:0}
   .cook{min-height:min(65vh,700px)}
   .actions .primary{flex:0 1 auto}
 }
@@ -96,12 +102,64 @@ const originalIngredients = [
   ['Kartoffelpüree', ['6–7 gelbfleischige Kartoffeln', '3–4 EL ungesalzene Butter', '60 ml Sahne', 'Salz und Pfeffer']],
 ];
 const originalSteps = [
-  { title: 'Kartoffeln kochen', photo: './assets/ribeye-honigbutter/kartoffeln.jpg', photoAlt: 'Geschälte Kartoffeln auf dem Schneidebrett', text: 'Kartoffeln schälen, in gleich große Stücke schneiden und in Salzwasser weich kochen. Nach 20 Minuten mit einer Gabel prüfen.', seconds: 20 * 60 },
-  { title: 'Möhren dünsten', photo: './assets/ribeye-honigbutter/moehren.jpg', photoAlt: 'Ganze Möhren in der Pfanne', text: 'Möhren schälen und in Avocadoöl anschwitzen. Einen Schuss Wasser, Salz und Pfeffer dazugeben und zugedeckt garen, bis sie weich sind. Nach 12 Minuten prüfen.', seconds: 12 * 60 },
-  { title: 'Kartoffeln stampfen', photo: './assets/ribeye-honigbutter/kartoffelpueree.jpg', photoAlt: 'Kartoffelpüree in der Servierschüssel', text: 'Kartoffeln abgießen und mit Butter und Sahne stampfen. Mit Salz und Pfeffer abschmecken und warm halten.' },
-  { title: 'Ribeye anbraten', photo: './assets/ribeye-honigbutter/ribeye.jpg', photoAlt: 'Ribeye-Würfel in der heißen Pfanne', text: 'Ribeye trocken tupfen, würfeln und mit Salz, Pfeffer, Paprika-, Knoblauch- und Zwiebelpulver würzen. In einer heißen Pfanne mit Avocadoöl portionsweise rundum anbraten und herausnehmen.' },
-  { title: 'Honigbutter zubereiten', photo: './assets/ribeye-honigbutter/honigbutter.jpg', photoAlt: 'Butter und Kräuter in der Pfanne', text: 'Hitze reduzieren. Butter in der Pfanne schmelzen und den gehackten Knoblauch kurz anschwitzen. Honig, Sojasauce, Thymian und nach Wunsch Chili unterrühren. Mit Salz und Pfeffer abschmecken.' },
-  { title: 'Anrichten', photo: './assets/ribeye-honigbutter/anrichten.jpg', photoAlt: 'Ribeye-Würfel mit Kartoffelpüree und Möhren', text: 'Ribeye-Würfel in der Honigbutter schwenken und Petersilie darüberstreuen. Mit Kartoffelpüree und den Möhren servieren.' },
+  {
+    title: 'Kartoffeln kochen',
+    text: 'Kartoffeln schälen, in gleich große Stücke schneiden und in Salzwasser weich kochen. Nach 20 Minuten mit einer Gabel prüfen.',
+    seconds: 20 * 60,
+    photos: [
+      ['./assets/ribeye-honigbutter/video-11s.jpg', 'Geschälte Kartoffeln im Topf'],
+      ['./assets/ribeye-honigbutter/video-12s.jpg', 'Kartoffeln werden auf dem Brett geschnitten'],
+    ],
+  },
+  {
+    title: 'Möhren dünsten',
+    text: 'Möhren schälen und in Avocadoöl anschwitzen. Einen Schuss Wasser, Salz und Pfeffer dazugeben und zugedeckt garen, bis sie weich sind. Nach 12 Minuten prüfen.',
+    seconds: 12 * 60,
+    photos: [
+      ['./assets/ribeye-honigbutter/video-09s.jpg', 'Ein Bund Möhren mit Grün'],
+      ['./assets/ribeye-honigbutter/video-10s.jpg', 'Möhren und Schalen auf dem Schneidebrett'],
+      ['./assets/ribeye-honigbutter/video-23s.jpg', 'Geschälte Möhren in der Pfanne'],
+    ],
+  },
+  {
+    title: 'Kartoffeln stampfen',
+    text: 'Kartoffeln abgießen und mit Butter und Sahne stampfen. Mit Salz und Pfeffer abschmecken und warm halten.',
+    photos: [
+      ['./assets/ribeye-honigbutter/video-24s.jpg', 'Kartoffelpüree wird im Topf abgeschmeckt'],
+      ['./assets/ribeye-honigbutter/kartoffelpueree.jpg', 'Kartoffelpüree in der Servierschüssel'],
+    ],
+  },
+  {
+    title: 'Ribeye anbraten',
+    text: 'Ribeye trocken tupfen, würfeln und mit Salz, Pfeffer, Paprika-, Knoblauch- und Zwiebelpulver würzen. In einer heißen Pfanne mit Avocadoöl portionsweise rundum anbraten und herausnehmen.',
+    photos: [
+      ['./assets/ribeye-honigbutter/video-06s.jpg', 'Rohes Ribeye wird trocken getupft'],
+      ['./assets/ribeye-honigbutter/video-07s.jpg', 'Ribeye wird in Stücke geschnitten'],
+      ['./assets/ribeye-honigbutter/video-08s.jpg', 'Ribeye-Würfel in einer Schüssel'],
+      ['./assets/ribeye-honigbutter/video-14s.jpg', 'Ribeye-Würfel werden in die heiße Pfanne gelegt'],
+      ['./assets/ribeye-honigbutter/video-19s.jpg', 'Gebräunte Ribeye-Würfel auf einem Teller'],
+    ],
+  },
+  {
+    title: 'Honigbutter zubereiten',
+    text: 'Hitze reduzieren. Butter in der Pfanne schmelzen und den gehackten Knoblauch kurz anschwitzen. Honig, Sojasauce, Thymian und nach Wunsch Chili unterrühren. Mit Salz und Pfeffer abschmecken.',
+    photos: [
+      ['./assets/ribeye-honigbutter/video-15s.jpg', 'Butter schmilzt in der Pfanne'],
+      ['./assets/ribeye-honigbutter/video-16s.jpg', 'Honig wird in die Pfanne geträufelt'],
+      ['./assets/ribeye-honigbutter/video-17s.jpg', 'Gewürze und Kräuter kommen in die Butter'],
+      ['./assets/ribeye-honigbutter/video-18s.jpg', 'Die Honigbutter wird umgerührt'],
+    ],
+  },
+  {
+    title: 'Anrichten',
+    text: 'Ribeye-Würfel in der Honigbutter schwenken und Petersilie darüberstreuen. Mit Kartoffelpüree und den Möhren servieren.',
+    photos: [
+      ['./assets/ribeye-honigbutter/video-20s.jpg', 'Ribeye-Würfel kommen zurück in die Pfanne'],
+      ['./assets/ribeye-honigbutter/video-22s.jpg', 'Ribeye-Würfel werden in Honigbutter geschwenkt'],
+      ['./assets/ribeye-honigbutter/video-25s.jpg', 'Ribeye wird auf Kartoffelpüree angerichtet'],
+      ['./assets/ribeye-honigbutter/video-26s.jpg', 'Fertiges Gericht mit Möhren und Kartoffelpüree'],
+    ],
+  },
 ];
 function placeholder(label, symbol) {
   return `<div class="placeholder" role="img" aria-label="Platzhalterbild: ${label}">
@@ -162,37 +220,71 @@ const recipes = [
       {
         title: 'Fleisch vorbereiten',
         text: 'Den Ofen auf 150 °C vorheizen (300 °F im Original). Die Rinderschulter in große Stücke schneiden, trocken tupfen und rundum mit Salz und Pfeffer würzen.',
-        symbol: '🧂', photo: './assets/rinderschmorbraten/wuerzen.jpg', photoAlt: 'Rindfleischstücke werden auf einem Teller gewürzt',
+        symbol: '🧂',
+        photos: [
+          ['./assets/rinderschmorbraten/video-04s.jpg', 'Rohe Rindfleischstücke auf einem Teller'],
+          ['./assets/rinderschmorbraten/video-05s.jpg', 'Die Rindfleischstücke werden gewürzt'],
+        ],
       },
       {
         title: 'Fleisch anbraten',
         text: 'Olivenöl in einem ofenfesten Bräter bei mittelhoher Hitze erhitzen. Das Fleisch auf den breiten Seiten je 4–5 Minuten anbraten, ohne es zu bewegen. Die Kanten kurz mitbräunen. Das Fleisch auf einen Teller legen.',
-        symbol: '🥩', photo: './assets/rinderschmorbraten/anbraten.jpg', photoAlt: 'Rindfleischstücke im heißen Bräter',
+        symbol: '🥩',
+        photos: [
+          ['./assets/rinderschmorbraten/video-07s.jpg', 'Öl wird im Bräter verteilt'],
+          ['./assets/rinderschmorbraten/video-08s.jpg', 'Die ersten Fleischstücke werden in den Bräter gelegt'],
+          ['./assets/rinderschmorbraten/video-10s.jpg', 'Ein gebräuntes Fleischstück wird mit der Zange gewendet'],
+        ],
       },
       {
         title: 'Zwiebel, Knoblauch und Tomatenmark anschwitzen',
         text: 'Die Zwiebel in Streifen schneiden und im selben Bräter bei mittlerer Hitze 12–15 Minuten goldbraun braten. Gehackten Knoblauch 1 Minute mitbraten. Das Tomatenmark einrühren und unter Rühren weitere 2 Minuten rösten.',
-        symbol: '🧅', photo: './assets/rinderschmorbraten/zwiebeln.jpg', photoAlt: 'Goldbraune Zwiebelstreifen im Bräter',
+        symbol: '🧅',
+        photos: [
+          ['./assets/rinderschmorbraten/video-12s.jpg', 'Die Zwiebel wird geschnitten'],
+          ['./assets/rinderschmorbraten/video-18s.jpg', 'Zwiebelstreifen braten im Bräter'],
+          ['./assets/rinderschmorbraten/video-19s.jpg', 'Knoblauch kommt zu den Zwiebeln'],
+          ['./assets/rinderschmorbraten/video-20s.jpg', 'Tomatenmark wird untergerührt'],
+        ],
       },
       {
         title: 'Mit Rotwein ablöschen',
         text: 'Den Rotwein angießen und den Bratensatz vom Boden lösen. Den Wein 3–5 Minuten einkochen lassen, bis etwa die Hälfte übrig ist.',
-        seconds: 3 * 60, symbol: '🍷', photo: './assets/rinderschmorbraten/abloeschen.jpg', photoAlt: 'Rotwein wird zu den Zwiebeln in den Bräter gegossen',
+        seconds: 3 * 60, symbol: '🍷',
+        photos: [
+          ['./assets/rinderschmorbraten/video-21s.jpg', 'Rotwein wird in den Bräter gegossen'],
+          ['./assets/rinderschmorbraten/video-23s.jpg', 'Der Rotwein kocht mit den Zwiebeln ein'],
+        ],
       },
       {
         title: 'Braten im Ofen schmoren',
         text: 'Das Fleisch samt ausgetretenem Saft in den Bräter zurückgeben. Thymian, Rosmarin, Lorbeer und nach Wunsch Worcestersauce zugeben. So viel Brühe angießen, dass sie etwa bis zur Hälfte des Fleisches reicht. Leise aufkochen und zugedeckt 2 Stunden im Ofen schmoren.',
-        seconds: 2 * 60 * 60, symbol: '♨️', photo: './assets/rinderschmorbraten/schmoren.jpg', photoAlt: 'Rinderbrühe wird zum angebratenen Fleisch gegossen',
+        seconds: 2 * 60 * 60, symbol: '♨️',
+        photos: [
+          ['./assets/rinderschmorbraten/video-24s.jpg', 'Brühe wird zum Fleisch gegossen'],
+          ['./assets/rinderschmorbraten/video-25s.jpg', 'Kräuterzweige kommen in den Bräter'],
+          ['./assets/rinderschmorbraten/video-26s.jpg', 'Der Bräter wird in den Ofen geschoben'],
+        ],
       },
       {
         title: 'Gemüse mitgaren',
         text: 'Kartoffeln in etwa 4–5 cm große Stücke schneiden. Möhren längs halbieren und mit dem Sellerie in etwa 5 cm lange Stücke schneiden. Das Gemüse ums Fleisch verteilen und möglichst mit Sud bedecken. Zugedeckt 60–90 Minuten weiterschmoren. Nach 60 Minuten prüfen, ob sich das Fleisch mit einer Gabel leicht zerteilen lässt. Bei Bedarf jeweils 30 Minuten länger garen. Bereits weiches Gemüse herausnehmen und am Ende wieder erwärmen.',
-        seconds: 60 * 60, symbol: '🥕', photo: './assets/rinderschmorbraten/gemuese.jpg', photoAlt: 'Möhren und Sellerie kommen zum Schmorbraten in den Bräter',
+        seconds: 60 * 60, symbol: '🥕',
+        photos: [
+          ['./assets/rinderschmorbraten/video-13s.jpg', 'Staudensellerie wird geschnitten'],
+          ['./assets/rinderschmorbraten/video-14s.jpg', 'Möhren werden geschnitten'],
+          ['./assets/rinderschmorbraten/video-39s.jpg', 'Möhren und Sellerie kommen in den Bräter'],
+          ['./assets/rinderschmorbraten/video-40s.jpg', 'Kartoffeln liegen neben Möhren und Sellerie im Bräter'],
+          ['./assets/rinderschmorbraten/video-54s.jpg', 'Fleisch und Gemüse nach dem Schmoren'],
+        ],
       },
       {
         title: 'Schmorsud abschmecken',
         text: 'Fleisch und Gemüse herausheben und locker abdecken. Lorbeerblatt und Kräuterzweige entfernen. Überschüssiges Fett abschöpfen. Den Sud mit 1 TL Rotweinessig, Salz und Pfeffer abschmecken. Bei Bedarf einen weiteren TL Essig zugeben.',
         symbol: '🥄',
+        photos: [
+          ['./assets/rinderschmorbraten/video-55s.jpg', 'Fleisch und Gemüse werden mit einer Schaumkelle aus dem Sud gehoben'],
+        ],
       },
       {
         title: 'Sauce nach Wunsch binden',
@@ -202,7 +294,12 @@ const recipes = [
       {
         title: 'Braten anrichten',
         text: 'Das Fleisch mit dem Gemüse anrichten und mit Schmorsud oder gebundener Sauce übergießen. Nach Wunsch mit gehackter Petersilie bestreuen und wie im Video auf Kartoffelpüree servieren.',
-        symbol: '🍽️', photo: './assets/rinderschmorbraten/anrichten.jpg', photoAlt: 'Schmorbraten mit Kartoffeln und Möhren auf Kartoffelpüree',
+        symbol: '🍽️',
+        photos: [
+          ['./assets/rinderschmorbraten/video-58s.jpg', 'Schmorbraten wird auf Kartoffelpüree angerichtet'],
+          ['./assets/rinderschmorbraten/video-59s.jpg', 'Fleisch und Gemüse mit Sauce auf dem Teller'],
+          ['./assets/rinderschmorbraten/video-60s.jpg', 'Angerichteter Schmorbraten mit Gemüse und Kräutern'],
+        ],
       },
     ],
   },
@@ -259,15 +356,14 @@ function render(focus = true, direction = 1) {
   } else if (view === 'cook') {
     const current = steps[step];
     const hasTimer = timers.has(timerKey(recipe.id, step));
+    const photos = current.photos ?? (current.photo ? [[current.photo, current.photoAlt]] : []);
     app.innerHTML = `<article class="cook">
-      <div class="cook-layout">
-      ${current.photo ? `<div class="cook-art">
-        <img src="${current.photo}" alt="${current.photoAlt}" width="405" height="720">
-      </div>` : ''}
-      <div class="cook-text stack">
+      <div class="stack">
         <header class="stack"><p>Schritt ${step + 1} von ${steps.length}</p><h1 tabindex="-1">${current.title}</h1></header>
         <p class="instruction">${current.text}</p>
-      </div>
+        ${photos.length ? `<ol class="step-photos" role="list" aria-label="Bilder zum Kochschritt">
+          ${photos.map(([src, alt]) => `<li><img src="${src}" alt="${alt}" width="360" height="640"></li>`).join('')}
+        </ol>` : ''}
       </div>
       <div class="actions">
         ${current.seconds ? `<button id="start" type="button">${timerButtonLabel(current, hasTimer)}</button>` : ''}
