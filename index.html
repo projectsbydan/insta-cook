@@ -528,6 +528,83 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'japanischer-kartoffelsalat',
+    title: 'Japanischer Kartoffelsalat mit Ei und Speck',
+    description: 'Cremiger Kartoffelsalat mit Ei, knusprigem Speck und Gurke in einem Joghurt-Dijon-Dressing für drei Portionen.',
+    symbol: '🥔',
+    cover: '<img src="./assets/japanischer-kartoffelsalat/video-22s.jpg" alt="Japanischer Kartoffelsalat mit Ei und Schnittlauch in einer weißen Schüssel" width="720" height="1280">',
+    sourceUrl: 'https://www.instagram.com/reel/DfxSMIst9Fr/',
+    video: './assets/japanischer-kartoffelsalat/rezeptvideo.mp4',
+    poster: './assets/japanischer-kartoffelsalat/video-22s.jpg',
+    highlights: [
+      ['./assets/japanischer-kartoffelsalat/video-11s.jpg', 'Milch wird zum Dressing gegossen'],
+      ['./assets/japanischer-kartoffelsalat/video-16s.jpg', 'Speckwürfel kommen zu Kartoffeln, Eiern und Gurkenscheiben'],
+      ['./assets/japanischer-kartoffelsalat/video-18s.jpg', 'Kartoffeln und Eier werden im Dressing grob zerdrückt'],
+      ['./assets/japanischer-kartoffelsalat/video-20s.jpg', 'Schnittlauchröllchen werden über den Salat gestreut'],
+      ['./assets/japanischer-kartoffelsalat/video-22s.jpg', 'Der fertige Kartoffelsalat mit Schnittlauch und halbiertem Ei'],
+    ],
+    ingredients: [
+      ['Dressing', [
+        '80 g griechischer Joghurt (0 % Fett)',
+        '80 g leichte Mayonnaise oder japanische Kewpie-Mayonnaise',
+        '2 TL Dijon-Senf',
+        'Frisch gemahlener schwarzer Pfeffer',
+        '50–80 ml fettarme Milch',
+        '2 EL Apfelessig',
+        '1 TL Dashi-Würzpulver oder Mononatriumglutamat (optional)',
+      ]],
+      ['Salat', [
+        '4 gekochte Eier',
+        '260 g gekochte Kartoffeln',
+        '200 g gewürfelter Speck',
+        '2 Mini-Gurken',
+        'Gewürfelte Möhre (optional)',
+        'Schnittlauch zum Garnieren',
+      ]],
+    ],
+    steps: [
+      {
+        title: 'Speck braten und Gemüse vorbereiten',
+        text: 'Den gewürfelten Speck ohne zusätzliches Öl in einer Pfanne knusprig braten. Die Mini-Gurken in dünne Scheiben schneiden. Nach Wunsch Möhre fein würfeln. Die gekochten Eier pellen und ein Ei zum Garnieren beiseitelegen.',
+        symbol: '🔪',
+      },
+      {
+        title: 'Dressing anrühren',
+        text: 'Joghurt, Mayonnaise und Dijon-Senf verrühren. Apfelessig, frisch gemahlenen Pfeffer und nach Wunsch Dashi-Würzpulver oder Mononatriumglutamat dazugeben. Erst 50 ml Milch einrühren und bei Bedarf bis zu 30 ml mehr zugeben, bis das Dressing cremig ist.',
+        symbol: '🥣',
+        photos: [
+          ['./assets/japanischer-kartoffelsalat/video-8s.jpg', 'Ein Klecks Joghurt kommt in die Schüssel'],
+          ['./assets/japanischer-kartoffelsalat/video-9s.jpg', 'Senf wird mit zwei Löffeln in die Schüssel gegeben'],
+          ['./assets/japanischer-kartoffelsalat/video-11s.jpg', 'Milch wird zum Dressing gegossen'],
+          ['./assets/japanischer-kartoffelsalat/video-13s.jpg', 'Das Dressing wird cremig gerührt'],
+        ],
+      },
+      {
+        title: 'Kartoffelsalat vermengen',
+        text: 'Gekochte Kartoffeln, drei gekochte Eier, Gurkenscheiben und knusprigen Speck zum Dressing geben. Nach Wunsch die Möhrenwürfel hinzufügen. Kartoffeln und Eier mit einem Löffel grob zerdrücken und alles vermengen, bis noch Stücke zu sehen sind.',
+        symbol: '🥄',
+        photos: [
+          ['./assets/japanischer-kartoffelsalat/video-14s.jpg', 'Gekochte Eier kommen in die Schüssel mit dem Dressing'],
+          ['./assets/japanischer-kartoffelsalat/video-15s.jpg', 'Gekochte Kartoffeln kommen zu den Eiern'],
+          ['./assets/japanischer-kartoffelsalat/video-16s.jpg', 'Speckwürfel kommen zu Kartoffeln, Eiern und Gurkenscheiben'],
+          ['./assets/japanischer-kartoffelsalat/video-17s.jpg', 'Ein gekochtes Ei wird mit dem Löffel zerteilt'],
+          ['./assets/japanischer-kartoffelsalat/video-18s.jpg', 'Kartoffeln und Eier werden im Dressing grob zerdrückt'],
+          ['./assets/japanischer-kartoffelsalat/video-19s.jpg', 'Der Salat wird mit dem Löffel vermengt'],
+        ],
+      },
+      {
+        title: 'Salat garnieren',
+        text: 'Schnittlauch in feine Röllchen schneiden und über den Salat streuen. Das übrige gekochte Ei halbieren und daraufsetzen.',
+        symbol: '🍽️',
+        photos: [
+          ['./assets/japanischer-kartoffelsalat/video-20s.jpg', 'Schnittlauchröllchen werden über den Salat gestreut'],
+          ['./assets/japanischer-kartoffelsalat/video-21s.jpg', 'Zwei Eihälften werden auf den Salat gesetzt'],
+          ['./assets/japanischer-kartoffelsalat/video-22s.jpg', 'Der fertige Kartoffelsalat mit Schnittlauch und halbiertem Ei'],
+        ],
+      },
+    ],
+  },
 ];
 let selectedRecipe = 0;
 const checked = new Set();
