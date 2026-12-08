@@ -54,6 +54,7 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 @media(max-width:620px){main,.toolbar .actions,.timer-inner{width:calc(100% - 32px)}.recipe{grid-template-columns:1fr}button{padding-inline:16px}}
 
 .detail-layout,.cook-layout,.ingredient-groups{display:grid;gap:24px;min-width:0}
+.detail-layout,.cook-layout{width:100%}
 .ingredient-group h3{margin:0 0 8px}
 .detail-art{min-width:0}
 .ingredients h2{margin-bottom:20px}
@@ -62,16 +63,11 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
   main,.toolbar .actions,.timer-inner{width:calc(100% - 96px)}
   main{padding-block:48px}
   .recipe{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,5vw,88px)}
-  .detail-layout,.cook-layout{width:100%;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
-  .detail-art{grid-column:2;grid-row:1}
-  .ingredients{grid-column:1;grid-row:1;min-width:0}
+  .detail-layout,.cook-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
+  .detail-art,.cook-art{grid-column:2;grid-row:1}
+  .ingredients,.cook-text{grid-column:1;grid-row:1;min-width:0}
   .cook{min-height:min(65vh,700px)}
-  .cook-art{padding-top:12px}
   .actions .primary{flex:0 1 auto}
-}
-@media(max-width:999px){
-  .detail-layout,.cook-layout{width:100%}
-  .cook-art{grid-row:2}
 }
 .recipe-list{width:100%;display:grid;gap:24px}
 .recipe-list .recipe{padding:0 0 24px;border-bottom:1px solid #ddd;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px}
@@ -204,15 +200,15 @@ function render(focus = true, direction = 1) {
   } else if (view === 'cook') {
     const current = steps[step];
     app.innerHTML = `<article class="cook">
-      <header class="stack"><p>Schritt ${step + 1} von ${steps.length}</p><h1 tabindex="-1">${current.title}</h1></header>
       <div class="cook-layout">
-      <div class="stack">
-        <p class="instruction">${current.text}</p>
-      </div>
       <div class="cook-art">
         ${current.photo
           ? `<img src="${current.photo}" alt="${current.photoAlt}" width="405" height="720">`
           : placeholder(current.title, current.symbol || stepSymbols[step])}
+      </div>
+      <div class="cook-text stack">
+        <header class="stack"><p>Schritt ${step + 1} von ${steps.length}</p><h1 tabindex="-1">${current.title}</h1></header>
+        <p class="instruction">${current.text}</p>
       </div>
       </div>
       <div class="actions">
