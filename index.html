@@ -18,14 +18,15 @@ h1,h2,p{margin:0}
 h1,h2{line-height:1.08;letter-spacing:-.04em}
 h1{font-size:clamp(38px,6.6vw,72px);overflow-wrap:anywhere}
 h2{font-size:clamp(25px,3vw,34px)}
-.toolbar .actions,.timer-inner{width:calc(100% - 2 * var(--page-gutter));margin-inline:auto}
+.toolbar .actions{width:calc(100% - 2 * var(--page-gutter));margin-inline:auto}
 main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block:max(30px,env(safe-area-inset-top)) max(30px,env(safe-area-inset-bottom));padding-inline:var(--page-gutter)}
 .stack{display:grid;justify-items:start;gap:22px}
 .recipe{display:grid;align-items:center;gap:28px;grid-template-columns:1fr 1fr;width:100%}
-.recipe img,.detail-art img,.detail-art video,.cook-art img{
+.recipe img,.detail-art img,.detail-art video,.cook-art img,.finished-photo{
   display:block;width:100%;height:auto;border-radius:12px;background:#f3eee6
 }
 .detail-art video{aspect-ratio:9/16;object-fit:contain}
+.finished-photo{max-width:480px}
 
 .placeholder{display:grid;place-content:center;justify-items:center;gap:8px;padding:18px;border:1px dashed #81766a;border-radius:12px;background:#f3eee6;color:#302820;text-align:center;font-size:16px}
 .placeholder-symbol{font-size:clamp(34px,7vw,68px);line-height:1.15}
@@ -39,15 +40,15 @@ main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block
 .cook p.instruction{font-size:clamp(23px,3.8vw,40px)}
 .actions{display:flex;flex-wrap:wrap;gap:12px;width:100%}
 .actions .primary{flex:1}
-.toolbar,.timer{flex:none;background:#fff;border-top:2px solid #000;padding:8px 0}
-.toolbar{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.toolbar,.timer{flex:none;background:#fff;border-top:2px solid #000}
+.toolbar{padding:8px 0 max(8px,env(safe-area-inset-bottom))}
 .timer{max-height:35vh;max-height:35dvh;overflow:auto;overscroll-behavior:contain}
-.timer:last-child{padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.timer-inner:last-child{padding-bottom:max(8px,env(safe-area-inset-bottom))}
 body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 .toolbar button,.timer button{min-height:44px;padding:6px 12px;font-size:clamp(15px,2.1vw,19px)}
-.timer-inner{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:clamp(15px,2.1vw,19px)}
-.timer-inner + .timer-inner{border-top:1px solid #ddd;margin-top:8px;padding-top:8px}
-.timer-inner.is-overdue{background:#ffdfdc;box-shadow:0 0 0 4px #ffdfdc;border-radius:6px}
+.timer-inner{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:8px var(--page-gutter);font-size:clamp(15px,2.1vw,19px)}
+.timer-inner + .timer-inner{border-top:1px solid #ddd}
+.timer-inner.is-overdue{background:#ffdfdc}
 .timer output{font-variant-numeric:tabular-nums;font-weight:750;margin-right:auto}
 .timer-controls{display:flex;flex-wrap:wrap;gap:8px}
 [hidden]{display:none!important}
@@ -58,7 +59,6 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 .ingredient-group h3{margin:0 0 8px}
 .detail-art{min-width:0}
 .ingredients h2{margin-bottom:20px}
-.ingredients > p{margin-top:20px}
 @media(min-width:1000px){
   :root{--page-gutter:48px}
   main{padding-block:48px}
@@ -71,7 +71,7 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 }
 .recipe-list{width:100%;display:grid;gap:24px}
 .recipe-list .recipe{padding:0 0 24px;border-bottom:1px solid #ddd;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px}
-.recipe-list .recipe > :first-child{width:100%;height:clamp(112px,12vw,144px)}
+.recipe-list .recipe > :first-child{width:100%;height:clamp(144px,16vw,200px)}
 .recipe-list .recipe img{object-fit:cover;object-position:center 60%}
 .recipe-list .placeholder{padding:10px}
 .recipe-list .placeholder-symbol{font-size:clamp(32px,5vw,52px)}
@@ -102,7 +102,6 @@ const originalSteps = [
   { title: 'Honigbutter zubereiten', photo: './assets/ribeye-honigbutter/honigbutter.jpg', photoAlt: 'Butter und Kräuter in der Pfanne', text: 'Hitze reduzieren. Butter in der Pfanne schmelzen und den gehackten Knoblauch kurz anschwitzen. Honig, Sojasauce, Thymian und nach Wunsch Chili unterrühren. Mit Salz und Pfeffer abschmecken.' },
   { title: 'Anrichten', photo: './assets/ribeye-honigbutter/anrichten.jpg', photoAlt: 'Ribeye-Würfel mit Kartoffelpüree und Möhren', text: 'Ribeye-Würfel in der Honigbutter schwenken und Petersilie darüberstreuen. Mit Kartoffelpüree und den Möhren servieren.' },
 ];
-const reelLink = `<a href="${reelUrl}" target="_blank" rel="noopener noreferrer">Video auf Instagram ansehen</a>`;
 const stepSymbols = ['🥔', '🥕', '🥣', '🥩', '🧈', '🍽️'];
 function placeholder(label, symbol) {
   return `<div class="placeholder" role="img" aria-label="Platzhalterbild: ${label}">
@@ -113,15 +112,16 @@ function placeholder(label, symbol) {
 const cover = `<img src="./assets/ribeye-honigbutter/titelbild.jpg" alt="${originalTitle}" width="360" height="640">`;
 const recipes = [
   {
-    title: originalTitle, summary: '2 Portionen',
+    id: 'ribeye-honigbutter', title: originalTitle,
     description: 'Scharf angebratene Ribeye-Würfel in würziger Honigbutter, serviert mit cremigem Kartoffelpüree und zarten Möhren.',
     ingredients: originalIngredients, steps: originalSteps, cover,
-    hasReel: true, video: "./assets/ribeye-honigbutter/rezeptvideo.mp4",
+    sourceUrl: reelUrl, video: "./assets/ribeye-honigbutter/rezeptvideo.mp4",
     poster: "./assets/ribeye-honigbutter/titelbild.jpg",
+    finishedPhoto: "./assets/ribeye-honigbutter/anrichten.jpg",
   },
 
   {
-    title: 'Zitronen-Orzo mit Spinat', summary: '2 Portionen · 20 Min.', symbol: '🍋',
+    id: 'zitronen-orzo', title: 'Zitronen-Orzo mit Spinat', symbol: '🍋',
     description: 'Orzo mit Babyspinat, frischer Zitrone und geriebenem Parmesan.',
     ingredients: [['Orzo', ['180 g Orzo', '100 g Babyspinat', '1 Bio-Zitrone', '40 g Parmesan', '1 EL Olivenöl', 'Salz und Pfeffer']]],
     steps: [
@@ -131,7 +131,7 @@ const recipes = [
     ],
   },
   {
-    title: 'Ofen-Süßkartoffeln mit Kräuterquark', summary: '2 Portionen · 35 Min.', symbol: '🍠',
+    id: 'ofen-suesskartoffeln', title: 'Ofen-Süßkartoffeln mit Kräuterquark', symbol: '🍠',
     description: 'Würzige Süßkartoffelspalten aus dem Ofen mit Petersilienquark.',
     ingredients: [['Süßkartoffeln', ['2 Süßkartoffeln (ca. 500 g)', '1 EL Olivenöl', '½ TL Paprikapulver', 'Salz']], ['Kräuterquark', ['250 g Quark', '2 EL Wasser', '2 EL gehackte Petersilie', 'Salz und Pfeffer']]],
     steps: [
@@ -141,7 +141,7 @@ const recipes = [
     ],
   },
   {
-    title: 'Bananen-Hafer-Pancakes', summary: '2 Portionen · 20 Min.', symbol: '🥞',
+    id: 'bananen-hafer-pancakes', title: 'Bananen-Hafer-Pancakes', symbol: '🥞',
     description: 'Kleine Pancakes aus reifer Banane, Haferflocken und Eiern.',
     ingredients: [['Teig', ['1 reife Banane', '2 Eier', '80 g Haferflocken', '60 ml Milch', '1 TL Backpulver', '1 TL neutrales Öl zum Braten']]],
     steps: [
@@ -157,14 +157,16 @@ const app = document.querySelector('#app');
 const timer = document.querySelector('#timer');
 const toolbar = document.querySelector('#toolbar');
 const timers = new Map();
+const timerStorageKey = 'instacook.timers.v1';
 let nextTimerId = 1;
+let timerAudio;
 let view = 'library';
 let step = 0;
 let swipeStart = null;
 
 function render(focus = true, direction = 1) {
   const recipe = recipes[selectedRecipe];
-  const {title: recipeTitle, summary, ingredients, steps} = recipe;
+  const {title: recipeTitle, ingredients, steps} = recipe;
   const recipeCover = recipe.cover || placeholder(recipeTitle, recipe.symbol);
   document.body.dataset.view = view;
   if (view === 'library') {
@@ -174,14 +176,13 @@ function render(focus = true, direction = 1) {
           ${item.cover || placeholder(item.title, item.symbol)}
           <div class="stack">
             <h2>${item.title}</h2>
-            <p>${item.description}${item.hasReel ? '' : ' · Beispielrezept'}</p>
+            <p>${item.description}${item.sourceUrl ? '' : ' · Beispielrezept'}</p>
             <button class="primary" data-view="detail" data-recipe="${index}" aria-label="Rezept öffnen: ${item.title}">Rezept öffnen</button>
           </div>
         </article>`).join('')}
       </div></div>`;
   } else if (view === 'detail') {
     app.innerHTML = `<div class="stack"><h1 tabindex="-1">${recipeTitle}</h1>
-      <p>${summary}</p>
       <div class="actions"><button data-view="library">Rezeptbuch</button><button class="primary" data-view="cook">Kochen starten</button></div>
       <div class="detail-layout">
       <section class="ingredients" aria-labelledby="ingredients-title">
@@ -193,16 +194,15 @@ function render(focus = true, direction = 1) {
           return `<li><label><input type="checkbox" data-ingredient="${key}" ${checked.has(key) ? 'checked' : ''}><span>${name}</span></label></li>`;
         }).join('')}</ul></section>`).join('')}
       </div>
-      <p>Die Timer sind Richtwerte für die Zubereitung.</p>
       </section>
       <div class="detail-art">${recipe.video
         ? `<video controls playsinline preload="none" src="${recipe.video}" poster="${recipe.poster}" aria-label="Rezeptvideo: ${recipeTitle}"></video>`
         : recipeCover}</div>
       </div>
-      ${recipe.hasReel ? reelLink : ''}
       </div>`;
   } else if (view === 'cook') {
     const current = steps[step];
+    const hasTimer = timers.has(timerKey(recipe.id, step));
     app.innerHTML = `<article class="cook">
       <div class="cook-layout">
       <div class="cook-art">
@@ -216,13 +216,16 @@ function render(focus = true, direction = 1) {
       </div>
       </div>
       <div class="actions">
-        ${current.seconds ? `<button id="start" type="button">${current.seconds < 60 ? `${current.seconds} Sek.` : `${current.seconds / 60} Min.`} Timer starten</button>` : ''}
+        ${current.seconds ? `<button id="start" type="button">${timerButtonLabel(current, hasTimer)}</button>` : ''}
+        <button data-view="library">Rezeptbuch</button>
         ${step ? '<button id="previous">Zurück</button>' : '<button data-view="detail">Zutaten</button>'}
         <button id="next" class="primary">${step + 1 === steps.length ? 'Fertig' : 'Weiter'}</button>
       </div>
     </article>`;
   } else {
-    app.innerHTML = `<div class="stack"><h1 tabindex="-1">Fertig gekocht!</h1><div class="actions"><button class="primary" data-view="library">Zum Rezeptbuch</button></div></div>`;
+    app.innerHTML = `<div class="stack"><h1 tabindex="-1">Fertig gekocht!</h1>
+      ${recipe.finishedPhoto ? `<img class="finished-photo" src="${recipe.finishedPhoto}" alt="Fertiges Gericht: ${recipeTitle}">` : ''}
+      <div class="actions"><button class="primary" data-view="library">Zum Rezeptbuch</button></div></div>`;
   }
   const actions = app.querySelector('.actions');
   toolbar.replaceChildren();
@@ -240,30 +243,122 @@ function render(focus = true, direction = 1) {
   }
 }
 
-function addTimer(current) {
-  const id = nextTimerId++;
-  const remaining = current.seconds * 1000;
+function timerKey(recipeId, stepIndex) {
+  return `${recipeId}:${stepIndex}`;
+}
+
+function timerButtonLabel(current, hasTimer) {
+  if (hasTimer) return 'Timer zurücksetzen';
+  const duration = current.seconds < 60 ? `${current.seconds} Sek.` : `${current.seconds / 60} Min.`;
+  return `${duration} Timer starten`;
+}
+
+function updateTimerButton() {
+  const button = toolbar.querySelector('#start');
+  if (button) {
+    const recipe = recipes[selectedRecipe];
+    button.textContent = timerButtonLabel(recipe.steps[step], timers.has(timerKey(recipe.id, step)));
+  }
+}
+
+function saveTimers() {
+  const entries = Array.from(timers, ([key, {id, remaining, end, alerted}]) => ({
+    key, id, remaining, end, alerted,
+  }));
+  try {
+    localStorage.setItem(timerStorageKey, JSON.stringify(entries));
+  } catch {
+    // Timers still work in memory when the browser blocks storage.
+  }
+}
+
+function restoreTimers() {
+  let entries;
+  try {
+    entries = JSON.parse(localStorage.getItem(timerStorageKey));
+  } catch {
+    return;
+  }
+  if (!Array.isArray(entries)) return;
+  for (const saved of entries) {
+    if (typeof saved?.key !== 'string' || timers.has(saved.key)) continue;
+    const [recipeId, stepIndex] = saved.key.split(':');
+    const current = recipes.find(recipe => recipe.id === recipeId)?.steps[stepIndex];
+    if (!current?.seconds || !Number.isSafeInteger(saved.id) || saved.id < 1 ||
+        !Number.isFinite(saved.remaining) || (saved.end !== null && !Number.isFinite(saved.end))) continue;
+    mountTimer(saved.key, saved.id, current.title, saved.remaining, saved.end, saved.alerted === true);
+    nextTimerId = Math.max(nextTimerId, saved.id + 1);
+  }
+  updateTimers();
+}
+
+function mountTimer(key, id, title, remaining, end, alerted) {
   const row = document.createElement('div');
   row.className = 'timer-inner';
   row.innerHTML = `<strong role="status"></strong>
     <output aria-label="Verbleibende Zeit" aria-live="off"></output>
     <div class="timer-controls">
-      <button data-timer="${id}" data-action="pause">Pause</button>
-      <button data-timer="${id}" data-action="clear">Beenden</button>
+      <button data-timer="${key}" data-action="pause">Pause</button>
+      <button data-timer="${key}" data-action="clear">Beenden</button>
     </div>`;
   const entry = {
-    id, title: current.title, remaining, end: Date.now() + remaining, row,
+    id, title, remaining, end, alerted, row,
     label: row.querySelector('strong'),
     clock: row.querySelector('output'),
     pause: row.querySelector('[data-action="pause"]'),
   };
   row.setAttribute('role', 'group');
-  row.setAttribute('aria-label', `Timer ${id}: ${current.title}`);
-  timers.set(id, entry);
-  updateTimer(entry, Date.now());
+  row.setAttribute('aria-label', `Timer ${id}: ${title}`);
+  timers.set(key, entry);
   timer.hidden = false;
   timer.append(row);
+  return entry;
+}
+
+function startTimer() {
+  const recipe = recipes[selectedRecipe];
+  const current = recipe.steps[step];
+  const key = timerKey(recipe.id, step);
+  const existing = timers.get(key);
+  if (existing && !window.confirm(`Timer „${current.title}“ zurücksetzen?`)) return;
+
+  const now = Date.now();
+  const remaining = current.seconds * 1000;
+  const entry = existing || mountTimer(key, nextTimerId++, current.title, remaining, now + remaining, false);
+  entry.remaining = remaining;
+  entry.end = now + remaining;
+  entry.alerted = false;
+  unlockTimerAudio();
+  updateTimer(entry, now);
+  saveTimers();
+  updateTimerButton();
   entry.pause.focus();
+}
+
+function unlockTimerAudio() {
+  const AudioContext = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContext) return;
+  timerAudio ||= new AudioContext();
+  if (timerAudio.state !== 'running') timerAudio.resume().then(updateTimers).catch(() => {});
+}
+
+function playTimerSound() {
+  if (timerAudio?.state !== 'running') return false;
+  const start = timerAudio.currentTime;
+  for (const [offset, frequency] of [[0, 660], [0.23, 880], [0.46, 1047]]) {
+    const note = timerAudio.createOscillator();
+    const volume = timerAudio.createGain();
+    const onset = start + offset;
+    note.frequency.value = frequency;
+    volume.gain.setValueAtTime(0.001, onset);
+    volume.gain.exponentialRampToValueAtTime(0.16, onset + 0.02);
+    volume.gain.exponentialRampToValueAtTime(0.001, onset + 0.19);
+    note.connect(volume);
+    volume.connect(timerAudio.destination);
+    note.start(onset);
+    note.stop(onset + 0.2);
+  }
+  return true;
 }
 
 function updateTimer(entry, now) {
@@ -287,14 +382,68 @@ function updateTimer(entry, now) {
 
 function updateTimers() {
   const now = Date.now();
-  for (const entry of timers.values()) updateTimer(entry, now);
+  const ringing = [];
+  for (const entry of timers.values()) {
+    updateTimer(entry, now);
+    if (entry.remaining <= 0 && !entry.alerted) ringing.push(entry);
+  }
+  if (ringing.length && playTimerSound()) {
+    for (const entry of ringing) entry.alerted = true;
+    saveTimers();
+  }
+}
+
+function readRoute(focus = false) {
+  const oldView = view;
+  const oldStep = step;
+  const match = /^#(rezept|kochen|fertig)\/([a-z0-9-]+)(?:\/([1-9]\d*))?$/.exec(location.hash);
+  const recipeIndex = match ? recipes.findIndex(recipe => recipe.id === match[2]) : -1;
+  view = 'library';
+  selectedRecipe = 0;
+  step = 0;
+  if (recipeIndex !== -1) {
+    const [, route, , stepNumber] = match;
+    const requestedStep = Number(stepNumber) - 1;
+    if (route === 'kochen' && requestedStep >= 0 && requestedStep < recipes[recipeIndex].steps.length) {
+      view = 'cook';
+      step = requestedStep;
+    } else if (route === 'rezept' && !stepNumber) {
+      view = 'detail';
+    } else if (route === 'fertig' && !stepNumber) {
+      view = 'done';
+    }
+    if (view !== 'library') selectedRecipe = recipeIndex;
+  }
+  const goingBack = view === 'library' || (view === 'detail' && oldView === 'cook') ||
+    (view === 'cook' && (oldView === 'done' || (oldView === 'cook' && step < oldStep)));
+  render(focus, goingBack ? -1 : 1);
+}
+
+function navigate(nextView, recipeIndex = selectedRecipe, nextStep = 0) {
+  const id = recipes[recipeIndex].id;
+  const routes = {
+    library: '#rezeptbuch',
+    detail: `#rezept/${id}`,
+    cook: `#kochen/${id}/${nextStep + 1}`,
+    done: `#fertig/${id}`,
+  };
+  const hash = routes[nextView];
+  if (location.hash === hash) return;
+  location.hash = hash;
 }
 
 function moveStep(direction) {
   const next = step + direction;
   if (next < 0 || next >= recipes[selectedRecipe].steps.length) return;
-  step = next;
-  render(true, direction);
+  navigate('cook', selectedRecipe, next);
+}
+
+window.addEventListener('hashchange', () => readRoute(true));
+document.addEventListener('visibilitychange', updateTimers);
+for (const eventType of ['click', 'keydown']) {
+  document.addEventListener(eventType, () => {
+    if (timers.size) unlockTimerAudio();
+  });
 }
 
 app.addEventListener('pointerdown', (event) => {
@@ -326,25 +475,18 @@ document.addEventListener('click', (event) => {
   const button = event.target.closest('button');
   if (!button || button.disabled) return;
   if (button.dataset.view) {
-    if (button.dataset.recipe !== undefined) selectedRecipe = Number(button.dataset.recipe);
-    const nextView = button.dataset.view;
-    const goingBack = (nextView === 'library' && view !== 'done') ||
-      (nextView === 'detail' && view === 'cook');
-    view = nextView;
-    if (view === 'cook') step = 0;
-    render(true, goingBack ? -1 : 1);
+    navigate(button.dataset.view, Number(button.dataset.recipe ?? selectedRecipe));
   } else if (button.id === 'next' || button.id === 'previous') {
     if (button.id === 'next' && step === recipes[selectedRecipe].steps.length - 1) {
-      view = 'done';
-      render();
+      navigate('done');
     } else {
       moveStep(button.id === 'next' ? 1 : -1);
     }
   } else if (button.id === 'start') {
-    addTimer(recipes[selectedRecipe].steps[step]);
+    startTimer();
   } else if (button.dataset.timer) {
-    const id = Number(button.dataset.timer);
-    const entry = timers.get(id);
+    const key = button.dataset.timer;
+    const entry = timers.get(key);
     if (!entry) return;
     if (button.dataset.action === 'pause') {
       const now = Date.now();
@@ -352,16 +494,19 @@ document.addEventListener('click', (event) => {
       entry.end = entry.end === null ? now + entry.remaining : null;
       updateTimer(entry, now);
     } else {
-      timers.delete(id);
+      timers.delete(key);
       entry.row.remove();
       timer.hidden = timers.size === 0;
+      updateTimerButton();
       const nextControl = timer.querySelector('button:not([hidden])');
-      (nextControl || document.querySelector('#start') || app.querySelector('h1')).focus();
+      (nextControl || toolbar.querySelector('#start') || app.querySelector('h1')).focus();
     }
+    saveTimers();
   }
 });
+restoreTimers();
+readRoute();
 setInterval(updateTimers, 250);
-render(false);
 </script>
 </body>
 </html>
