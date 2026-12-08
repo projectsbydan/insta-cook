@@ -347,6 +347,48 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'chili-ruehrei',
+    title: 'Chili-Rührei in Rosenform',
+    description: 'Verquirlte Eier mit Frühlingszwiebeln und Chiliflocken, in der Pfanne zur Rose geformt.',
+    symbol: '🍳',
+    cover: '<img src="./assets/chili-ruehrei/anrichten.jpg" alt="Chili-Rührei in Rosenform auf einem Teller" width="720" height="1280">',
+    sourceUrl: 'https://www.instagram.com/reel/DfwBE-0v_8K/',
+    video: './assets/chili-ruehrei/rezeptvideo.mp4',
+    poster: './assets/chili-ruehrei/anrichten.jpg',
+    finishedPhoto: './assets/chili-ruehrei/anrichten.jpg',
+    ingredients: [
+      ['Chili-Rührei', ['5 Eier', 'Frühlingszwiebeln', '1 TL Chiliflocken', 'Öl zum Braten']],
+    ],
+    steps: [
+      {
+        title: 'Eier verquirlen',
+        text: 'Die Eier gründlich verquirlen, bis die Masse glatt und dünnflüssig ist. Frühlingszwiebeln in feine Ringe schneiden und mit den Chiliflocken unterrühren.',
+        symbol: '🥣',
+      },
+      {
+        title: 'Pfanne erhitzen und Eier eingießen',
+        text: 'Eine Edelstahlpfanne erhitzen. Zur Probe ein paar Tropfen Wasser hineingeben. Sobald sie über den Pfannenboden perlen, das Wasser vollständig verdampfen lassen. Dann so viel Öl hineingeben, dass der Boden dünn bedeckt ist. Die Eimasse eingießen und durch Schwenken verteilen.',
+        symbol: '🍳',
+        photo: './assets/chili-ruehrei/eingiessen.jpg',
+        photoAlt: 'Die verquirlten Eier werden in die Edelstahlpfanne gegossen',
+      },
+      {
+        title: 'Rührei zur Rose formen',
+        text: 'Sobald das Ei am Rand stockt, die gestockte Schicht mit einem Pfannenwender zur Mitte ziehen. Die Pfanne dabei drehen und kippen, damit flüssiges Ei auf die freien Stellen läuft. Wiederholen, bis die Eimasse gestockt ist und sich in der Mitte eine Rosette gebildet hat.',
+        symbol: '🌹',
+        photo: './assets/chili-ruehrei/formen.jpg',
+        photoAlt: 'Das Ei legt sich beim Zusammenschieben in Falten',
+      },
+      {
+        title: 'Rührei anrichten',
+        text: 'Die Rührei-Rose mit dem Pfannenwender auf einen Teller heben und servieren.',
+        symbol: '🍽️',
+        photo: './assets/chili-ruehrei/anrichten.jpg',
+        photoAlt: 'Die fertige Rührei-Rose auf dem Teller',
+      },
+    ],
+  },
 ];
 let selectedRecipe = 0;
 const checked = new Set();
