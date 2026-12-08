@@ -14,9 +14,10 @@ button{min-height:58px;padding:12px 24px;border:2px solid #000;border-radius:12p
 button:disabled{opacity:.55;cursor:default}
 .fullscreen-toggle{position:fixed;z-index:1;top:max(8px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));display:grid;place-items:center;width:44px;min-height:44px;padding:0;border:1px solid #bbb;background:#fff}
 .fullscreen-toggle svg{width:20px;height:20px}
-/* Keep Safari's exit control clear of the scrolling content. */
-body.is-fullscreen{padding-block-start:max(56px,env(safe-area-inset-top))}
-body.is-fullscreen main{padding-block-start:12px}
+/* Clear Safari's upper-left exit control without shifting the rest of the page. */
+body.is-fullscreen :is(main > .stack > h1:first-child,.cook header > p:first-child){
+  padding-inline-start:max(0px,calc(max(64px,env(safe-area-inset-left)) - var(--page-gutter)))
+}
 body:has(.fullscreen-toggle:not([hidden])) main h1{padding-inline-end:44px}
 .primary{background:#000;color:#fff}
 button:focus-visible,input:focus-visible{outline:2px dashed #000;outline-offset:4px}
