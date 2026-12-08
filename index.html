@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#ffffff">
 <title>InstaCook · Rezeptbuch</title>
 <style>
-:root{color-scheme:light}
+:root{color-scheme:light;--page-gutter:24px}
 *{box-sizing:border-box}
 body{margin:0;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#000;font:clamp(19px,2.4vw,25px)/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif}
 button,input{font:inherit}
@@ -18,8 +18,8 @@ h1,h2,p{margin:0}
 h1,h2{line-height:1.08;letter-spacing:-.04em}
 h1{font-size:clamp(38px,6.6vw,72px);overflow-wrap:anywhere}
 h2{font-size:clamp(25px,3vw,34px)}
-main,.toolbar .actions,.timer-inner{width:calc(100% - 48px);margin-inline:auto}
-main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:max(30px,env(safe-area-inset-top)) 0 max(30px,env(safe-area-inset-bottom))}
+.toolbar .actions,.timer-inner{width:calc(100% - 2 * var(--page-gutter));margin-inline:auto}
+main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block:max(30px,env(safe-area-inset-top)) max(30px,env(safe-area-inset-bottom));padding-inline:var(--page-gutter)}
 .stack{display:grid;justify-items:start;gap:22px}
 .recipe{display:grid;align-items:center;gap:28px;grid-template-columns:1fr 1fr;width:100%}
 .recipe img,.detail-art img,.detail-art video,.cook-art img{
@@ -51,7 +51,7 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 .timer output{font-variant-numeric:tabular-nums;font-weight:750;margin-right:auto}
 .timer-controls{display:flex;flex-wrap:wrap;gap:8px}
 [hidden]{display:none!important}
-@media(max-width:620px){main,.toolbar .actions,.timer-inner{width:calc(100% - 32px)}.recipe{grid-template-columns:1fr}button{padding-inline:16px}}
+@media(max-width:620px){:root{--page-gutter:16px}.recipe{grid-template-columns:1fr}button{padding-inline:16px}}
 
 .detail-layout,.cook-layout,.ingredient-groups{display:grid;gap:24px;min-width:0}
 .detail-layout,.cook-layout{width:100%}
@@ -60,7 +60,7 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 .ingredients h2{margin-bottom:20px}
 .ingredients > p{margin-top:20px}
 @media(min-width:1000px){
-  main,.toolbar .actions,.timer-inner{width:calc(100% - 96px)}
+  :root{--page-gutter:48px}
   main{padding-block:48px}
   .recipe{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(36px,5vw,88px)}
   .detail-layout,.cook-layout{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:clamp(36px,5vw,80px)}
@@ -113,7 +113,8 @@ function placeholder(label, symbol) {
 const cover = `<img src="./assets/ribeye-honigbutter/titelbild.jpg" alt="${originalTitle}" width="360" height="640">`;
 const recipes = [
   {
-    title: originalTitle, summary: 'Mit Kartoffelpüree und Möhren · 2 Portionen',
+    title: originalTitle, summary: '2 Portionen',
+    description: 'Scharf angebratene Ribeye-Würfel in würziger Honigbutter, serviert mit cremigem Kartoffelpüree und zarten Möhren.',
     ingredients: originalIngredients, steps: originalSteps, cover,
     hasReel: true, video: "./assets/ribeye-honigbutter/rezeptvideo.mp4",
     poster: "./assets/ribeye-honigbutter/titelbild.jpg",
@@ -121,6 +122,7 @@ const recipes = [
 
   {
     title: 'Zitronen-Orzo mit Spinat', summary: '2 Portionen · 20 Min.', symbol: '🍋',
+    description: 'Orzo mit Babyspinat, frischer Zitrone und geriebenem Parmesan.',
     ingredients: [['Orzo', ['180 g Orzo', '100 g Babyspinat', '1 Bio-Zitrone', '40 g Parmesan', '1 EL Olivenöl', 'Salz und Pfeffer']]],
     steps: [
       { title: 'Orzo kochen', text: 'Orzo in Salzwasser nach Packungsangabe garen. Vor dem Abgießen eine Tasse Kochwasser auffangen.', seconds: 9 * 60, symbol: '🍲' },
@@ -130,6 +132,7 @@ const recipes = [
   },
   {
     title: 'Ofen-Süßkartoffeln mit Kräuterquark', summary: '2 Portionen · 35 Min.', symbol: '🍠',
+    description: 'Würzige Süßkartoffelspalten aus dem Ofen mit Petersilienquark.',
     ingredients: [['Süßkartoffeln', ['2 Süßkartoffeln (ca. 500 g)', '1 EL Olivenöl', '½ TL Paprikapulver', 'Salz']], ['Kräuterquark', ['250 g Quark', '2 EL Wasser', '2 EL gehackte Petersilie', 'Salz und Pfeffer']]],
     steps: [
       { title: 'Süßkartoffeln schneiden', text: 'Den Ofen auf 220 °C Ober-/Unterhitze vorheizen. Süßkartoffeln in Spalten schneiden und mit Öl, Paprika und Salz mischen.', symbol: '🍠' },
@@ -139,6 +142,7 @@ const recipes = [
   },
   {
     title: 'Bananen-Hafer-Pancakes', summary: '2 Portionen · 20 Min.', symbol: '🥞',
+    description: 'Kleine Pancakes aus reifer Banane, Haferflocken und Eiern.',
     ingredients: [['Teig', ['1 reife Banane', '2 Eier', '80 g Haferflocken', '60 ml Milch', '1 TL Backpulver', '1 TL neutrales Öl zum Braten']]],
     steps: [
       { title: 'Teig mixen', text: 'Banane, Eier, Haferflocken, Milch und Backpulver pürieren. Hier kannst du den Timer mit einem kurzen Countdown ausprobieren.', seconds: 10, symbol: '🍌' },
@@ -170,7 +174,7 @@ function render(focus = true, direction = 1) {
           ${item.cover || placeholder(item.title, item.symbol)}
           <div class="stack">
             <h2>${item.title}</h2>
-            <p>${item.summary}${item.hasReel ? '' : ' · Beispielrezept'}</p>
+            <p>${item.description}${item.hasReel ? '' : ' · Beispielrezept'}</p>
             <button class="primary" data-view="detail" data-recipe="${index}" aria-label="Rezept öffnen: ${item.title}">Rezept öffnen</button>
           </div>
         </article>`).join('')}
