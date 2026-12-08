@@ -12,6 +12,10 @@ body{margin:0;height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direc
 button,input{font:inherit}
 button{min-height:58px;padding:12px 24px;border:2px solid #000;border-radius:12px;background:#fff;color:#000;font-weight:650;cursor:pointer}
 button:disabled{opacity:.55;cursor:default}
+.fullscreen-toggle{position:fixed;z-index:1;top:max(8px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));display:grid;place-items:center;width:44px;min-height:44px;padding:0;border:1px solid #bbb;background:#fff}
+.fullscreen-toggle svg{width:20px;height:20px}
+.fullscreen-toggle[aria-pressed="false"] .exit-fullscreen,.fullscreen-toggle[aria-pressed="true"] .enter-fullscreen{display:none}
+body:has(.fullscreen-toggle:not([hidden])) main h1{padding-inline-end:44px}
 .primary{background:#000;color:#fff}
 button:focus-visible,input:focus-visible{outline:2px dashed #000;outline-offset:4px}
 h1,h2,p{margin:0}
@@ -36,7 +40,8 @@ main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block
 .list label{display:flex;align-items:center;gap:14px;min-height:52px;padding:6px 0;border-bottom:1px solid #ddd;cursor:pointer}
 .list input{accent-color:#000;width:23px;height:23px;flex:none;margin:0}
 .list input:checked + span{text-decoration:line-through}
-.cook{touch-action:pan-y pinch-zoom;min-height:min(65vh,700px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.cook{min-height:min(65vh,700px);display:flex;flex-direction:column;justify-content:space-between;gap:32px}
+.cook header,.cook .instruction{touch-action:pan-y pinch-zoom}
 .cook h1{font-size:clamp(26px,4vw,46px)}
 .cook p.instruction{font-size:clamp(17px,2.4vw,24px);max-width:65ch}
 .actions{display:flex;flex-wrap:wrap;gap:12px;width:100%}
@@ -57,12 +62,10 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 
 .detail-layout,.ingredient-groups{display:grid;gap:24px;min-width:0}
 .detail-layout{width:100%}
-.step-photos{display:flex;flex-wrap:wrap;gap:12px;list-style:none;padding:0;margin:0;width:100%}
-.step-photos li{flex:0 1 clamp(92px,15vw,184px);min-width:0}
+.step-photos{display:flex;gap:12px;list-style:none;padding:0 0 8px;margin:0;width:100%;min-width:0;overflow-x:auto;overscroll-behavior-x:contain}
+.step-photos li{flex:0 0 clamp(104px,19vw,184px);min-width:0}
 .step-photos img{aspect-ratio:9/16;object-fit:contain}
-@media(max-width:620px){
-  .step-photos li{flex-basis:calc((100% - 24px) / 3)}
-}
+.step-photos:focus-visible{outline:2px dashed #000;outline-offset:4px}
 .ingredient-group h3{margin:0 0 8px}
 .detail-art{min-width:0}
 .ingredients h2{margin-bottom:20px}
@@ -89,6 +92,12 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 </style>
 </head>
 <body>
+<button id="fullscreen" class="fullscreen-toggle" type="button" aria-label="Vollbild" aria-pressed="false" title="Vollbild einschalten" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path class="enter-fullscreen" d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/>
+    <path class="exit-fullscreen" d="M4 9h5V4m11 5h-5V4M4 15h5v5m11-5h-5v5"/>
+  </svg>
+</button>
 <main id="app"></main>
 <nav class="toolbar" id="toolbar" aria-label="Rezeptsteuerung"></nav>
 <section class="timer" id="timer" aria-label="Küchentimer" hidden></section>
@@ -133,9 +142,11 @@ const originalSteps = [
     title: 'Ribeye anbraten',
     text: 'Ribeye trocken tupfen, würfeln und mit Salz, Pfeffer, Paprika-, Knoblauch- und Zwiebelpulver würzen. In einer heißen Pfanne mit Avocadoöl portionsweise rundum anbraten und herausnehmen.',
     photos: [
+      ['./assets/ribeye-honigbutter/video-05s.jpg', 'Ribeye wird ausgepackt'],
       ['./assets/ribeye-honigbutter/video-06s.jpg', 'Rohes Ribeye wird trocken getupft'],
       ['./assets/ribeye-honigbutter/video-07s.jpg', 'Ribeye wird in Stücke geschnitten'],
       ['./assets/ribeye-honigbutter/video-08s.jpg', 'Ribeye-Würfel in einer Schüssel'],
+      ['./assets/ribeye-honigbutter/video-13s.jpg', 'Der erste Ribeye-Würfel brät in der Pfanne'],
       ['./assets/ribeye-honigbutter/video-14s.jpg', 'Ribeye-Würfel werden in die heiße Pfanne gelegt'],
       ['./assets/ribeye-honigbutter/video-19s.jpg', 'Gebräunte Ribeye-Würfel auf einem Teller'],
     ],
@@ -155,12 +166,18 @@ const originalSteps = [
     text: 'Ribeye-Würfel in der Honigbutter schwenken und Petersilie darüberstreuen. Mit Kartoffelpüree und den Möhren servieren.',
     photos: [
       ['./assets/ribeye-honigbutter/video-20s.jpg', 'Ribeye-Würfel kommen zurück in die Pfanne'],
+      ['./assets/ribeye-honigbutter/video-21s.jpg', 'Die Ribeye-Würfel brutzeln in Honigbutter'],
       ['./assets/ribeye-honigbutter/video-22s.jpg', 'Ribeye-Würfel werden in Honigbutter geschwenkt'],
       ['./assets/ribeye-honigbutter/video-25s.jpg', 'Ribeye wird auf Kartoffelpüree angerichtet'],
       ['./assets/ribeye-honigbutter/video-26s.jpg', 'Fertiges Gericht mit Möhren und Kartoffelpüree'],
     ],
   },
 ];
+function photoRow(photos, label) {
+  return `<ol class="step-photos" role="list" aria-label="${label}" tabindex="0">
+    ${photos.map(([src, alt]) => `<li><img src="${src}" alt="${alt}" width="360" height="640"></li>`).join('')}
+  </ol>`;
+}
 function placeholder(label, symbol) {
   return `<div class="placeholder" role="img" aria-label="Platzhalterbild: ${label}">
     <span class="placeholder-symbol" aria-hidden="true">${symbol}</span>
@@ -176,6 +193,16 @@ const recipes = [
     sourceUrl: reelUrl, video: "./assets/ribeye-honigbutter/rezeptvideo.mp4",
     poster: "./assets/ribeye-honigbutter/titelbild.jpg",
     finishedPhoto: "./assets/ribeye-honigbutter/anrichten.jpg",
+    highlights: [
+      ['./assets/ribeye-honigbutter/video-07s.jpg', 'Ribeye wird in Stücke geschnitten'],
+      ['./assets/ribeye-honigbutter/video-10s.jpg', 'Möhren werden vorbereitet'],
+      ['./assets/ribeye-honigbutter/video-14s.jpg', 'Ribeye-Würfel werden angebraten'],
+      ['./assets/ribeye-honigbutter/video-18s.jpg', 'Die Honigbutter wird umgerührt'],
+      ['./assets/ribeye-honigbutter/video-21s.jpg', 'Die Ribeye-Würfel brutzeln in Honigbutter'],
+      ['./assets/ribeye-honigbutter/video-24s.jpg', 'Kartoffelpüree im Topf'],
+      ['./assets/ribeye-honigbutter/video-25s.jpg', 'Ribeye wird auf Kartoffelpüree angerichtet'],
+      ['./assets/ribeye-honigbutter/video-00s.jpg', 'Fertiges Gericht mit Ribeye, Möhren und Kartoffelpüree'],
+    ],
   },
 
   {
@@ -186,6 +213,17 @@ const recipes = [
     video: './assets/rinderschmorbraten/rezeptvideo.mp4',
     poster: './assets/rinderschmorbraten/anrichten.jpg',
     finishedPhoto: './assets/rinderschmorbraten/anrichten.jpg',
+    highlights: [
+      ['./assets/rinderschmorbraten/video-05s.jpg', 'Die Rindfleischstücke werden gewürzt'],
+      ['./assets/rinderschmorbraten/video-10s.jpg', 'Gebräuntes Fleisch wird gewendet'],
+      ['./assets/rinderschmorbraten/video-20s.jpg', 'Tomatenmark wird unter die Zwiebeln gerührt'],
+      ['./assets/rinderschmorbraten/video-21s.jpg', 'Rotwein wird angegossen'],
+      ['./assets/rinderschmorbraten/video-26s.jpg', 'Der Bräter kommt in den Ofen'],
+      ['./assets/rinderschmorbraten/video-40s.jpg', 'Kartoffeln, Möhren und Sellerie im Bräter'],
+      ['./assets/rinderschmorbraten/video-56s.jpg', 'Das geschmorte Fleisch lässt sich auseinanderziehen'],
+      ['./assets/rinderschmorbraten/video-58s.jpg', 'Der Braten wird angerichtet'],
+      ['./assets/rinderschmorbraten/video-61s.jpg', 'Der fertige Schmorbraten auf Kartoffelpüree'],
+    ],
     ingredients: [
       ['Braten für 4 Portionen', [
         'Ca. 1,13 kg Rinderschulter (Chuck Roast)',
@@ -233,6 +271,7 @@ const recipes = [
         photos: [
           ['./assets/rinderschmorbraten/video-07s.jpg', 'Öl wird im Bräter verteilt'],
           ['./assets/rinderschmorbraten/video-08s.jpg', 'Die ersten Fleischstücke werden in den Bräter gelegt'],
+          ['./assets/rinderschmorbraten/video-09s.jpg', 'Die Fleischstücke braten im Bräter'],
           ['./assets/rinderschmorbraten/video-10s.jpg', 'Ein gebräuntes Fleischstück wird mit der Zange gewendet'],
         ],
       },
@@ -253,6 +292,7 @@ const recipes = [
         seconds: 3 * 60, symbol: '🍷',
         photos: [
           ['./assets/rinderschmorbraten/video-21s.jpg', 'Rotwein wird in den Bräter gegossen'],
+          ['./assets/rinderschmorbraten/video-22s.jpg', 'Rotwein und Zwiebeln kochen im Bräter'],
           ['./assets/rinderschmorbraten/video-23s.jpg', 'Der Rotwein kocht mit den Zwiebeln ein'],
         ],
       },
@@ -273,6 +313,8 @@ const recipes = [
         photos: [
           ['./assets/rinderschmorbraten/video-13s.jpg', 'Staudensellerie wird geschnitten'],
           ['./assets/rinderschmorbraten/video-14s.jpg', 'Möhren werden geschnitten'],
+          ['./assets/rinderschmorbraten/video-16s.jpg', 'Geschnittenes Gemüse liegt bereit'],
+          ['./assets/rinderschmorbraten/video-38s.jpg', 'Der Bräter mit Fleisch und Sud vor der Gemüsezugabe'],
           ['./assets/rinderschmorbraten/video-39s.jpg', 'Möhren und Sellerie kommen in den Bräter'],
           ['./assets/rinderschmorbraten/video-40s.jpg', 'Kartoffeln liegen neben Möhren und Sellerie im Bräter'],
           ['./assets/rinderschmorbraten/video-54s.jpg', 'Fleisch und Gemüse nach dem Schmoren'],
@@ -309,6 +351,33 @@ const checked = new Set();
 const app = document.querySelector('#app');
 const timer = document.querySelector('#timer');
 const toolbar = document.querySelector('#toolbar');
+const fullscreen = document.querySelector('#fullscreen');
+const root = document.documentElement;
+const requestFullscreen = root.requestFullscreen ?? root.webkitRequestFullscreen;
+const exitFullscreen = document.exitFullscreen ?? document.webkitExitFullscreen;
+
+function syncFullscreenButton() {
+  const active = Boolean(document.fullscreenElement ?? document.webkitFullscreenElement);
+  fullscreen.setAttribute('aria-pressed', String(active));
+  fullscreen.title = active ? 'Vollbild verlassen' : 'Vollbild einschalten';
+}
+
+if (requestFullscreen && exitFullscreen && (document.fullscreenEnabled ?? document.webkitFullscreenEnabled)) {
+  fullscreen.hidden = false;
+  document.addEventListener('fullscreenchange', syncFullscreenButton);
+  document.addEventListener('webkitfullscreenchange', syncFullscreenButton);
+  fullscreen.addEventListener('click', async () => {
+    try {
+      if (document.fullscreenElement ?? document.webkitFullscreenElement) {
+        await exitFullscreen.call(document);
+      } else {
+        await requestFullscreen.call(root);
+      }
+    } catch {
+      window.alert('Vollbild ist in diesem Fenster nicht verfügbar.');
+    }
+  });
+}
 const timers = new Map();
 const timerStorageKey = 'instacook.timers.v1';
 let nextTimerId = 1;
@@ -361,9 +430,7 @@ function render(focus = true, direction = 1) {
       <div class="stack">
         <header class="stack"><p>Schritt ${step + 1} von ${steps.length}</p><h1 tabindex="-1">${current.title}</h1></header>
         <p class="instruction">${current.text}</p>
-        ${photos.length ? `<ol class="step-photos" role="list" aria-label="Bilder zum Kochschritt">
-          ${photos.map(([src, alt]) => `<li><img src="${src}" alt="${alt}" width="360" height="640"></li>`).join('')}
-        </ol>` : ''}
+        ${photos.length ? photoRow(photos, 'Bilder zum Kochschritt') : ''}
       </div>
       <div class="actions">
         ${current.seconds ? `<button id="start" type="button">${timerButtonLabel(current, hasTimer)}</button>` : ''}
@@ -374,7 +441,8 @@ function render(focus = true, direction = 1) {
     </article>`;
   } else {
     app.innerHTML = `<div class="stack"><h1 tabindex="-1">Fertig gekocht!</h1>
-      ${recipe.finishedPhoto ? `<img class="finished-photo" src="${recipe.finishedPhoto}" alt="Fertiges Gericht: ${recipeTitle}">` : ''}
+      ${recipe.highlights?.length ? photoRow(recipe.highlights, 'Höhepunkte und fertiges Gericht')
+        : recipe.finishedPhoto ? `<img class="finished-photo" src="${recipe.finishedPhoto}" alt="Fertiges Gericht: ${recipeTitle}">` : ''}
       <div class="actions"><button class="primary" data-view="library">Zum Rezeptbuch</button></div></div>`;
   }
   const actions = app.querySelector('.actions');
@@ -599,7 +667,7 @@ for (const eventType of ['click', 'keydown']) {
 app.addEventListener('pointerdown', (event) => {
   if (event.pointerType !== 'touch') return;
   swipeStart = null;
-  if (view !== 'cook' || !event.isPrimary || event.target.closest('button, a, input')) return;
+  if (view !== 'cook' || !event.isPrimary || event.target.closest('button, a, input, .step-photos')) return;
   swipeStart = {id: event.pointerId, x: event.clientX, y: event.clientY};
 });
 
