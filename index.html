@@ -55,11 +55,12 @@ main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-block
 .timer{max-height:35vh;max-height:35dvh;overflow:auto;overscroll-behavior:contain}
 .timer-inner:last-child{padding-bottom:max(8px,env(safe-area-inset-bottom))}
 body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
-.toolbar button,.timer button{min-height:44px;padding:6px 12px;font-size:clamp(15px,2.1vw,19px)}
+.toolbar button,.timer button{min-height:52px;padding:8px 16px;font-size:clamp(16px,2.2vw,20px)}
 .timer-inner{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:8px var(--page-gutter);font-size:clamp(15px,2.1vw,19px)}
 .timer-inner + .timer-inner{border-top:1px solid #ddd}
 .timer-inner.is-overdue{background:#ffdfdc}
 .timer output{font-variant-numeric:tabular-nums;font-weight:750;margin-right:auto}
+.timer-sound{padding:8px var(--page-gutter);border-bottom:1px solid #ddd}
 .timer-controls{display:flex;flex-wrap:wrap;gap:8px}
 [hidden]{display:none!important}
 @media(max-width:620px){:root{--page-gutter:16px}.recipe{grid-template-columns:1fr}button{padding-inline:16px}}
@@ -103,7 +104,9 @@ body:has(.timer:not([hidden])) .toolbar{padding-bottom:8px}
 </button>
 <main id="app"></main>
 <nav class="toolbar" id="toolbar" aria-label="Rezeptsteuerung"></nav>
-<section class="timer" id="timer" aria-label="Küchentimer" hidden></section>
+<section class="timer" id="timer" aria-label="Küchentimer" hidden>
+  <div class="timer-sound" hidden><button id="enable-timer-sound" type="button">Timer-Ton aktivieren</button></div>
+</section>
 <script>
 const reelUrl = 'https://www.instagram.com/reel/DgSbGjNtjmZ/';
 const originalTitle = 'Ribeye-Würfel mit Honigbutter';
@@ -116,7 +119,7 @@ const originalIngredients = [
 const originalSteps = [
   {
     title: 'Kartoffeln kochen',
-    text: '6–7 gelbfleischige Kartoffeln schälen und gleich groß schneiden. 6–8 Möhren schälen. 450–680 g Ribeye trocken tupfen, würfeln und mit je ½ TL Salz und Pfeffer sowie je 1 TL Paprika-, Knoblauch- und Zwiebelpulver würzen. 5 Knoblauchzehen (ca. 15 g), 1 EL frischen Thymian und 1 EL frische Petersilie hacken. Für das Püree 3–4 EL ungesalzene Butter und 60 ml Sahne bereitstellen. Für die Honigbutter 4–5 EL ungesalzene Butter, 3–4 EL Honig, 1–2 TL Sojasauce und nach Wunsch ½ TL Chiliflocken abmessen. Die Kartoffeln in Salzwasser weich kochen. Nach 20 Minuten mit einer Gabel prüfen.',
+    text: '6–7 gelbfleischige Kartoffeln schälen, in gleich große Stücke schneiden und in Salzwasser weich kochen. Nach 20 Minuten mit einer Gabel prüfen.',
     seconds: 20 * 60,
     photos: [
       ['./assets/ribeye-honigbutter/video-11s.jpg', 'Geschälte Kartoffeln im Topf'],
@@ -125,7 +128,7 @@ const originalSteps = [
   },
   {
     title: 'Möhren dünsten',
-    text: 'Die 6–8 geschälten Möhren in 1 EL Avocadoöl anschwitzen. 1 Schuss Wasser und ¼ TL Salz und Pfeffer dazugeben und zugedeckt garen, bis die Möhren weich sind. Nach 12 Minuten prüfen.',
+    text: '6–8 Möhren schälen und in 1 EL Avocadoöl anschwitzen. 1 Schuss Wasser und ¼ TL Salz und Pfeffer dazugeben und zugedeckt garen, bis die Möhren weich sind. Nach 12 Minuten prüfen.',
     seconds: 12 * 60,
     photos: [
       ['./assets/ribeye-honigbutter/video-09s.jpg', 'Ein Bund Möhren mit Grün'],
@@ -143,7 +146,7 @@ const originalSteps = [
   },
   {
     title: 'Ribeye anbraten',
-    text: '1 EL Avocadoöl in einer Pfanne erhitzen. Die vorbereiteten Ribeye-Würfel portionsweise rundum anbraten und herausnehmen.',
+    text: '5 Knoblauchzehen (ca. 15 g), 1 EL frischen Thymian und 1 EL frische Petersilie für die nächsten Schritte hacken. 450–680 g Ribeye trocken tupfen, würfeln und mit je ½ TL Salz und Pfeffer sowie je 1 TL Paprika-, Knoblauch- und Zwiebelpulver würzen. Erst dann 1 EL Avocadoöl in einer Pfanne erhitzen und das Fleisch portionsweise rundum anbraten. Aus der Pfanne nehmen.',
     photos: [
       ['./assets/ribeye-honigbutter/video-05s.jpg', 'Ribeye wird ausgepackt'],
       ['./assets/ribeye-honigbutter/video-06s.jpg', 'Rohes Ribeye wird trocken getupft'],
@@ -692,6 +695,8 @@ if (requestFullscreen && (document.fullscreenEnabled ?? document.webkitFullscree
 const timers = new Map();
 const timerStorageKey = 'instacook.timers.v1';
 let nextTimerId = 1;
+const TimerAudioContext = window.AudioContext || window.webkitAudioContext;
+const timerSoundControl = document.querySelector('.timer-sound');
 let timerAudio;
 let view = 'library';
 let step = 0;
@@ -865,27 +870,34 @@ function startTimer() {
 }
 
 function unlockTimerAudio() {
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
-  if (!AudioContext) return;
-  timerAudio ||= new AudioContext();
+  if (!TimerAudioContext) return;
+  if (!timerAudio || timerAudio.state === 'closed') {
+    timerAudio = new TimerAudioContext();
+    timerAudio.addEventListener('statechange', updateTimers);
+  }
   if (timerAudio.state !== 'running') timerAudio.resume().then(updateTimers).catch(() => {});
 }
 
 function playTimerSound() {
   if (timerAudio?.state !== 'running') return false;
-  const start = timerAudio.currentTime;
-  for (const [offset, frequency] of [[0, 660], [0.23, 880], [0.46, 1047]]) {
+  const start = timerAudio.currentTime + 0.02;
+  for (const [offset, frequency] of [[0, 660], [0.24, 880], [0.48, 1047], [0.95, 660], [1.19, 880], [1.43, 1047]]) {
     const note = timerAudio.createOscillator();
     const volume = timerAudio.createGain();
     const onset = start + offset;
+    note.type = 'triangle';
     note.frequency.value = frequency;
     volume.gain.setValueAtTime(0.001, onset);
-    volume.gain.exponentialRampToValueAtTime(0.16, onset + 0.02);
-    volume.gain.exponentialRampToValueAtTime(0.001, onset + 0.19);
+    volume.gain.exponentialRampToValueAtTime(0.38, onset + 0.02);
+    volume.gain.exponentialRampToValueAtTime(0.001, onset + 0.22);
     note.connect(volume);
     volume.connect(timerAudio.destination);
+    note.addEventListener('ended', () => {
+      note.disconnect();
+      volume.disconnect();
+    }, {once: true});
     note.start(onset);
-    note.stop(onset + 0.2);
+    note.stop(onset + 0.23);
   }
   return true;
 }
@@ -910,6 +922,7 @@ function updateTimer(entry, now) {
 }
 
 function updateTimers() {
+  timerSoundControl.hidden = !TimerAudioContext || timerAudio?.state === 'running';
   const now = Date.now();
   const ringing = [];
   for (const entry of timers.values()) {
@@ -1027,7 +1040,7 @@ document.addEventListener('click', (event) => {
       entry.row.remove();
       timer.hidden = timers.size === 0;
       updateTimerButton();
-      const nextControl = timer.querySelector('button:not([hidden])');
+      const nextControl = timer.querySelector('.timer-inner button');
       (nextControl || toolbar.querySelector('#start') || app.querySelector('h1')).focus();
     }
     saveTimers();
