@@ -1758,4 +1758,93 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'kartoffel-muffins',
+    title: 'Eiermuffins mit Kartoffelboden und Putenbacon',
+    description: 'In jeder Muffinmulde bildet eine zerdrückte Kartoffel den Boden für Eier, körnigen Frischkäse, zweierlei Paprika und Mozzarella.',
+    symbol: '🥔',
+    sourceUrl: 'https://www.instagram.com/p/DWqo0XSE2Ye/',
+    cover: ['./assets/kartoffel-muffins/muffin.jpg', 'Ein fertiger Muffin mit Paprikastückchen wird hochgehalten'],
+    video: './assets/kartoffel-muffins/rezept.mp4',
+    poster: './assets/kartoffel-muffins/bild-46.jpg',
+    highlights: [
+      ['./assets/kartoffel-muffins/bild-8.jpg', 'Eine Kartoffel wird in einer Mulde flach gedrückt'],
+      ['./assets/kartoffel-muffins/bild-11.jpg', 'Olivenöl wird über die Kartoffelböden geträufelt'],
+      ['./assets/kartoffel-muffins/bild-24.jpg', 'Körniger Frischkäse wird in den Mixer gegeben'],
+      ['./assets/kartoffel-muffins/bild-30.jpg', 'Die Eiermasse fließt in die Kartoffelmulden'],
+      ['./assets/kartoffel-muffins/bild-39.jpg', 'Mozzarella wird über die Muffins gestreut'],
+      ['./assets/kartoffel-muffins/bild-45.jpg', 'Zwölf goldbraun gebackene Eiermuffins in der Form'],
+      ['./assets/kartoffel-muffins/bild-48.jpg', 'Die gebräunte Unterseite des Kartoffelbodens'],
+      ['./assets/kartoffel-muffins/bild-46.jpg', 'Ein fertiger Muffin mit Paprikastückchen wird hochgehalten'],
+    ],
+    ingredients: [
+      [
+        'Böden für 12 Muffins',
+        ['12 kleine Kartoffeln', '5 ml Olivenöl', 'Salz', 'Pfeffer', 'Knoblauchpulver'],
+      ],
+      [
+        'Eiermasse',
+        ['8 Eier', '200 g fettarmer körniger Frischkäse', 'Salz', 'Pfeffer'],
+      ],
+      [
+        'Belag',
+        ['50 g Putenbacon', '40 g rote Paprika', '40 g grüne Paprika', '30 g Mozzarella'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Kartoffeln kochen',
+        text: '12 kleine Kartoffeln waschen und mit Schale weich kochen. Abgießen und den Backofen auf 220 °C vorheizen.',
+      },
+      {
+        title: 'Kartoffelböden formen',
+        text: 'Die 12 gekochten Kartoffeln einzeln in die Mulden einer Muffinform setzen. Flach drücken und am Rand etwas hochschieben. Insgesamt 5 ml Olivenöl darauf verteilen. Mit Salz, Pfeffer und Knoblauchpulver würzen.',
+        photos: [
+          ['./assets/kartoffel-muffins/bild-7.jpg', 'Kleine Kartoffeln werden in die Muffinform gesetzt'],
+          ['./assets/kartoffel-muffins/bild-8.jpg', 'Eine Kartoffel wird in einer Mulde flach gedrückt'],
+          ['./assets/kartoffel-muffins/bild-11.jpg', 'Olivenöl wird über die Kartoffelböden geträufelt'],
+          ['./assets/kartoffel-muffins/bild-12.jpg', 'Die Kartoffelböden werden gewürzt'],
+          ['./assets/kartoffel-muffins/bild-15.jpg', 'Die Form mit zwölf Kartoffelböden vor dem Backen'],
+        ],
+      },
+      {
+        title: 'Böden vorbacken',
+        text: 'Die Kartoffelböden bei 220 °C vorbacken, bis die Ränder leicht bräunen. Die Form aus dem Ofen nehmen.',
+      },
+      {
+        title: 'Belag vorbereiten',
+        text: '50 g Putenbacon in kleine Stücke schneiden. Je 40 g rote und grüne Paprika fein würfeln. 30 g Mozzarella raspeln.',
+      },
+      {
+        title: 'Eiermasse mixen',
+        text: '8 Eier mit 200 g fettarmem körnigem Frischkäse, Salz und Pfeffer im Mixer glatt pürieren.',
+        photos: [
+          ['./assets/kartoffel-muffins/bild-19.jpg', 'Verquirlte Eier im Messbecher neben dem Mixer'],
+          ['./assets/kartoffel-muffins/bild-24.jpg', 'Körniger Frischkäse wird in den Mixer gegeben'],
+          ['./assets/kartoffel-muffins/bild-26.jpg', 'Die Mischung im Mixer wird gewürzt'],
+          ['./assets/kartoffel-muffins/bild-28.jpg', 'Die Eiermasse wird im Standmixer püriert'],
+        ],
+      },
+      {
+        title: 'Muffins füllen',
+        text: 'Die Eiermasse gleichmäßig auf die 12 Kartoffelböden verteilen. Mit 50 g Putenbacon, je 40 g roter und grüner Paprika und 30 g geraspeltem Mozzarella belegen.',
+        photos: [
+          ['./assets/kartoffel-muffins/bild-30.jpg', 'Die Eiermasse fließt in die Kartoffelmulden'],
+          ['./assets/kartoffel-muffins/bild-32.jpg', 'Die gefüllte Muffinform mit kleinen Baconstücken'],
+          ['./assets/kartoffel-muffins/bild-36.jpg', 'Geriebener Käse wird auf der Eiermasse verteilt'],
+          ['./assets/kartoffel-muffins/bild-39.jpg', 'Mozzarella wird über die Muffins gestreut'],
+          ['./assets/kartoffel-muffins/bild-41.jpg', 'Die gefüllte Form vor dem zweiten Backen'],
+        ],
+      },
+      {
+        title: 'Goldbraun backen',
+        text: 'Die Form wieder bei 220 °C in den Ofen stellen. Backen, bis die Eiermasse auch in der Mitte fest, der Putenbacon durchgegart und der Käse goldbraun ist. Die Muffins aus der Form lösen und servieren.',
+        photos: [
+          ['./assets/kartoffel-muffins/bild-45.jpg', 'Zwölf goldbraun gebackene Eiermuffins in der Form'],
+          ['./assets/kartoffel-muffins/bild-46.jpg', 'Ein fertiger Muffin mit Paprikastückchen wird hochgehalten'],
+          ['./assets/kartoffel-muffins/bild-48.jpg', 'Die gebräunte Unterseite des Kartoffelbodens'],
+        ],
+      },
+    ],
+  },
 ];
