@@ -234,7 +234,7 @@ const recipes = [
   },
   {
     id: 'chili-ruehrei',
-    categories: ['Eier', 'Vegetarisch'],
+    categories: ['Eier'],
     title: 'Chili-Rührei in Rosenform',
     description: 'Verquirlte Eier mit Frühlingszwiebeln und Chiliflocken, in der Pfanne zur Rose geformt.',
     symbol: '🍳',
@@ -416,7 +416,7 @@ const recipes = [
   },
   {
     id: 'japanischer-kartoffelsalat',
-    categories: ['Schwein'],
+    categories: ['Schwein', 'Eier'],
     title: 'Japanischer Kartoffelsalat mit Ei und Speck',
     description: 'Cremiger Kartoffelsalat mit Ei, knusprigem Speck und Gurke in einem Joghurt-Dijon-Dressing für drei Portionen.',
     symbol: '🥔',
@@ -494,7 +494,7 @@ const recipes = [
   },
   {
     id: 'dattel-schokoriegel',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Dattel-Schokoriegel mit Kürbis- und Sonnenblumenkernen',
     description: 'Kürbis- und Sonnenblumenkerne werden mit Datteln zu einem Boden gemixt und mit dunkler Schokolade überzogen.',
     symbol: '🍫',
@@ -648,7 +648,7 @@ const recipes = [
   },
   {
     id: 'bananen-walnuss-cookies',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Bananen-Walnuss-Cookies mit Datteln',
     description: 'Neun weiche Haferflocken-Cookies mit Banane, Datteln und knackigen Walnüssen, verziert mit Zartbitterschokolade und Pistazien.',
     symbol: '🍪',
@@ -739,7 +739,7 @@ const recipes = [
   },
   {
     id: 'suesskartoffel-quiche',
-    categories: ['Eier', 'Vegetarisch'],
+    categories: ['Eier'],
     title: 'Süßkartoffel-Quiche mit Spinat und Feta',
     description: 'Zerdrückte Süßkartoffeln bilden den Boden für eine Füllung aus Kichererbsen, Spinat, Frühlingszwiebeln, Feta und Eiern.',
     symbol: '🍠',
@@ -1012,7 +1012,7 @@ const recipes = [
   },
   {
     id: 'zimtzoepfe',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Kleine Zimtzöpfe mit Frischkäseglasur',
     description: 'Weicher Hefeteig mit Zimtbutter wird um ein Stäbchen geflochten und nach dem Backen mit Frischkäseglasur verziert.',
     symbol: '🥮',
@@ -1335,7 +1335,7 @@ const recipes = [
   },
   {
     id: 'mandel-bananenbrot',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Bananenbrot mit gebrannten Mandeln',
     description: 'Eine Zimtcreme aus Honig und Mandelmus marmoriert den Bananenteig mit Hafermehl. Obenauf kommen süße Mandelblättchen.',
     symbol: '🍌',
@@ -1423,7 +1423,7 @@ const recipes = [
   },
   {
     id: 'zimt-bananenbrot',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Bananenbrot mit Zimtstrudel und Streuseln',
     description: 'Durch den Teig aus reifen Bananen und Pflanzenmilch zieht sich eine Zimt-Zucker-Spirale. Knusprige Zimtstreusel bilden die Kruste.',
     symbol: '🍌',
@@ -1517,7 +1517,7 @@ const recipes = [
   },
   {
     id: 'kartoffel-quiche',
-    categories: ['Eier', 'Vegetarisch'],
+    categories: ['Eier'],
     title: 'Kartoffel-Quiche mit Spinat und Feta',
     description: 'Ein Boden aus zerdrückten Kartoffeln trägt Eier, Spitzpaprika, Tomaten und Spinat unter einer goldbraunen Käsekruste.',
     nutrition: 'Nährwerte laut Vorlage für beide Portionen zusammen · 932 kcal · 38 g Fett · 68 g Kohlenhydrate · 70 g Protein',
@@ -1615,7 +1615,7 @@ const recipes = [
   },
   {
     id: 'ofenpfannkuchen',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Ofenpfannkuchen vom Blech',
     description: 'Der Pfannkuchen backt auf dem ganzen Blech und lässt sich nach Belieben füllen, etwa mit Schokolade und frischen Erdbeeren.',
     symbol: '🥞',
@@ -1869,7 +1869,7 @@ const recipes = [
   },
   {
     id: 'pistazien-dessert',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Schoko-Bananen-Dessert mit Pistaziencreme',
     description: 'Auf einem dünnen Schoko-Bananen-Boden liegen zwei Schichten Joghurtcreme, eine pur und eine mit Pistazienmus.',
     symbol: '🍫',
@@ -1954,7 +1954,7 @@ const recipes = [
   },
   {
     id: 'pekannusskuchen',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Pekannusskuchen mit Banane und Zimt',
     description: 'Grob gehackte Pekannüsse geben dem saftigen Rührkuchen aus Dinkelvollkornmehl, gemahlenen Haselnüssen und reifer Banane Biss.',
     symbol: '🥜',
@@ -2160,7 +2160,7 @@ const recipes = [
   },
   {
     id: 'franzbroetchen-plaetzchen',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Franzbrötchen-Plätzchen',
     description: 'Zwei kleine Zimtspiralen geben den Plätzchen ihre typische Form. Ein Anstrich aus Milch und Ahornsirup sorgt für eine goldbraune Oberfläche.',
     symbol: '🍪',
@@ -2287,7 +2287,7 @@ const recipes = [
   },
   {
     id: 'karottenkuchen',
-    categories: ['Desserts', 'Vegetarisch'],
+    categories: ['Desserts'],
     title: 'Karottenkuchen mit Mandeln und Haferflocken',
     description: 'Reife Bananen und Karotten machen den Kuchen saftig. Zimt und Orangenabrieb würzen den Teig mit Mandeln und Haferflocken.',
     symbol: '🥕',
