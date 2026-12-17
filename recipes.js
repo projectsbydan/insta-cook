@@ -1847,4 +1847,88 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'pistazien-dessert',
+    title: 'Schoko-Bananen-Dessert mit Pistaziencreme',
+    description: 'Auf einem dünnen Schoko-Bananen-Boden liegen zwei Schichten Joghurtcreme, eine pur und eine mit Pistazienmus.',
+    symbol: '🍫',
+    sourceUrl: 'https://www.instagram.com/p/DUdXDIHDYtE/',
+    cover: ['./assets/pistazien-dessert/bild-53.jpg', 'Ein Löffel zeigt den Schokoboden unter den beiden Cremeschichten'],
+    video: './assets/pistazien-dessert/rezept.mp4',
+    poster: './assets/pistazien-dessert/bild-53.jpg',
+    highlights: [
+      ['./assets/pistazien-dessert/bild-16.jpg', 'Eine Banane wird in eine Glasform gebrochen'],
+      ['./assets/pistazien-dessert/bild-20.jpg', 'Kakaopulver wird hinzugegeben'],
+      ['./assets/pistazien-dessert/bild-29.jpg', 'Glatt gerührter Schokoladenteig'],
+      ['./assets/pistazien-dessert/bild-32.jpg', 'Ein Löffel drückt kleine Löcher in den dunklen Boden'],
+      ['./assets/pistazien-dessert/bild-38.jpg', 'Die weiße Joghurtcreme wird glatt gestrichen'],
+      ['./assets/pistazien-dessert/bild-42.jpg', 'Das Pistazienmus wird in den Joghurt gerührt'],
+      ['./assets/pistazien-dessert/bild-47.jpg', 'Die hellgrüne Creme wird auf dem Joghurt verteilt'],
+      ['./assets/pistazien-dessert/bild-53.jpg', 'Ein Löffel zeigt den Schokoboden unter den beiden Cremeschichten'],
+    ],
+    ingredients: [
+      [
+        'Schoko-Bananen-Boden',
+        ['1 reife Banane', '1 Ei', '1 EL Kakaopulver', '1 TL Backpulver'],
+      ],
+      [
+        'Joghurtcreme',
+        ['110–120 g Joghurt', 'Süßungsmittel nach Geschmack'],
+      ],
+      [
+        'Pistaziencreme',
+        ['110–120 g Joghurt', '1 TL Pistazienmus', 'Süßungsmittel nach Geschmack', 'Gehackte Pistazien (optional)'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Boden anrühren',
+        text: '1 reife Banane in einer für das gewählte Gerät geeigneten flachen Form mit einer Gabel zerdrücken. 1 Ei, 1 EL Kakaopulver und 1 TL Backpulver gründlich unterrühren.',
+        photos: [
+          ['./assets/pistazien-dessert/bild-16.jpg', 'Eine Banane wird in eine Glasform gebrochen'],
+          ['./assets/pistazien-dessert/bild-18.jpg', 'Ein Ei neben den Bananenstücken'],
+          ['./assets/pistazien-dessert/bild-20.jpg', 'Kakaopulver wird hinzugegeben'],
+          ['./assets/pistazien-dessert/bild-24.jpg', 'Backpulver auf dem Kakao'],
+          ['./assets/pistazien-dessert/bild-26.jpg', 'Eine Gabel zerdrückt die Banane'],
+          ['./assets/pistazien-dessert/bild-29.jpg', 'Glatt gerührter Schokoladenteig'],
+        ],
+      },
+      {
+        title: 'Boden garen – eine Methode wählen',
+        text: 'In der Mikrowelle 4 Minuten garen. Der Timer gilt nur für die Mikrowelle. Alternativ im Backofen bei 170 °C etwa 12–14 Minuten oder im Airfryer bei 165 °C etwa 10 Minuten backen. Den dünnen Boden frühzeitig mit einem Holzstäbchen prüfen. Er soll fest sein, leicht zurückfedern und keinen flüssigen Teig am Stäbchen hinterlassen.',
+        seconds: 4 * 60,
+        photos: [
+          ['./assets/pistazien-dessert/bild-30.jpg', 'Der gegarte Schokoboden in der Glasform'],
+        ],
+      },
+      {
+        title: 'Joghurtcreme auftragen',
+        text: '110–120 g Joghurt in einer Schale nach Geschmack süßen. Mit einem Löffel kleine Löcher in den gegarten Boden drücken. Die Joghurtcreme darauf verteilen und glatt streichen.',
+        photos: [
+          ['./assets/pistazien-dessert/bild-32.jpg', 'Ein Löffel drückt kleine Löcher in den dunklen Boden'],
+          ['./assets/pistazien-dessert/bild-35.jpg', 'Joghurt wird auf den Boden gelöffelt'],
+          ['./assets/pistazien-dessert/bild-38.jpg', 'Die weiße Joghurtcreme wird glatt gestrichen'],
+        ],
+      },
+      {
+        title: 'Pistaziencreme verteilen',
+        text: 'In einer zweiten Schale 110–120 g Joghurt mit 1 TL Pistazienmus verrühren und nach Geschmack süßen. Vorsichtig auf der weißen Joghurtcreme verstreichen.',
+        photos: [
+          ['./assets/pistazien-dessert/bild-40.jpg', 'Pistazienmus auf Joghurt in einer separaten Schale'],
+          ['./assets/pistazien-dessert/bild-42.jpg', 'Das Pistazienmus wird in den Joghurt gerührt'],
+          ['./assets/pistazien-dessert/bild-44.jpg', 'Ein Löffel Pistaziencreme über der weißen Schicht'],
+          ['./assets/pistazien-dessert/bild-47.jpg', 'Die hellgrüne Creme wird auf dem Joghurt verteilt'],
+        ],
+      },
+      {
+        title: 'Mit Pistazien garnieren',
+        text: 'Nach Wunsch gehackte Pistazien darüberstreuen und das Dessert direkt aus der Form servieren.',
+        photos: [
+          ['./assets/pistazien-dessert/bild-49.jpg', 'Gehackte Pistazien fallen auf die grüne Creme'],
+          ['./assets/pistazien-dessert/bild-50.jpg', 'Pistazienstücke auf der glatten Oberfläche'],
+          ['./assets/pistazien-dessert/bild-53.jpg', 'Ein Löffel zeigt den Schokoboden unter den beiden Cremeschichten'],
+        ],
+      },
+    ],
+  },
 ];
