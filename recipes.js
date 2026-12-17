@@ -828,9 +828,9 @@ const recipes = [
   },
   {
     id: 'spitzkohl-mit-hackfleisch',
-    categories: [],
+    categories: ['Schwein'],
     title: 'Überbackener Spitzkohl mit Hackfleisch und Mozzarella',
-    description: 'Zwei Spitzkohlscheiben garen mit Hackfleisch und Zwiebelringen in einer cremigen Tomaten-Sahne-Soße unter einer goldbraunen Mozzarellakruste.',
+    description: 'Zwei Spitzkohlscheiben garen mit Schweinehackfleisch und Zwiebelringen in einer cremigen Tomaten-Sahne-Soße unter einer goldbraunen Mozzarellakruste.',
     symbol: '🥬',
     sourceUrl: 'https://www.instagram.com/p/Dee9NUPMQNS/',
     cover: ['./assets/spitzkohl-mit-hackfleisch/video-47.jpg', 'Überbackener Spitzkohl mit Mozzarella und Tomaten-Sahne-Soße in einer Schale'],
@@ -849,7 +849,7 @@ const recipes = [
     ingredients: [
       [
         'Spitzkohl für 2 Portionen',
-        ['2 Scheiben Spitzkohl', '2 EL Tomatenmark', '300–350 g Hackfleisch', '1 kleine Zwiebel', 'Salz', 'Pfeffer', '80 g geriebener Mozzarella'],
+        ['2 Scheiben Spitzkohl', '2 EL Tomatenmark', '300–350 g Schweinehackfleisch', '1 kleine Zwiebel', 'Salz', 'Pfeffer', '80 g geriebener Mozzarella'],
       ],
       [
         'Tomaten-Sahne-Soße',
@@ -875,7 +875,7 @@ const recipes = [
       },
       {
         title: 'Hackfleisch verteilen',
-        text: '300–350 g Hackfleisch gleichmäßig auf beide Kohlscheiben verteilen und leicht festdrücken.',
+        text: '300–350 g Schweinehackfleisch gleichmäßig auf beide Kohlscheiben verteilen und leicht festdrücken.',
         photos: [
           ['./assets/spitzkohl-mit-hackfleisch/video-19.jpg', 'Hackfleisch wird auf die erste Kohlscheibe gelegt'],
           ['./assets/spitzkohl-mit-hackfleisch/video-21.jpg', 'Die zweite Portion Hackfleisch kommt auf den Kohl'],
