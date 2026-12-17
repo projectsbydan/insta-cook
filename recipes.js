@@ -1319,4 +1319,91 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'mandel-bananenbrot',
+    title: 'Bananenbrot mit gebrannten Mandeln',
+    description: 'Eine Zimtcreme aus Honig und Mandelmus marmoriert den Bananenteig mit Hafermehl. Obenauf kommen süße Mandelblättchen.',
+    symbol: '🍌',
+    sourceUrl: 'https://www.instagram.com/p/DeBgUUBqhgq/',
+    cover: ['./assets/mandel-bananenbrot/brot.jpg', 'Nahaufnahme der mit Honig und Zimt überzogenen Mandelblättchen auf dem Bananenbrot'],
+    video: './assets/mandel-bananenbrot/rezept.mp4',
+    poster: './assets/mandel-bananenbrot/bild-46.jpg',
+    highlights: [
+      ['./assets/mandel-bananenbrot/bild-19.jpg', 'Bananenteig wird in eine gläserne Kastenform gefüllt'],
+      ['./assets/mandel-bananenbrot/bild-24.jpg', 'Die Oberfläche wird glatt gestrichen'],
+      ['./assets/mandel-bananenbrot/bild-27.jpg', 'Ein Löffel zieht die Zimtcreme durch den Teig'],
+      ['./assets/mandel-bananenbrot/bild-32.jpg', 'Die Marmorierung zieht sich durch die ganze Kastenform'],
+      ['./assets/mandel-bananenbrot/bild-40.jpg', 'Das gebackene Bananenbrot in der Kastenform'],
+      ['./assets/mandel-bananenbrot/bild-42.jpg', 'Ein Löffel verteilt die Mandelblättchen auf dem Brot'],
+      ['./assets/mandel-bananenbrot/bild-46.jpg', 'Fertiges Bananenbrot mit glänzender Mandelkruste auf einem Teller'],
+    ],
+    ingredients: [
+      [
+        'Bananenteig',
+        ['3 reife Bananen', '200 g körniger Frischkäse oder 4 EL Joghurt (auch pflanzlich)', '1 EL Kokosöl', '120 g Hafermehl', '1 Prise Salz', '1 Päckchen Backpulver', '1 EL Honig (optional)'],
+      ],
+      [
+        'Zimtcreme zum Marmorieren',
+        ['1 EL Honig', '1 EL Mandelmus', '2 TL Zimt', '3 EL Wasser'],
+      ],
+      [
+        'Mandel-Topping',
+        ['70 g Mandelblättchen', '1 EL Honig', '1 EL Mandelmus', '2 TL Zimt', '6 EL Wasser'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Bananen pürieren',
+        text: 'Den Backofen auf 180 °C vorheizen. 3 reife Bananen schälen und mit 200 g körnigem Frischkäse oder 4 EL Joghurt glatt pürieren. Pflanzlicher Joghurt eignet sich ebenfalls.',
+      },
+      {
+        title: 'Teig anrühren und einfüllen',
+        text: 'Das Bananenpüree mit 1 EL Kokosöl, 120 g Hafermehl, 1 Prise Salz und 1 Päckchen Backpulver vermischen. Nach Wunsch 1 EL Honig unterrühren. Den Teig in eine Kastenform füllen und glatt streichen.',
+        photos: [
+          ['./assets/mandel-bananenbrot/bild-19.jpg', 'Bananenteig wird in eine gläserne Kastenform gefüllt'],
+          ['./assets/mandel-bananenbrot/bild-21.jpg', 'Ein Teigschaber verteilt den Teig in der Form'],
+          ['./assets/mandel-bananenbrot/bild-24.jpg', 'Die Oberfläche wird glatt gestrichen'],
+        ],
+      },
+      {
+        title: 'Zimtcreme einwirbeln',
+        text: '1 EL Honig, 1 EL Mandelmus, 2 TL Zimt und 3 EL Wasser glatt rühren. Die Creme auf dem Teig verteilen und mit einem Löffel in lockeren Bögen durch den Teig ziehen, sodass ein Marmormuster entsteht.',
+        photos: [
+          ['./assets/mandel-bananenbrot/bild-25.jpg', 'Dunkle Zimtcreme auf dem hellen Bananenteig'],
+          ['./assets/mandel-bananenbrot/bild-27.jpg', 'Ein Löffel zieht die Zimtcreme durch den Teig'],
+          ['./assets/mandel-bananenbrot/bild-29.jpg', 'Der Löffel hebt hellen Teig über die Zimtcreme'],
+          ['./assets/mandel-bananenbrot/bild-31.jpg', 'Helle und dunkle Schlieren am Ende der Form'],
+          ['./assets/mandel-bananenbrot/bild-32.jpg', 'Die Marmorierung zieht sich durch die ganze Kastenform'],
+          ['./assets/mandel-bananenbrot/bild-35.jpg', 'Die Form mit dem marmorierten Teig wird angehoben'],
+        ],
+      },
+      {
+        title: 'Erste 30 Minuten backen',
+        text: 'Das Bananenbrot bei 180 °C zunächst 30 Minuten backen. Währenddessen das Mandel-Topping im nächsten Schritt vorbereiten.',
+        seconds: 30 * 60,
+      },
+      {
+        title: 'Mandel-Topping vorbereiten',
+        text: '70 g Mandelblättchen mit 1 EL Honig, 1 EL Mandelmus, 2 TL Zimt und 6 EL Wasser vermengen.',
+      },
+      {
+        title: 'Weitere 10 Minuten backen',
+        text: 'Nach den ersten 30 Minuten das Topping zum Karamellisieren auf dem Brot verteilen oder für später beiseitestellen. In beiden Fällen bei 180 °C weitere 10 Minuten backen, insgesamt etwa 40 Minuten.',
+        seconds: 10 * 60,
+        photos: [
+          ['./assets/mandel-bananenbrot/bild-39.jpg', 'Gebräuntes Bananenbrot ohne Topping in der Kastenform'],
+        ],
+      },
+      {
+        title: 'Bananenbrot fertigstellen',
+        text: 'Das Brot aus dem Ofen nehmen. Falls das Topping noch nicht mitgebacken wurde, jetzt auf dem heißen Bananenbrot verteilen.',
+        photos: [
+          ['./assets/mandel-bananenbrot/bild-41.jpg', 'Die Mandelmischung wird auf das gebackene Bananenbrot gelöffelt'],
+          ['./assets/mandel-bananenbrot/bild-42.jpg', 'Ein Löffel verteilt die Mandelblättchen auf dem Brot'],
+          ['./assets/mandel-bananenbrot/bild-44.jpg', 'Die Mandelmasse wird bis an den Rand gestrichen'],
+          ['./assets/mandel-bananenbrot/bild-46.jpg', 'Fertiges Bananenbrot mit glänzender Mandelkruste auf einem Teller'],
+        ],
+      },
+    ],
+  },
 ];
