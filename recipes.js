@@ -1240,4 +1240,83 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'bohnencreme',
+    title: 'Weiße Bohnencreme mit Schmorzwiebeln',
+    description: 'Auf die feine Knoblauchcreme aus weißen Bohnen kommen langsam geschmorte Zwiebeln mit Tomatenmark und Paprikapulver.',
+    symbol: '🫘',
+    sourceUrl: 'https://www.instagram.com/p/DfXW7Q5RXi5/',
+    cover: ['./assets/bohnencreme/bild-7.jpg', 'Weiße Bohnencreme mit roten Schmorzwiebeln und grüner Petersilie'],
+    video: './assets/bohnencreme/rezept.mp4',
+    poster: './assets/bohnencreme/bild-7.jpg',
+    highlights: [
+      ['./assets/bohnencreme/bild-18.jpg', 'Feine Zwiebelscheiben fallen in die Pfanne'],
+      ['./assets/bohnencreme/bild-23.jpg', 'Wasser wird aus einem Glas zu den Zwiebeln gegossen'],
+      ['./assets/bohnencreme/bild-28.jpg', 'Die Bohnen werden in den Mixbehälter gefüllt'],
+      ['./assets/bohnencreme/bild-32.jpg', 'Geschälte Knoblauchzehen über dem Mixbehälter'],
+      ['./assets/bohnencreme/bild-49.jpg', 'Die geschmorten Zwiebeln sind gleichmäßig mit der roten Soße überzogen'],
+      ['./assets/bohnencreme/bild-2.jpg', 'Ein Löffel verstreicht die Bohnencreme in einer flachen Schale'],
+      ['./assets/bohnencreme/bild-4.jpg', 'Rote Schmorzwiebeln werden auf die Creme gelöffelt'],
+      ['./assets/bohnencreme/bild-7.jpg', 'Weiße Bohnencreme mit roten Schmorzwiebeln und grüner Petersilie'],
+    ],
+    ingredients: [
+      [
+        'Schmorzwiebeln',
+        ['3–4 weiße Zwiebeln', 'Sonnenblumenöl', 'Etwas Wasser zum Ablöschen', 'Tomatenmark', 'Paprikapulver'],
+      ],
+      [
+        'Bohnencreme',
+        ['1 Dose weiße Bohnen', 'Knoblauch nach Geschmack', 'Etwas Sonnenblumenöl', 'Etwas Wasser', 'Petersilie zum Garnieren (optional)'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Zwiebeln schneiden',
+        text: '3–4 weiße Zwiebeln schälen und in feine Scheiben schneiden.',
+      },
+      {
+        title: 'Zwiebeln langsam schmoren',
+        text: 'Sonnenblumenöl in einer Pfanne erhitzen. Die Scheiben von 3–4 Zwiebeln darin langsam schmoren. Zwischendurch umrühren, mit etwas Wasser ablöschen und weiterschmoren lassen, bis die Zwiebeln weich sind.',
+        photos: [
+          ['./assets/bohnencreme/bild-18.jpg', 'Feine Zwiebelscheiben fallen in die Pfanne'],
+          ['./assets/bohnencreme/bild-20.jpg', 'Die Zwiebeln werden mit einem Holzspatel gewendet'],
+          ['./assets/bohnencreme/bild-22.jpg', 'Die Zwiebeln werden glasig'],
+          ['./assets/bohnencreme/bild-23.jpg', 'Wasser wird aus einem Glas zu den Zwiebeln gegossen'],
+          ['./assets/bohnencreme/bild-25.jpg', 'Ein Glasdeckel wird auf die Pfanne gesetzt'],
+        ],
+      },
+      {
+        title: 'Bohnen fein pürieren',
+        text: 'Während die Zwiebeln schmoren, 1 Dose weiße Bohnen in einem Sieb abtropfen lassen. Knoblauch nach Geschmack schälen. Beides mit etwas Sonnenblumenöl und Wasser in einem leistungsstarken Mixer pürieren. Für eine glatte Creme länger mixen als im Video, bis keine groben Stückchen mehr zu sehen sind.',
+        photos: [
+          ['./assets/bohnencreme/bild-27.jpg', 'Weiße Bohnen aus der Dose tropfen in einem Sieb ab'],
+          ['./assets/bohnencreme/bild-28.jpg', 'Die Bohnen werden in den Mixbehälter gefüllt'],
+          ['./assets/bohnencreme/bild-31.jpg', 'Ein Schälchen Öl über den Bohnen'],
+          ['./assets/bohnencreme/bild-32.jpg', 'Geschälte Knoblauchzehen über dem Mixbehälter'],
+          ['./assets/bohnencreme/bild-33.jpg', 'Knoblauch liegt auf den Bohnen'],
+          ['./assets/bohnencreme/bild-39.jpg', 'Pürierte Bohnen im Mixbehälter'],
+        ],
+      },
+      {
+        title: 'Tomatenmark anrösten und würzen',
+        text: 'Tomatenmark unter die weichen Zwiebeln rühren und kurz mitrösten. Zum Schluss das Paprikapulver unterrühren.',
+        photos: [
+          ['./assets/bohnencreme/bild-43.jpg', 'Tomatenmark am Rand der Pfanne neben den Zwiebeln'],
+          ['./assets/bohnencreme/bild-45.jpg', 'Der Holzspatel verteilt das Tomatenmark'],
+          ['./assets/bohnencreme/bild-47.jpg', 'Die Zwiebeln färben sich rot'],
+          ['./assets/bohnencreme/bild-49.jpg', 'Die geschmorten Zwiebeln sind gleichmäßig mit der roten Soße überzogen'],
+        ],
+      },
+      {
+        title: 'Bohnencreme anrichten',
+        text: 'Die Bohnencreme in einer flachen Schale verstreichen. Die Schmorzwiebeln darauf verteilen und nach Wunsch mit gehackter Petersilie bestreuen.',
+        photos: [
+          ['./assets/bohnencreme/bild-2.jpg', 'Ein Löffel verstreicht die Bohnencreme in einer flachen Schale'],
+          ['./assets/bohnencreme/bild-4.jpg', 'Rote Schmorzwiebeln werden auf die Creme gelöffelt'],
+          ['./assets/bohnencreme/bild-6.jpg', 'Die Zwiebeln werden über der Creme verteilt'],
+          ['./assets/bohnencreme/bild-7.jpg', 'Weiße Bohnencreme mit roten Schmorzwiebeln und grüner Petersilie'],
+        ],
+      },
+    ],
+  },
 ];
