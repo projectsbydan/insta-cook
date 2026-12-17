@@ -2038,4 +2038,101 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'kartoffel-tarte',
+    title: 'Kartoffel-Tarte mit Hähnchen und Champignons',
+    description: 'Ein hoher Rand aus gestampften Kartoffeln umschließt Hähnchen, Champignons und Tomaten unter einer goldbraunen Mozzarellakruste.',
+    symbol: '🥔',
+    sourceUrl: 'https://www.instagram.com/p/DUXiB4Hkpoh/',
+    cover: ['./assets/kartoffel-tarte/tarte.jpg', 'Angeschnittene Kartoffel-Tarte mit Tomaten, Champignons und Käse'],
+    video: './assets/kartoffel-tarte/rezept.mp4',
+    poster: './assets/kartoffel-tarte/bild-52.jpg',
+    highlights: [
+      ['./assets/kartoffel-tarte/bild-3.jpg', 'Ein Glas drückt die Kartoffeln flach'],
+      ['./assets/kartoffel-tarte/bild-13.jpg', 'Ein Pinsel verteilt das Öl'],
+      ['./assets/kartoffel-tarte/bild-23.jpg', 'Leicht gebräunter Boden mit hohem Rand'],
+      ['./assets/kartoffel-tarte/bild-29.jpg', 'Champignonscheiben liegen auf dem Fleisch'],
+      ['./assets/kartoffel-tarte/bild-36.jpg', 'Der gewürzte Eierguss fließt über die Füllung'],
+      ['./assets/kartoffel-tarte/bild-43.jpg', 'Geriebener Käse wird über die Tarte gestreut'],
+      ['./assets/kartoffel-tarte/bild-47.jpg', 'Die fertig gebackene Tarte mit goldbraunem Käse'],
+      ['./assets/kartoffel-tarte/bild-52.jpg', 'Ein Tortenheber zeigt die Füllung über dem Kartoffelboden'],
+    ],
+    ingredients: [
+      [
+        'Kartoffelboden für 5 Portionen',
+        ['700 g Kartoffeln (im Original Spudlight)', '2 EL Olivenöl'],
+      ],
+      [
+        'Füllung und Guss',
+        ['350 g gegarte Hähnchenbrust', '1 Tasse Champignons', '2 Tomaten', '2 Eier', '150 ml fettarme Milch', 'Salz', 'Pfeffer', 'Knoblauchpulver', 'Zwiebelpulver', '80 g leichter Mozzarella'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Kartoffeln kochen',
+        text: '700 g Kartoffeln waschen, mit Schale weich kochen und abgießen. Den Backofen auf 170 °C vorheizen.',
+      },
+      {
+        title: 'Kartoffelboden formen',
+        text: 'Eine runde Springform mit Backpapier auslegen. Die 700 g gekochten Kartoffeln darin mit einem Glas flach drücken. Einen geschlossenen Boden mit hohem Rand formen und mit 2 EL Olivenöl bestreichen.',
+        photos: [
+          ['./assets/kartoffel-tarte/bild-1.jpg', 'Gekochte Kartoffeln fallen in die mit Backpapier ausgelegte Form'],
+          ['./assets/kartoffel-tarte/bild-3.jpg', 'Ein Glas drückt die Kartoffeln flach'],
+          ['./assets/kartoffel-tarte/bild-4.jpg', 'Die Kartoffeln werden über den Boden verteilt'],
+          ['./assets/kartoffel-tarte/bild-10.jpg', 'Mit dem Glas wird ein hoher Kartoffelrand geformt'],
+          ['./assets/kartoffel-tarte/bild-12.jpg', 'Olivenöl fließt auf den Boden'],
+          ['./assets/kartoffel-tarte/bild-13.jpg', 'Ein Pinsel verteilt das Öl'],
+        ],
+      },
+      {
+        title: 'Boden vorbacken',
+        text: 'Den Kartoffelboden bei 170 °C einige Minuten vorbacken, bis er leicht bräunt. Die Form aus dem Ofen nehmen.',
+        photos: [
+          ['./assets/kartoffel-tarte/bild-21.jpg', 'Der Kartoffelboden steht im Ofen'],
+          ['./assets/kartoffel-tarte/bild-23.jpg', 'Leicht gebräunter Boden mit hohem Rand'],
+        ],
+      },
+      {
+        title: 'Füllung vorbereiten',
+        text: '350 g gegarte Hähnchenbrust in kleine Stücke zupfen. 1 Tasse Champignons putzen und in Scheiben schneiden. 2 Tomaten klein schneiden. 80 g leichten Mozzarella reiben.',
+      },
+      {
+        title: 'Kartoffelboden füllen',
+        text: '350 g zerkleinerte Hähnchenbrust auf dem Boden verteilen. Mit 1 Tasse Champignons und den Stücken von 2 Tomaten belegen.',
+        photos: [
+          ['./assets/kartoffel-tarte/bild-24.jpg', 'Zerkleinertes Fleisch wird in den Kartoffelboden gefüllt'],
+          ['./assets/kartoffel-tarte/bild-28.jpg', 'Ein Löffel verteilt die Füllung'],
+          ['./assets/kartoffel-tarte/bild-29.jpg', 'Champignonscheiben liegen auf dem Fleisch'],
+          ['./assets/kartoffel-tarte/bild-31.jpg', 'Tomaten werden auf den Pilzen verteilt'],
+        ],
+      },
+      {
+        title: 'Eierguss und Käse dazugeben',
+        text: '2 Eier mit 150 ml fettarmer Milch verquirlen. Mit Salz, Pfeffer, Knoblauchpulver und Zwiebelpulver würzen. Den Guss über die Füllung gießen und mit 80 g geriebenem Mozzarella bestreuen.',
+        photos: [
+          ['./assets/kartoffel-tarte/bild-36.jpg', 'Der gewürzte Eierguss fließt über die Füllung'],
+          ['./assets/kartoffel-tarte/bild-39.jpg', 'Die Eiermischung wird in die runde Form gegossen'],
+          ['./assets/kartoffel-tarte/bild-43.jpg', 'Geriebener Käse wird über die Tarte gestreut'],
+        ],
+      },
+      {
+        title: 'Tarte backen',
+        text: 'Die gefüllte Tarte bei 170 °C 40–45 Minuten backen. Nach 40 Minuten prüfen, ob der Guss in der Mitte gestockt und der Käse goldbraun ist. Bei Bedarf bis zu 5 Minuten weiterbacken.',
+        seconds: 40 * 60,
+        photos: [
+          ['./assets/kartoffel-tarte/bild-44.jpg', 'Die gefüllte Tarte im Backofen'],
+          ['./assets/kartoffel-tarte/bild-47.jpg', 'Die fertig gebackene Tarte mit goldbraunem Käse'],
+        ],
+      },
+      {
+        title: 'Tarte servieren',
+        text: 'Den Springformrand lösen und die Tarte in 5 Portionen schneiden.',
+        photos: [
+          ['./assets/kartoffel-tarte/bild-49.jpg', 'Die Kartoffel-Tarte wird angeschnitten'],
+          ['./assets/kartoffel-tarte/bild-51.jpg', 'Ein Stück wird aus der Tarte gehoben'],
+          ['./assets/kartoffel-tarte/bild-52.jpg', 'Ein Tortenheber zeigt die Füllung über dem Kartoffelboden'],
+        ],
+      },
+    ],
+  },
 ];
