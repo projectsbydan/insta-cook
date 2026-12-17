@@ -999,4 +999,137 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'zimtzoepfe',
+    title: 'Kleine Zimtzöpfe mit Frischkäseglasur',
+    description: 'Weicher Hefeteig mit Zimtbutter wird um ein Stäbchen geflochten und nach dem Backen mit Frischkäseglasur verziert.',
+    symbol: '🥮',
+    sourceUrl: 'https://www.instagram.com/p/DgVi3kCvYma/',
+    cover: ['./assets/zimtzoepfe/video-13.25s.jpg', 'Ein goldbrauner Zimtzopf mit weißer Glasur wird hochgehalten'],
+    video: './assets/zimtzoepfe/rezept.mp4',
+    poster: './assets/zimtzoepfe/video-13.25s.jpg',
+    highlights: [
+      ['./assets/zimtzoepfe/video-0s.jpg', 'Zimtfüllung auf der unteren Hälfte eines runden Teigstücks'],
+      ['./assets/zimtzoepfe/video-3.25s.jpg', 'Ein dünnes Stäbchen liegt quer über der Mitte der Streifen'],
+      ['./assets/zimtzoepfe/video-5.75s.jpg', 'Die Teigenden bilden ein Flechtmuster'],
+      ['./assets/zimtzoepfe/video-8.5s.jpg', 'Der geformte Zopf ohne Stäbchen'],
+      ['./assets/zimtzoepfe/video-10.25s.jpg', 'Mehrere Zöpfe liegen mit Abstand auf dem Blech'],
+      ['./assets/zimtzoepfe/video-11.25s.jpg', 'Ein Spritzbeutel zieht helle Linien über das Gebäck'],
+      ['./assets/zimtzoepfe/video-13.25s.jpg', 'Ein goldbrauner Zimtzopf mit weißer Glasur wird hochgehalten'],
+    ],
+    ingredients: [
+      [
+        'Hefeteig (volle Teigmenge nach MÉSIKA)',
+        ['240 g lauwarme Milch', '100 g Zucker', '9 g Instant-Trockenhefe', '2 große Eier', '113 g weiche ungesalzene Butter', '120 g Naturjoghurt oder saure Sahne', '560–630 g Weizenmehl', '6 g Salz', 'Etwas Fett für die Schüssel', 'Etwas Mehl für die Arbeitsfläche'],
+      ],
+      [
+        'Zimtfüllung',
+        ['170 g weiche ungesalzene Butter', '165 g brauner Zucker', '16 g gemahlener Zimt', '5 g Vanilleextrakt (optional)'],
+      ],
+      [
+        'Frischkäseglasur',
+        ['85 g weiche ungesalzene Butter', '140 g zimmerwarmer Frischkäse', '120 g Puderzucker', '5 g Vanilleextrakt', '15 g Schlagsahne, bei Bedarf etwas mehr'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Hefe ansetzen',
+        text: '240 g lauwarme Milch mit 9 g Instant-Trockenhefe und etwa 12 g der insgesamt 100 g Zucker verrühren. Etwa 10 Minuten stehen lassen, bis sich Schaum bildet.',
+        seconds: 10 * 60,
+      },
+      {
+        title: 'Hefeteig mischen',
+        text: '2 große Eier, 113 g weiche Butter, 120 g Naturjoghurt oder saure Sahne und die restlichen 88 g Zucker unter die Hefemilch rühren. Nach und nach 560 g Weizenmehl und 6 g Salz einarbeiten.',
+      },
+      {
+        title: 'Teig kneten',
+        text: 'Mit dem Knethaken 8–10 Minuten kneten. Nach 8 Minuten prüfen, ob der Teig glatt und geschmeidig ist. Nur bei Bedarf nach und nach bis zu 70 g weiteres Mehl einarbeiten. Der Teig darf leicht kleben.',
+        seconds: 8 * 60,
+      },
+      {
+        title: 'Teig gehen lassen',
+        text: 'Eine Schüssel leicht einfetten. Den Teig hineingeben und abgedeckt an einem warmen Ort etwa 1 Stunde gehen lassen, bis sich sein Volumen verdoppelt hat.',
+        seconds: 60 * 60,
+      },
+      {
+        title: 'Teig kühlen',
+        text: 'Den Teig sanft herunterdrücken und abgedeckt mindestens 30 Minuten oder über Nacht in den Kühlschrank stellen.',
+        seconds: 30 * 60,
+      },
+      {
+        title: 'Zimtbutter anrühren',
+        text: '170 g weiche Butter mit 165 g braunem Zucker und 16 g gemahlenem Zimt zu einer streichfähigen Creme verrühren. Nach Wunsch 5 g Vanilleextrakt untermischen.',
+      },
+      {
+        title: 'Teig portionieren und füllen',
+        text: 'Die Arbeitsfläche leicht bemehlen. Den gekühlten Teig in gleich große Portionen teilen und jede rund ausrollen. Die Zimtbutter jeweils auf einer Hälfte verstreichen, dabei einen schmalen Rand frei lassen. Die andere Hälfte darüberklappen und leicht andrücken.',
+        photos: [
+          ['./assets/zimtzoepfe/video-0s.jpg', 'Zimtfüllung auf der unteren Hälfte eines runden Teigstücks'],
+          ['./assets/zimtzoepfe/video-0.5s.jpg', 'Die freie Teighälfte wird über die Füllung geklappt'],
+          ['./assets/zimtzoepfe/video-0.75s.jpg', 'Die Teigränder liegen aufeinander'],
+        ],
+      },
+      {
+        title: 'Streifen schneiden',
+        text: 'Jeden Halbkreis parallel zur geraden Kante in gleich breite Streifen schneiden. Die Streifen nebeneinander liegen lassen. Ein dünnes, glattes Stäbchen quer über die Streifen legen, sodass es jeden Streifen in der Mitte kreuzt.',
+        photos: [
+          ['./assets/zimtzoepfe/video-1s.jpg', 'Ein Teigrad schneidet den ersten Streifen'],
+          ['./assets/zimtzoepfe/video-1.75s.jpg', 'Mehrere parallele Schnitte im gefüllten Halbkreis'],
+          ['./assets/zimtzoepfe/video-2.75s.jpg', 'Die Streifen bleiben in ihrer ursprünglichen Reihenfolge liegen'],
+          ['./assets/zimtzoepfe/video-3.25s.jpg', 'Ein dünnes Stäbchen liegt quer über der Mitte der Streifen'],
+        ],
+      },
+      {
+        title: 'Zöpfe flechten',
+        text: 'Am kürzesten Streifen beginnen. Erst das linke, dann das rechte Ende über das Stäbchen legen, sodass sie sich kreuzen. Streifen für Streifen zur geraden Kante hin weiterflechten. Jedes neue Paar überlappt das vorherige.',
+        photos: [
+          ['./assets/zimtzoepfe/video-3.5s.jpg', 'Ein Ende des kürzesten Streifens wird über das Stäbchen gelegt'],
+          ['./assets/zimtzoepfe/video-4s.jpg', 'Das gegenüberliegende Ende kreuzt den ersten Streifen'],
+          ['./assets/zimtzoepfe/video-4.5s.jpg', 'Die ersten Enden überlappen sich am Stäbchen'],
+          ['./assets/zimtzoepfe/video-5s.jpg', 'Der nächste Streifen wird über die Mitte gezogen'],
+          ['./assets/zimtzoepfe/video-5.75s.jpg', 'Die Teigenden bilden ein Flechtmuster'],
+          ['./assets/zimtzoepfe/video-6.5s.jpg', 'Die letzten langen Streifen liegen noch seitlich'],
+          ['./assets/zimtzoepfe/video-7s.jpg', 'Das letzte Teigende wird über den Zopf gelegt'],
+        ],
+      },
+      {
+        title: 'Auf das Blech setzen',
+        text: 'Den Zopf mit einer Hand stützen und das Stäbchen vorsichtig der Länge nach herausziehen. Die Zöpfe mit Abstand auf ein mit Backpapier belegtes Blech setzen.',
+        photos: [
+          ['./assets/zimtzoepfe/video-7.5s.jpg', 'Eine Hand stützt den Zopf auf dem Stäbchen'],
+          ['./assets/zimtzoepfe/video-8s.jpg', 'Das Stäbchen wird aus dem Zopf gezogen'],
+          ['./assets/zimtzoepfe/video-8.5s.jpg', 'Der geformte Zopf ohne Stäbchen'],
+          ['./assets/zimtzoepfe/video-9.5s.jpg', 'Ein Zopf wird auf Backpapier gesetzt'],
+          ['./assets/zimtzoepfe/video-10.25s.jpg', 'Mehrere Zöpfe liegen mit Abstand auf dem Blech'],
+        ],
+      },
+      {
+        title: 'Nochmals gehen lassen',
+        text: 'Die Zöpfe locker abdecken und 20–30 Minuten gehen lassen. Nach 20 Minuten prüfen, ob sie sichtbar aufgegangen sind. Währenddessen den Ofen auf 175 °C vorheizen.',
+        seconds: 20 * 60,
+      },
+      {
+        title: 'Goldbraun backen',
+        text: 'Die kleinen Zöpfe bei 175 °C backen, bis sie goldbraun und auch in der Mitte durchgebacken sind. Frühzeitig kontrollieren, da die kleinen Zöpfe schneller garen als das große Brot im Originalrezept. Etwas abkühlen lassen.',
+        photos: [
+          ['./assets/zimtzoepfe/video-10.5s.jpg', 'Goldbraune Zöpfe mit dunklen Zimtstreifen auf Backpapier'],
+          ['./assets/zimtzoepfe/video-11s.jpg', 'Die gebackenen Zimtzöpfe vor dem Glasieren'],
+        ],
+      },
+      {
+        title: 'Frischkäseglasur aufschlagen',
+        text: '85 g weiche Butter mit 140 g zimmerwarmem Frischkäse glatt rühren. 120 g Puderzucker und 5 g Vanilleextrakt einarbeiten und luftig aufschlagen. 15 g Schlagsahne unterrühren. Für eine dünnere Glasur teelöffelweise mehr Sahne zugeben.',
+      },
+      {
+        title: 'Zöpfe glasieren',
+        text: 'Die Glasur in einen Spritzbeutel füllen und im Zickzack über die noch leicht warmen Zimtzöpfe ziehen.',
+        photos: [
+          ['./assets/zimtzoepfe/video-11.25s.jpg', 'Ein Spritzbeutel zieht helle Linien über das Gebäck'],
+          ['./assets/zimtzoepfe/video-12s.jpg', 'Die Glasur bedeckt den Zopf in Streifen'],
+          ['./assets/zimtzoepfe/video-12.5s.jpg', 'Glasierte Zimtzöpfe auf dem Blech'],
+          ['./assets/zimtzoepfe/video-13.25s.jpg', 'Ein goldbrauner Zimtzopf mit weißer Glasur wird hochgehalten'],
+        ],
+      },
+    ],
+  },
 ];
