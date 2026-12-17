@@ -817,4 +817,103 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'spitzkohl-mit-hackfleisch',
+    title: 'Überbackener Spitzkohl mit Hackfleisch und Mozzarella',
+    description: 'Zwei Spitzkohlscheiben garen mit Hackfleisch und Zwiebelringen in einer cremigen Tomaten-Sahne-Soße unter einer goldbraunen Mozzarellakruste.',
+    symbol: '🥬',
+    sourceUrl: 'https://www.instagram.com/p/Dee9NUPMQNS/',
+    cover: ['./assets/spitzkohl-mit-hackfleisch/video-47.jpg', 'Überbackener Spitzkohl mit Mozzarella und Tomaten-Sahne-Soße in einer Schale'],
+    video: './assets/spitzkohl-mit-hackfleisch/rezept.mp4',
+    poster: './assets/spitzkohl-mit-hackfleisch/video-47.jpg',
+    highlights: [
+      ['./assets/spitzkohl-mit-hackfleisch/video-8.jpg', 'Die zweite Kohlscheibe kommt in die Form'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-15.jpg', 'Ein Pinsel verteilt das Tomatenmark'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-23.jpg', 'Eine Metallpresse drückt das Hackfleisch flach'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-26.jpg', 'Feine Zwiebelringe fallen auf das Hackfleisch'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-31.jpg', 'Geriebener Käse wird auf den Zwiebeln verteilt'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-36.jpg', 'Die Soße fließt neben den Kohl in die Form'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-43.jpg', 'Ein Löffel schöpft Soße aus der Form'],
+      ['./assets/spitzkohl-mit-hackfleisch/video-47.jpg', 'Überbackener Spitzkohl mit Mozzarella und Tomaten-Sahne-Soße in einer Schale'],
+    ],
+    ingredients: [
+      [
+        'Spitzkohl für 2 Portionen',
+        ['2 Scheiben Spitzkohl', '2 EL Tomatenmark', '300–350 g Hackfleisch', '1 kleine Zwiebel', 'Salz', 'Pfeffer', '80 g geriebener Mozzarella'],
+      ],
+      [
+        'Tomaten-Sahne-Soße',
+        ['300 ml Sahne', '2 EL Tomatenmark', '30 ml Sojasoße', '1 TL Speisestärke', 'Pfeffer'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Ofen und Zwiebel vorbereiten',
+        text: 'Den Backofen auf 180 °C Ober-/Unterhitze vorheizen. 1 kleine Zwiebel schälen und in feine Ringe schneiden.',
+      },
+      {
+        title: 'Spitzkohl bestreichen',
+        text: '2 Scheiben Spitzkohl nebeneinander in eine Auflaufform legen und mit insgesamt 2 EL Tomatenmark bestreichen.',
+        photos: [
+          ['./assets/spitzkohl-mit-hackfleisch/video-7.jpg', 'Die erste Kohlscheibe wird in die Auflaufform gelegt'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-8.jpg', 'Die zweite Kohlscheibe kommt in die Form'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-10.jpg', 'Tomatenmark wird auf die erste Scheibe gedrückt'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-13.jpg', 'Tomatenmark auf beiden Kohlscheiben'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-15.jpg', 'Ein Pinsel verteilt das Tomatenmark'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-18.jpg', 'Beide Scheiben sind mit Tomatenmark bestrichen'],
+        ],
+      },
+      {
+        title: 'Hackfleisch verteilen',
+        text: '300–350 g Hackfleisch gleichmäßig auf beide Kohlscheiben verteilen und leicht festdrücken.',
+        photos: [
+          ['./assets/spitzkohl-mit-hackfleisch/video-19.jpg', 'Hackfleisch wird auf die erste Kohlscheibe gelegt'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-21.jpg', 'Die zweite Portion Hackfleisch kommt auf den Kohl'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-23.jpg', 'Eine Metallpresse drückt das Hackfleisch flach'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-25.jpg', 'Das Hackfleisch bedeckt beide Kohlscheiben'],
+        ],
+      },
+      {
+        title: 'Mit Zwiebeln und Mozzarella belegen',
+        text: 'Die Ringe von 1 kleinen Zwiebel auf dem Hackfleisch verteilen. Mit Salz und Pfeffer würzen und mit 80 g geriebenem Mozzarella bestreuen.',
+        photos: [
+          ['./assets/spitzkohl-mit-hackfleisch/video-26.jpg', 'Feine Zwiebelringe fallen auf das Hackfleisch'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-28.jpg', 'Die belegten Scheiben werden mit einer Mühle gewürzt'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-31.jpg', 'Geriebener Käse wird auf den Zwiebeln verteilt'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-33.jpg', 'Beide Scheiben sind mit Käse bedeckt'],
+        ],
+      },
+      {
+        title: 'Soße anrühren',
+        text: '300 ml Sahne mit 2 EL Tomatenmark, 30 ml Sojasoße und 1 TL Speisestärke glatt rühren. Mit Pfeffer würzen und die Soße um die Kohlscheiben herum in die Form gießen.',
+        photos: [
+          ['./assets/spitzkohl-mit-hackfleisch/video-35.jpg', 'Die Soße wird in einem Messbecher verrührt'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-36.jpg', 'Die Soße fließt neben den Kohl in die Form'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-39.jpg', 'Die Soße umgibt beide Kohlscheiben'],
+        ],
+      },
+      {
+        title: 'Abgedeckt garen',
+        text: 'Die Auflaufform abdecken und den Spitzkohl bei 180 °C Ober-/Unterhitze etwa 35 Minuten garen.',
+        seconds: 35 * 60,
+      },
+      {
+        title: 'Goldbraun überbacken',
+        text: 'Die Abdeckung entfernen und den Spitzkohl bei 180 °C Ober-/Unterhitze weitere 10 Minuten überbacken, bis der Mozzarella goldbraun, der Kohl weich und das Hackfleisch durchgegart ist.',
+        seconds: 10 * 60,
+        photos: [
+          ['./assets/spitzkohl-mit-hackfleisch/video-41.jpg', 'Die Form mit dem überbackenen Spitzkohl wird aus dem Ofen genommen'],
+        ],
+      },
+      {
+        title: 'Mit Soße servieren',
+        text: 'Je eine überbackene Spitzkohlscheibe in eine Schale heben und mit der Tomaten-Sahne-Soße aus der Form servieren.',
+        photos: [
+          ['./assets/spitzkohl-mit-hackfleisch/video-43.jpg', 'Ein Löffel schöpft Soße aus der Form'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-45.jpg', 'Eine überbackene Scheibe wird in eine Schale gehoben'],
+          ['./assets/spitzkohl-mit-hackfleisch/video-47.jpg', 'Überbackener Spitzkohl mit Mozzarella und Tomaten-Sahne-Soße in einer Schale'],
+        ],
+      },
+    ],
+  },
 ];
