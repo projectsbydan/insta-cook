@@ -1931,4 +1931,111 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'pekannusskuchen',
+    title: 'Pekannusskuchen mit Banane und Zimt',
+    description: 'Grob gehackte Pekannüsse geben dem saftigen Rührkuchen aus Dinkelvollkornmehl, gemahlenen Haselnüssen und reifer Banane Biss.',
+    symbol: '🥜',
+    sourceUrl: 'https://www.instagram.com/p/DWglOWBjM8i/',
+    cover: ['./assets/pekannusskuchen/kuchen.jpg', 'Kuchenscheibe mit sichtbaren Pekannussstücken und Puderzucker'],
+    video: './assets/pekannusskuchen/rezept.mp4',
+    poster: './assets/pekannusskuchen/bild-53.jpg',
+    highlights: [
+      ['./assets/pekannusskuchen/bild-15.jpg', 'Mehl rieselt über die gemahlenen Nüsse'],
+      ['./assets/pekannusskuchen/bild-33.jpg', 'Ein Schneebesen verrührt die feuchten Zutaten'],
+      ['./assets/pekannusskuchen/bild-34.jpg', 'Die flüssige Mischung wird über die trockenen Zutaten gegossen'],
+      ['./assets/pekannusskuchen/bild-44.jpg', 'Ein Messer hackt die Pekannüsse grob'],
+      ['./assets/pekannusskuchen/bild-48.jpg', 'Die Pekannüsse werden unter den Teig gehoben'],
+      ['./assets/pekannusskuchen/bild-51.jpg', 'Die gefüllte Kastenform auf der Arbeitsfläche'],
+      ['./assets/pekannusskuchen/bild-1.jpg', 'Der mit Puderzucker bestäubte Kuchen wird in Scheiben geschnitten'],
+      ['./assets/pekannusskuchen/bild-53.jpg', 'Kuchenscheibe mit sichtbaren Pekannussstücken und Puderzucker'],
+    ],
+    ingredients: [
+      [
+        'Chia-Mischung',
+        ['2 EL Chiasamen', '6 EL Wasser'],
+      ],
+      [
+        'Trockene Zutaten',
+        ['300 g Dinkelvollkornmehl', '150 g gemahlene Haselnüsse', '100 g Zucker', '2 TL Backpulver', '1 TL Natron', '1 EL Zimt'],
+      ],
+      [
+        'Feuchte Zutaten',
+        ['1 sehr reife Banane', '60 g Rapsöl', '340 ml Pflanzendrink', '1 TL Apfelessig'],
+      ],
+      [
+        'Zum Unterheben und Bestäuben',
+        ['120 g Pekannüsse', 'Puderzucker (optional)'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Chiasamen quellen lassen',
+        text: '2 EL Chiasamen mit 6 EL Wasser verrühren und 10 Minuten quellen lassen.',
+        seconds: 10 * 60,
+      },
+      {
+        title: 'Trockene Zutaten mischen',
+        text: '300 g Dinkelvollkornmehl, 150 g gemahlene Haselnüsse, 100 g Zucker, 2 TL Backpulver, 1 TL Natron und 1 EL Zimt in einer großen Schüssel vermischen.',
+        photos: [
+          ['./assets/pekannusskuchen/bild-13.jpg', 'Gemahlene Nüsse werden in eine Schüssel gegeben'],
+          ['./assets/pekannusskuchen/bild-15.jpg', 'Mehl rieselt über die gemahlenen Nüsse'],
+          ['./assets/pekannusskuchen/bild-17.jpg', 'Die trockenen Zutaten werden vermischt'],
+        ],
+      },
+      {
+        title: 'Feuchte Zutaten verrühren',
+        text: '1 sehr reife Banane schälen und in einer zweiten Schüssel mit einer Gabel fein zerdrücken. Mit 340 ml Pflanzendrink, 60 g Rapsöl, 1 TL Apfelessig und den gequollenen Chiasamen verrühren.',
+        photos: [
+          ['./assets/pekannusskuchen/bild-21.jpg', 'Eine Banane wird über einer Metallschüssel geschält'],
+          ['./assets/pekannusskuchen/bild-25.jpg', 'Die Banane wird in der Schüssel zerdrückt'],
+          ['./assets/pekannusskuchen/bild-27.jpg', 'Pflanzendrink wird in die Schüssel gegossen'],
+          ['./assets/pekannusskuchen/bild-28.jpg', 'Öl fließt aus einer Flasche in die Schüssel'],
+          ['./assets/pekannusskuchen/bild-33.jpg', 'Ein Schneebesen verrührt die feuchten Zutaten'],
+        ],
+      },
+      {
+        title: 'Teig zusammenführen',
+        text: 'Die feuchten Zutaten zu den trockenen gießen und kurz verrühren, bis keine trockenen Mehlstellen mehr zu sehen sind.',
+        photos: [
+          ['./assets/pekannusskuchen/bild-34.jpg', 'Die flüssige Mischung wird über die trockenen Zutaten gegossen'],
+          ['./assets/pekannusskuchen/bild-36.jpg', 'Der Teig wird mit einem Löffel verrührt'],
+        ],
+      },
+      {
+        title: 'Pekannüsse unterheben',
+        text: '120 g Pekannüsse grob hacken und unter den Teig heben.',
+        photos: [
+          ['./assets/pekannusskuchen/bild-41.jpg', 'Pekannüsse liegen auf einem Holzbrett'],
+          ['./assets/pekannusskuchen/bild-44.jpg', 'Ein Messer hackt die Pekannüsse grob'],
+          ['./assets/pekannusskuchen/bild-46.jpg', 'Die Nussstücke fallen vom Brett in die Schüssel'],
+          ['./assets/pekannusskuchen/bild-48.jpg', 'Die Pekannüsse werden unter den Teig gehoben'],
+        ],
+      },
+      {
+        title: 'Teig in der Form ruhen lassen',
+        text: 'Eine Kastenform einfetten oder mit Backpapier auslegen. Den Teig einfüllen und 20 Minuten ruhen lassen. In der Zwischenzeit den Backofen auf 180 °C Ober-/Unterhitze vorheizen.',
+        seconds: 20 * 60,
+        photos: [
+          ['./assets/pekannusskuchen/bild-49.jpg', 'Teig fällt in die mit Backpapier ausgelegte Kastenform'],
+          ['./assets/pekannusskuchen/bild-50.jpg', 'Die Kastenform wird mit Nusskuchenteig gefüllt'],
+          ['./assets/pekannusskuchen/bild-51.jpg', 'Die gefüllte Kastenform auf der Arbeitsfläche'],
+        ],
+      },
+      {
+        title: 'Kuchen backen',
+        text: 'Bei 180 °C Ober-/Unterhitze 50–60 Minuten backen. Nach 50 Minuten ein Holzstäbchen in die Mitte stecken. Haftet noch feuchter Teig daran, weiterbacken und die Probe wiederholen.',
+        seconds: 50 * 60,
+      },
+      {
+        title: 'Auskühlen lassen und servieren',
+        text: 'Den Kuchen vollständig auskühlen lassen. Nach Wunsch mit Puderzucker bestäuben und in Scheiben schneiden.',
+        photos: [
+          ['./assets/pekannusskuchen/bild-1.jpg', 'Der mit Puderzucker bestäubte Kuchen wird in Scheiben geschnitten'],
+          ['./assets/pekannusskuchen/bild-5.jpg', 'Eine Scheibe wird vom Kuchen abgehoben'],
+          ['./assets/pekannusskuchen/bild-53.jpg', 'Kuchenscheibe mit sichtbaren Pekannussstücken und Puderzucker'],
+        ],
+      },
+    ],
+  },
 ];
