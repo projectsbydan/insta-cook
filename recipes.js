@@ -1,6 +1,7 @@
 const recipes = [
   {
     id: 'ribeye-honigbutter',
+    categories: ['Rind'],
     title: 'Ribeye-Würfel mit Honigbutter',
     symbol: '🥩',
     description: 'Scharf angebratene Ribeye-Würfel in würziger Honigbutter, serviert mit cremigem Kartoffelpüree und zarten Möhren.',
@@ -92,6 +93,7 @@ const recipes = [
 
   {
     id: 'rinderschmorbraten', title: 'Rinderschmorbraten mit Rotwein', symbol: '🥩',
+    categories: ['Rind'],
     description: 'Zart geschmorte Rinderschulter mit Kartoffeln, Möhren und Staudensellerie in Rotweinsauce.',
     cover: ['./assets/rinderschmorbraten/anrichten.jpg', 'Rinderschmorbraten mit Kartoffeln, Möhren und Kartoffelpüree'],
     sourceUrl: 'https://www.instagram.com/reel/DePcI7bJ781/',
@@ -232,6 +234,7 @@ const recipes = [
   },
   {
     id: 'chili-ruehrei',
+    categories: ['Eier', 'Vegetarisch'],
     title: 'Chili-Rührei in Rosenform',
     description: 'Verquirlte Eier mit Frühlingszwiebeln und Chiliflocken, in der Pfanne zur Rose geformt.',
     symbol: '🍳',
@@ -290,6 +293,7 @@ const recipes = [
   },
   {
     id: 'toskanisches-haehnchen',
+    categories: ['Hähnchen'],
     title: 'Toskanisches Hähnchen mit knusprigen Kartoffeln',
     description: 'Goldbraune Hähnchenbrust in Parmesan-Sahne-Sauce mit getrockneten Tomaten und knusprigen Ofenkartoffeln für zwei Personen.',
     symbol: '🍗',
@@ -412,6 +416,7 @@ const recipes = [
   },
   {
     id: 'japanischer-kartoffelsalat',
+    categories: ['Schwein'],
     title: 'Japanischer Kartoffelsalat mit Ei und Speck',
     description: 'Cremiger Kartoffelsalat mit Ei, knusprigem Speck und Gurke in einem Joghurt-Dijon-Dressing für drei Portionen.',
     symbol: '🥔',
@@ -489,6 +494,7 @@ const recipes = [
   },
   {
     id: 'dattel-schokoriegel',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Dattel-Schokoriegel mit Kürbis- und Sonnenblumenkernen',
     description: 'Kürbis- und Sonnenblumenkerne werden mit Datteln zu einem Boden gemixt und mit dunkler Schokolade überzogen.',
     symbol: '🍫',
@@ -545,6 +551,7 @@ const recipes = [
   },
   {
     id: 'zitronenhaehnchen',
+    categories: ['Hähnchen'],
     title: 'Griechisches Zitronenhähnchen mit Kartoffeln',
     description: 'Die Kartoffeln garen unter knusprigen Hähnchenoberkeulen in einer Sauce aus Bio-Zitronen, Knoblauch und Olivenöl.',
     symbol: '🍋',
@@ -641,6 +648,7 @@ const recipes = [
   },
   {
     id: 'bananen-walnuss-cookies',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Bananen-Walnuss-Cookies mit Datteln',
     description: 'Neun weiche Haferflocken-Cookies mit Banane, Datteln und knackigen Walnüssen, verziert mit Zartbitterschokolade und Pistazien.',
     symbol: '🍪',
@@ -731,6 +739,7 @@ const recipes = [
   },
   {
     id: 'suesskartoffel-quiche',
+    categories: ['Eier', 'Vegetarisch'],
     title: 'Süßkartoffel-Quiche mit Spinat und Feta',
     description: 'Zerdrückte Süßkartoffeln bilden den Boden für eine Füllung aus Kichererbsen, Spinat, Frühlingszwiebeln, Feta und Eiern.',
     symbol: '🍠',
@@ -819,6 +828,7 @@ const recipes = [
   },
   {
     id: 'spitzkohl-mit-hackfleisch',
+    categories: [],
     title: 'Überbackener Spitzkohl mit Hackfleisch und Mozzarella',
     description: 'Zwei Spitzkohlscheiben garen mit Hackfleisch und Zwiebelringen in einer cremigen Tomaten-Sahne-Soße unter einer goldbraunen Mozzarellakruste.',
     symbol: '🥬',
@@ -918,6 +928,7 @@ const recipes = [
   },
   {
     id: 'rote-bete-salat',
+    categories: ['Vegetarisch'],
     title: 'Rote-Bete-Salat mit Granatapfel und Walnüssen',
     description: 'Granatapfelkerne und Walnüsse geben der weichen Roten Bete Biss. Frische Petersilie und ein Dressing aus Granatapfelsirup, Zitronensaft und Olivenöl runden den Salat ab.',
     symbol: '🥗',
@@ -1001,6 +1012,7 @@ const recipes = [
   },
   {
     id: 'zimtzoepfe',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Kleine Zimtzöpfe mit Frischkäseglasur',
     description: 'Weicher Hefeteig mit Zimtbutter wird um ein Stäbchen geflochten und nach dem Backen mit Frischkäseglasur verziert.',
     symbol: '🥮',
@@ -1134,6 +1146,7 @@ const recipes = [
   },
   {
     id: 'shawarma-haehnchen',
+    categories: ['Hähnchen'],
     title: 'Shawarma-Hähnchen mit Jasminreis und Feta',
     description: 'Gewürzte Hähnchenoberkeulen garen im Ofen auf Jasminreis mit Tomaten und Paprika. Zum Schluss kommen Spinat, Zitrone, Feta und Petersilie dazu.',
     symbol: '🍗',
@@ -1242,6 +1255,7 @@ const recipes = [
   },
   {
     id: 'bohnencreme',
+    categories: ['Vegetarisch'],
     title: 'Weiße Bohnencreme mit Schmorzwiebeln',
     description: 'Auf die feine Knoblauchcreme aus weißen Bohnen kommen langsam geschmorte Zwiebeln mit Tomatenmark und Paprikapulver.',
     symbol: '🫘',
@@ -1321,6 +1335,7 @@ const recipes = [
   },
   {
     id: 'mandel-bananenbrot',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Bananenbrot mit gebrannten Mandeln',
     description: 'Eine Zimtcreme aus Honig und Mandelmus marmoriert den Bananenteig mit Hafermehl. Obenauf kommen süße Mandelblättchen.',
     symbol: '🍌',
@@ -1408,6 +1423,7 @@ const recipes = [
   },
   {
     id: 'zimt-bananenbrot',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Bananenbrot mit Zimtstrudel und Streuseln',
     description: 'Durch den Teig aus reifen Bananen und Pflanzenmilch zieht sich eine Zimt-Zucker-Spirale. Knusprige Zimtstreusel bilden die Kruste.',
     symbol: '🍌',
@@ -1501,6 +1517,7 @@ const recipes = [
   },
   {
     id: 'kartoffel-quiche',
+    categories: ['Eier', 'Vegetarisch'],
     title: 'Kartoffel-Quiche mit Spinat und Feta',
     description: 'Ein Boden aus zerdrückten Kartoffeln trägt Eier, Spitzpaprika, Tomaten und Spinat unter einer goldbraunen Käsekruste.',
     nutrition: 'Nährwerte laut Vorlage für beide Portionen zusammen · 932 kcal · 38 g Fett · 68 g Kohlenhydrate · 70 g Protein',
@@ -1598,6 +1615,7 @@ const recipes = [
   },
   {
     id: 'ofenpfannkuchen',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Ofenpfannkuchen vom Blech',
     description: 'Der Pfannkuchen backt auf dem ganzen Blech und lässt sich nach Belieben füllen, etwa mit Schokolade und frischen Erdbeeren.',
     symbol: '🥞',
@@ -1679,6 +1697,7 @@ const recipes = [
   },
   {
     id: 'airfryer-haehnchen',
+    categories: ['Hähnchen'],
     title: 'Knusprige Hähnchenstreifen aus dem Airfryer',
     description: 'Dünne Hähnchenstreifen bekommen eine knusprige Cornflakes-Panade und nach der Hälfte der Garzeit eine Schicht Parmesan.',
     symbol: '🍗',
@@ -1760,6 +1779,7 @@ const recipes = [
   },
   {
     id: 'kartoffel-muffins',
+    categories: ['Eier'],
     title: 'Eiermuffins mit Kartoffelboden und Putenbacon',
     description: 'In jeder Muffinmulde bildet eine zerdrückte Kartoffel den Boden für Eier, körnigen Frischkäse, zweierlei Paprika und Mozzarella.',
     symbol: '🥔',
@@ -1849,6 +1869,7 @@ const recipes = [
   },
   {
     id: 'pistazien-dessert',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Schoko-Bananen-Dessert mit Pistaziencreme',
     description: 'Auf einem dünnen Schoko-Bananen-Boden liegen zwei Schichten Joghurtcreme, eine pur und eine mit Pistazienmus.',
     symbol: '🍫',
@@ -1933,6 +1954,7 @@ const recipes = [
   },
   {
     id: 'pekannusskuchen',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Pekannusskuchen mit Banane und Zimt',
     description: 'Grob gehackte Pekannüsse geben dem saftigen Rührkuchen aus Dinkelvollkornmehl, gemahlenen Haselnüssen und reifer Banane Biss.',
     symbol: '🥜',
@@ -2040,6 +2062,7 @@ const recipes = [
   },
   {
     id: 'kartoffel-tarte',
+    categories: ['Hähnchen'],
     title: 'Kartoffel-Tarte mit Hähnchen und Champignons',
     description: 'Ein hoher Rand aus gestampften Kartoffeln umschließt Hähnchen, Champignons und Tomaten unter einer goldbraunen Mozzarellakruste.',
     symbol: '🥔',
@@ -2137,6 +2160,7 @@ const recipes = [
   },
   {
     id: 'franzbroetchen-plaetzchen',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Franzbrötchen-Plätzchen',
     description: 'Zwei kleine Zimtspiralen geben den Plätzchen ihre typische Form. Ein Anstrich aus Milch und Ahornsirup sorgt für eine goldbraune Oberfläche.',
     symbol: '🍪',
@@ -2263,6 +2287,7 @@ const recipes = [
   },
   {
     id: 'karottenkuchen',
+    categories: ['Desserts', 'Vegetarisch'],
     title: 'Karottenkuchen mit Mandeln und Haferflocken',
     description: 'Reife Bananen und Karotten machen den Kuchen saftig. Zimt und Orangenabrieb würzen den Teig mit Mandeln und Haferflocken.',
     symbol: '🥕',
@@ -2370,6 +2395,7 @@ const recipes = [
   },
   {
     id: 'tortellini-alla-panna',
+    categories: ['Vegetarisch'],
     title: 'Veganer Tortellini-alla-Panna-Auflauf mit LEKKA-Schinken',
     description: 'Tortellini, Brokkoli und veganer Schinken garen in einer Tomaten-Sahne-Soße unter einer goldbraunen Kruste aus veganem Mozzarella und Parmesan.',
     symbol: '🥘',

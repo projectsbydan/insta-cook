@@ -59,10 +59,16 @@ function photoRow(photos, label) {
   </ol>`;
 }
 
+const filters = ['Alle', 'Rind', 'Schwein', 'Hähnchen', 'Eier', 'Vegetarisch', 'Desserts'];
+let activeFilter = 'Alle';
+
 function libraryView() {
   return `<div class="stack"><h1 tabindex="-1">Rezeptbuch</h1>
+    <div class="recipe-filters" role="group" aria-label="Rezepte filtern">
+      ${filters.map(label => `<button data-filter="${label}" aria-pressed="${label === activeFilter}">${label}</button>`).join('')}
+    </div>
     <div class="recipe-list">
-      ${recipes.map((item, index) => `<article class="recipe">
+      ${recipes.map((item, index) => `<article class="recipe"${activeFilter === 'Alle' || item.categories?.includes(activeFilter) ? '' : ' hidden'}>
         ${recipeCover(item)}
         <div class="stack">
           <h2>${escapeHtml(item.title)}</h2>
@@ -402,7 +408,11 @@ document.addEventListener('change', (event) => {
 document.addEventListener('click', (event) => {
   const button = event.target.closest('button');
   if (!button || button.disabled) return;
-  if (button.dataset.view) {
+  if (button.dataset.filter) {
+    activeFilter = button.dataset.filter;
+    app.innerHTML = libraryView();
+    app.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+  } else if (button.dataset.view) {
     navigate(button.dataset.view, Number(button.dataset.recipe ?? selectedRecipe));
   } else if (button.id === 'next' || button.id === 'previous') {
     if (button.id === 'next' && step === recipes[selectedRecipe].steps.length - 1) {

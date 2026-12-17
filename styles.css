@@ -361,6 +361,24 @@ body:has(.timer:not([hidden])) .toolbar {
   }
 }
 
+.recipe-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recipe-filters button {
+  min-height: 44px;
+  padding: 8px clamp(12px,1.8vw,20px);
+  border-radius: 999px;
+  font-size: clamp(16px,2vw,20px);
+}
+
+.recipe-filters button[aria-pressed="true"] {
+  background: #000;
+  color: #fff;
+}
+
 .recipe-list {
   width: 100%;
   display: grid;
