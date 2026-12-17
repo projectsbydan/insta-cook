@@ -2261,4 +2261,111 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'karottenkuchen',
+    title: 'Karottenkuchen mit Mandeln und Haferflocken',
+    description: 'Reife Bananen und Karotten machen den Kuchen saftig. Zimt und Orangenabrieb würzen den Teig mit Mandeln und Haferflocken.',
+    symbol: '🥕',
+    sourceUrl: 'https://www.instagram.com/p/DOwBz1WiByp/',
+    cover: ['./assets/karottenkuchen/bild-48.jpg', 'Angeschnittener Karottenkuchen mit cremigem Topping auf einem weißen Teller'],
+    video: './assets/karottenkuchen/rezept.mp4',
+    poster: './assets/karottenkuchen/bild-48.jpg',
+    highlights: [
+      ['./assets/karottenkuchen/bild-23.jpg', 'Ein Schneebesen vermischt die trockenen Zutaten'],
+      ['./assets/karottenkuchen/bild-3.jpg', 'Die Bananen werden mit einem Stampfer zerdrückt'],
+      ['./assets/karottenkuchen/bild-11.jpg', 'Zerkleinerte Karotten kommen zur Bananenmasse'],
+      ['./assets/karottenkuchen/bild-27.jpg', 'Ein Teigschaber hebt die trockenen Zutaten unter'],
+      ['./assets/karottenkuchen/bild-32.jpg', 'Die Oberfläche wird glatt gestrichen'],
+      ['./assets/karottenkuchen/bild-34.jpg', 'Der gebackene Karottenkuchen in der Form'],
+      ['./assets/karottenkuchen/bild-39.jpg', 'Ein Löffel verteilt helles Topping auf einem Stück Kuchen'],
+      ['./assets/karottenkuchen/bild-48.jpg', 'Angeschnittener Karottenkuchen mit cremigem Topping auf einem weißen Teller'],
+    ],
+    ingredients: [
+      [
+        'Trockene Zutaten',
+        ['150 g Mandeln', '100 g Haferflocken', '50 g neutrales Proteinpulver oder 50 g zusätzliche Haferflocken', '2 EL geschrotete Leinsamen', '3 EL Süße nach Wahl (z. B. Dattelsüße, Kokosblütenzucker oder Xylit)', '2 TL Backpulver', '1 TL Zimt', '½ TL Salz', '½ TL Orangenabrieb', 'Lebkuchengewürz (optional)'],
+      ],
+      [
+        'Feuchte Zutaten',
+        ['2 reife Bananen', '2 Eier', '1 EL Apfelessig', '300–400 g Karotten'],
+      ],
+      [
+        'Topping nach Wahl (optional)',
+        ['Mandelmus', 'Joghurt', 'Frischkäse', 'Honig'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Mandeln und Haferflocken zerkleinern',
+        text: 'Den Backofen auf 180 °C Umluft vorheizen. 150 g Mandeln und 100 g Haferflocken zerkleinern. Für die Variante ohne Proteinpulver insgesamt 150 g Haferflocken verwenden.',
+      },
+      {
+        title: 'Trockene Zutaten mischen',
+        text: 'Die Mandel-Hafer-Mischung mit 50 g neutralem Proteinpulver vermengen. Bei der Variante mit zusätzlichen Haferflocken das Pulver weglassen. 2 EL geschrotete Leinsamen, 3 EL Süße nach Wahl, 2 TL Backpulver, 1 TL Zimt, ½ TL Salz und ½ TL Orangenabrieb untermischen. Nach Wunsch Lebkuchengewürz zugeben.',
+        photos: [
+          ['./assets/karottenkuchen/bild-17.jpg', 'Zerkleinerte Zutaten werden in eine Glasschüssel geschüttet'],
+          ['./assets/karottenkuchen/bild-18.jpg', 'Weitere trockene Zutaten kommen in die Schüssel'],
+          ['./assets/karottenkuchen/bild-20.jpg', 'Gewürze und Orangenabrieb liegen auf der Mischung'],
+          ['./assets/karottenkuchen/bild-22.jpg', 'Weißes Pulver wird mit einem Löffel zugegeben'],
+          ['./assets/karottenkuchen/bild-23.jpg', 'Ein Schneebesen vermischt die trockenen Zutaten'],
+        ],
+      },
+      {
+        title: 'Bananen zerdrücken',
+        text: '2 reife Bananen schälen, in einer zweiten Schüssel zerdrücken und mit 2 Eiern und 1 EL Apfelessig verrühren.',
+        photos: [
+          ['./assets/karottenkuchen/bild-2.jpg', 'Bananenstücke in einer weißen Schüssel'],
+          ['./assets/karottenkuchen/bild-3.jpg', 'Die Bananen werden mit einem Stampfer zerdrückt'],
+          ['./assets/karottenkuchen/bild-5.jpg', 'Ein Ei wird in die Schüssel geschlagen'],
+          ['./assets/karottenkuchen/bild-7.jpg', 'Die Bananenmasse wird mit den Eiern verrührt'],
+        ],
+      },
+      {
+        title: 'Karotten einarbeiten',
+        text: '300–400 g Karotten grob zerkleinern und unter die Bananenmasse rühren.',
+        photos: [
+          ['./assets/karottenkuchen/bild-9.jpg', 'Karotten werden abgewogen'],
+          ['./assets/karottenkuchen/bild-11.jpg', 'Zerkleinerte Karotten kommen zur Bananenmasse'],
+          ['./assets/karottenkuchen/bild-13.jpg', 'Die Karotten werden untergerührt'],
+        ],
+      },
+      {
+        title: 'Teig mischen',
+        text: 'Die trockenen Zutaten zur Karottenmasse geben und alles gründlich vermengen.',
+        photos: [
+          ['./assets/karottenkuchen/bild-25.jpg', 'Die trockene Mischung fällt auf die Karottenmasse'],
+          ['./assets/karottenkuchen/bild-27.jpg', 'Ein Teigschaber hebt die trockenen Zutaten unter'],
+          ['./assets/karottenkuchen/bild-28.jpg', 'Der fertig verrührte Karottenteig'],
+        ],
+      },
+      {
+        title: 'Form füllen',
+        text: 'Eine 20 × 30 cm große Backform mit Backpapier auslegen oder einfetten. Den Teig gleichmäßig darin verstreichen. Alternativ auf Muffinförmchen verteilen.',
+        photos: [
+          ['./assets/karottenkuchen/bild-29.jpg', 'Der Teig wird in eine mit Backpapier ausgelegte Form gefüllt'],
+          ['./assets/karottenkuchen/bild-31.jpg', 'Ein Teigschaber verteilt den Teig bis in die Ecken'],
+          ['./assets/karottenkuchen/bild-32.jpg', 'Die Oberfläche wird glatt gestrichen'],
+        ],
+      },
+      {
+        title: 'Karottenkuchen backen',
+        text: 'Den Kuchen bei 180 °C Umluft 35 Minuten backen. Der Timer gilt für die große Form. Muffins brauchen weniger Zeit, daher früher mit einem Holzstäbchen prüfen, ob noch feuchter Teig daran haftet.',
+        seconds: 35 * 60,
+        photos: [
+          ['./assets/karottenkuchen/bild-33.jpg', 'Die Backform wird in den Ofen geschoben'],
+          ['./assets/karottenkuchen/bild-34.jpg', 'Der gebackene Karottenkuchen in der Form'],
+        ],
+      },
+      {
+        title: 'Abkühlen lassen und garnieren',
+        text: 'Den Kuchen aus der Form nehmen und außerhalb der Form abkühlen lassen. In Stücke schneiden und nach Belieben mit Mandelmus, Joghurt, Frischkäse oder Honig garnieren.',
+        photos: [
+          ['./assets/karottenkuchen/bild-36.jpg', 'Der Kuchen wird auf einem Brett geschnitten'],
+          ['./assets/karottenkuchen/bild-39.jpg', 'Ein Löffel verteilt helles Topping auf einem Stück Kuchen'],
+          ['./assets/karottenkuchen/bild-41.jpg', 'Ein Stück Karottenkuchen mit weißem Topping auf dem Teller'],
+          ['./assets/karottenkuchen/bild-48.jpg', 'Angeschnittener Karottenkuchen mit cremigem Topping auf einem weißen Teller'],
+        ],
+      },
+    ],
+  },
 ];
