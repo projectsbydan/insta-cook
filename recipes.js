@@ -1499,4 +1499,182 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'kartoffel-quiche',
+    title: 'Kartoffel-Quiche mit Spinat und Feta',
+    description: 'Ein Boden aus zerdrückten Kartoffeln trägt Eier, Spitzpaprika, Tomaten und Spinat unter einer goldbraunen Käsekruste.',
+    nutrition: 'Nährwerte laut Vorlage für beide Portionen zusammen · 932 kcal · 38 g Fett · 68 g Kohlenhydrate · 70 g Protein',
+    symbol: '🥔',
+    sourceUrl: 'https://www.instagram.com/p/DZkpitboZao/',
+    cover: ['./assets/kartoffel-quiche/quiche.jpg', 'Ein Stück Kartoffel-Quiche mit Tomaten und Käse auf einem Teller'],
+    video: './assets/kartoffel-quiche/rezept.mp4',
+    poster: './assets/kartoffel-quiche/bild-53.jpg',
+    highlights: [
+      ['./assets/kartoffel-quiche/bild-3.jpg', 'Ein Kartoffelstampfer drückt die Kartoffeln flach'],
+      ['./assets/kartoffel-quiche/bild-5.jpg', 'Olivenöl wird auf den Kartoffelboden geträufelt'],
+      ['./assets/kartoffel-quiche/bild-16.jpg', 'Vier Eier liegen auf dem vorgebackenen Boden'],
+      ['./assets/kartoffel-quiche/bild-24.jpg', 'Tomaten werden zwischen den Zwiebelringen verteilt'],
+      ['./assets/kartoffel-quiche/bild-35.jpg', 'Fetastücke auf dem Gemüse'],
+      ['./assets/kartoffel-quiche/bild-42.jpg', 'Die goldbraun gebackene Käsekruste'],
+      ['./assets/kartoffel-quiche/bild-46.jpg', 'Ein Stück Quiche wird herausgehoben'],
+      ['./assets/kartoffel-quiche/bild-53.jpg', 'Ein Stück Kartoffel-Quiche mit Tomaten und Käse auf einem Teller'],
+    ],
+    ingredients: [
+      [
+        'Kartoffelboden für 2 Portionen',
+        ['350 g Kartoffeln', '1 EL Olivenöl', 'Salz', 'Pfeffer'],
+      ],
+      [
+        'Belag',
+        ['4 Eier', '½ rote Spitzpaprika', '½ rote Zwiebel', '50 g Spinat', '3–4 Cherrytomaten', '70 g Feta light', '100 g Reibekäse light'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Kartoffeln kochen',
+        text: '350 g Kartoffeln waschen und mit Schale weich kochen. Abgießen. Den Backofen auf 180 °C Ober-/Unterhitze vorheizen.',
+      },
+      {
+        title: 'Kartoffelboden formen',
+        text: 'Eine runde Form mit Backpapier auslegen. Die 350 g gekochten Kartoffeln darin flach stampfen und zu einem geschlossenen Boden mit leicht erhöhtem Rand drücken. 1 EL Olivenöl darüberträufeln und mit Salz und Pfeffer würzen.',
+        photos: [
+          ['./assets/kartoffel-quiche/bild-2.jpg', 'Gekochte Kartoffeln liegen auf Backpapier in einer runden Form'],
+          ['./assets/kartoffel-quiche/bild-3.jpg', 'Ein Kartoffelstampfer drückt die Kartoffeln flach'],
+          ['./assets/kartoffel-quiche/bild-4.jpg', 'Die Kartoffeln bedecken den Boden der Form'],
+          ['./assets/kartoffel-quiche/bild-5.jpg', 'Olivenöl wird auf den Kartoffelboden geträufelt'],
+          ['./assets/kartoffel-quiche/bild-8.jpg', 'Eine Gewürzmühle über dem Boden'],
+        ],
+      },
+      {
+        title: 'Boden vorbacken',
+        text: 'Den Kartoffelboden bei 180 °C Ober-/Unterhitze etwa 15 Minuten vorbacken.',
+        seconds: 15 * 60,
+        photos: [
+          ['./assets/kartoffel-quiche/bild-11.jpg', 'Vorgebackener Kartoffelboden in der runden Form'],
+        ],
+      },
+      {
+        title: 'Gemüse vorbereiten',
+        text: '½ rote Spitzpaprika entkernen und klein schneiden. ½ rote Zwiebel in feine Ringe schneiden. 50 g Spinat waschen und abtropfen lassen. 3–4 Cherrytomaten halbieren.',
+      },
+      {
+        title: 'Eier verteilen',
+        text: '4 Eier direkt auf den vorgebackenen Boden schlagen. Die Eigelbe anstechen und die Eier auf dem Boden verteilen.',
+        photos: [
+          ['./assets/kartoffel-quiche/bild-12.jpg', 'Ein Ei wird über dem Kartoffelboden aufgeschlagen'],
+          ['./assets/kartoffel-quiche/bild-16.jpg', 'Vier Eier liegen auf dem vorgebackenen Boden'],
+          ['./assets/kartoffel-quiche/bild-20.jpg', 'Das Eigelb ist auf dem Boden verteilt'],
+        ],
+      },
+      {
+        title: 'Quiche belegen',
+        text: 'Die Ringe einer halben roten Zwiebel, 3–4 halbierte Cherrytomaten, ½ klein geschnittene Spitzpaprika und 50 g Spinat auf den Eiern verteilen. 70 g Feta light in Stücke teilen und darauflegen. Mit 100 g Reibekäse light bestreuen.',
+        photos: [
+          ['./assets/kartoffel-quiche/bild-21.jpg', 'Rote Zwiebelringe auf den Eiern'],
+          ['./assets/kartoffel-quiche/bild-24.jpg', 'Tomaten werden zwischen den Zwiebelringen verteilt'],
+          ['./assets/kartoffel-quiche/bild-30.jpg', 'Rote Paprikastücke auf dem Belag'],
+          ['./assets/kartoffel-quiche/bild-32.jpg', 'Grüne Blätter werden darübergestreut'],
+          ['./assets/kartoffel-quiche/bild-35.jpg', 'Fetastücke auf dem Gemüse'],
+          ['./assets/kartoffel-quiche/bild-38.jpg', 'Geriebener Käse wird über die Quiche gestreut'],
+        ],
+      },
+      {
+        title: 'Goldbraun überbacken',
+        text: 'Bei 180 °C Ober-/Unterhitze weitere 25–30 Minuten backen. Nach 25 Minuten prüfen, ob die Eier gestockt sind und der Käse goldbraun ist. Bei Bedarf bis zu 5 Minuten weiterbacken.',
+        seconds: 25 * 60,
+        photos: [
+          ['./assets/kartoffel-quiche/bild-42.jpg', 'Die goldbraun gebackene Käsekruste'],
+        ],
+      },
+      {
+        title: 'Servieren',
+        text: 'Die Quiche in Stücke schneiden und auf 2 Portionen aufteilen.',
+        photos: [
+          ['./assets/kartoffel-quiche/bild-46.jpg', 'Ein Stück Quiche wird herausgehoben'],
+          ['./assets/kartoffel-quiche/bild-53.jpg', 'Ein Stück Kartoffel-Quiche mit Tomaten und Käse auf einem Teller'],
+        ],
+      },
+    ],
+  },
+  {
+    id: 'ofenpfannkuchen',
+    title: 'Ofenpfannkuchen vom Blech',
+    description: 'Der Pfannkuchen backt auf dem ganzen Blech und lässt sich nach Belieben füllen, etwa mit Schokolade und frischen Erdbeeren.',
+    symbol: '🥞',
+    sourceUrl: 'https://www.instagram.com/p/DX4CVjEKSi1/',
+    cover: ['./assets/ofenpfannkuchen/bild-51.jpg', 'Ofenpfannkuchen mit Erdbeeren und Schokolade auf dem Blech'],
+    video: './assets/ofenpfannkuchen/rezept.mp4',
+    poster: './assets/ofenpfannkuchen/bild-51.jpg',
+    highlights: [
+      ['./assets/ofenpfannkuchen/bild-20.jpg', 'Ein Schneebesen verrührt die Zutaten'],
+      ['./assets/ofenpfannkuchen/bild-28.jpg', 'Teig fließt auf das mit Backpapier belegte Blech'],
+      ['./assets/ofenpfannkuchen/bild-35.jpg', 'Goldbrauner Pfannkuchen mit aufgegangenen Rändern'],
+      ['./assets/ofenpfannkuchen/bild-37.jpg', 'Schokolade wird über den gebackenen Pfannkuchen geträufelt'],
+      ['./assets/ofenpfannkuchen/bild-46.jpg', 'Erdbeerstücke werden auf der Schokolade verteilt'],
+      ['./assets/ofenpfannkuchen/bild-0.jpg', 'Der belegte Pfannkuchen wird von der langen Seite aufgerollt'],
+      ['./assets/ofenpfannkuchen/bild-9.jpg', 'Aufgeschnittene Pfannkuchenrolle mit Erdbeeren und Schokolade'],
+    ],
+    ingredients: [
+      [
+        'Pfannkuchenteig',
+        ['2 Eier', '400 ml Milch', '160 g Mehl', '3 EL Zucker oder etwas mehr nach Geschmack', '3 EL Öl', '1 Prise Salz'],
+      ],
+      [
+        'Belag nach Wahl (wie im Video)',
+        ['Schokolade (optional)', 'Erdbeeren (optional)'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Backblech vorbereiten',
+        text: 'Den Backofen auf 200 °C vorheizen. Ein Backblech mit Backpapier auslegen.',
+      },
+      {
+        title: 'Teig verrühren',
+        text: '2 Eier, 400 ml Milch, 160 g Mehl, 3 EL Zucker, 3 EL Öl und 1 Prise Salz mit dem Schneebesen glatt rühren. Nach Geschmack etwas mehr Zucker zugeben.',
+        photos: [
+          ['./assets/ofenpfannkuchen/bild-15.jpg', 'Ein Ei wird über der Schüssel aufgeschlagen'],
+          ['./assets/ofenpfannkuchen/bild-17.jpg', 'Zwei Eier und Mehl in der Schüssel'],
+          ['./assets/ofenpfannkuchen/bild-20.jpg', 'Ein Schneebesen verrührt die Zutaten'],
+          ['./assets/ofenpfannkuchen/bild-23.jpg', 'Der flüssige Pfannkuchenteig wird glatt gerührt'],
+        ],
+      },
+      {
+        title: 'Teig auf das Blech gießen',
+        text: 'Den flüssigen Teig auf das vorbereitete Backblech gießen und gleichmäßig bis in die Ecken verteilen.',
+        photos: [
+          ['./assets/ofenpfannkuchen/bild-28.jpg', 'Teig fließt auf das mit Backpapier belegte Blech'],
+          ['./assets/ofenpfannkuchen/bild-30.jpg', 'Der Teig breitet sich auf dem Blech aus'],
+          ['./assets/ofenpfannkuchen/bild-32.jpg', 'Eine dünne Teigschicht bedeckt das Blech'],
+        ],
+      },
+      {
+        title: 'Pfannkuchen backen',
+        text: 'Bei 200 °C etwa 20 Minuten backen, bis der Pfannkuchen goldbraun ist.',
+        seconds: 20 * 60,
+        photos: [
+          ['./assets/ofenpfannkuchen/bild-34.jpg', 'Der gebackene Pfannkuchen hat goldbraune Blasen gebildet'],
+        ],
+      },
+      {
+        title: 'Nach Geschmack belegen',
+        text: 'Den Pfannkuchen nach Belieben belegen. Für die Variante aus dem Video Schokolade schmelzen und darüberträufeln. Erdbeeren waschen, klein schneiden und darauf verteilen.',
+        photos: [
+          ['./assets/ofenpfannkuchen/bild-37.jpg', 'Schokolade wird über den gebackenen Pfannkuchen geträufelt'],
+          ['./assets/ofenpfannkuchen/bild-42.jpg', 'Feine Schokoladenlinien auf dem Pfannkuchen'],
+          ['./assets/ofenpfannkuchen/bild-46.jpg', 'Erdbeerstücke werden auf der Schokolade verteilt'],
+          ['./assets/ofenpfannkuchen/bild-51.jpg', 'Ofenpfannkuchen mit Erdbeeren und Schokolade auf dem Blech'],
+        ],
+      },
+      {
+        title: 'Aufrollen und servieren',
+        text: 'Den Pfannkuchen mithilfe des Backpapiers von der langen Seite her aufrollen und in Stücke schneiden.',
+        photos: [
+          ['./assets/ofenpfannkuchen/bild-0.jpg', 'Der belegte Pfannkuchen wird von der langen Seite aufgerollt'],
+          ['./assets/ofenpfannkuchen/bild-4.jpg', 'Ein Messer schneidet die Rolle auf einem Teller in Stücke'],
+          ['./assets/ofenpfannkuchen/bild-9.jpg', 'Aufgeschnittene Pfannkuchenrolle mit Erdbeeren und Schokolade'],
+        ],
+      },
+    ],
+  },
 ];

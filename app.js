@@ -103,6 +103,7 @@ function detailView(recipe) {
       <section class="ingredients" aria-labelledby="ingredients-title">
         <h2 id="ingredients-title">Zutaten</h2>
         <div class="ingredient-groups">${recipe.ingredients.map(ingredientGroup).join('')}</div>
+        ${recipe.nutrition ? `<p>${escapeHtml(recipe.nutrition)}</p>` : ''}
       </section>
       <div class="detail-art">${media}</div>
     </div>
