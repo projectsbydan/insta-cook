@@ -2368,4 +2368,87 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'tortellini-alla-panna',
+    title: 'Veganer Tortellini-alla-Panna-Auflauf mit LEKKA-Schinken',
+    description: 'Tortellini, Brokkoli und veganer Schinken garen in einer Tomaten-Sahne-Soße unter einer goldbraunen Kruste aus veganem Mozzarella und Parmesan.',
+    symbol: '🥘',
+    sourceUrl: 'https://www.instagram.com/p/DQJbrgrDAhb/',
+    cover: ['./assets/tortellini-alla-panna/auflauf.jpg', 'Goldbraun überbackene Tortellini mit Brokkoli in der Auflaufform'],
+    video: './assets/tortellini-alla-panna/rezept.mp4',
+    poster: './assets/tortellini-alla-panna/bild-49.jpg',
+    highlights: [
+      ['./assets/tortellini-alla-panna/bild-5.jpg', 'Gehackte Tomaten fließen in die Auflaufform'],
+      ['./assets/tortellini-alla-panna/bild-16.jpg', 'Ein Schneebesen vermischt Tomaten, Sahne und Kräuter'],
+      ['./assets/tortellini-alla-panna/bild-23.jpg', 'Die Tortellini werden aus einer Schüssel in die Form gegeben'],
+      ['./assets/tortellini-alla-panna/bild-29.jpg', 'Vegane Schinkenstücke werden über die Tortellini gestreut'],
+      ['./assets/tortellini-alla-panna/bild-32.jpg', 'Brokkoliröschen fallen in die Form'],
+      ['./assets/tortellini-alla-panna/bild-38.jpg', 'Veganer Mozzarella wird in kleine Stücke gezupft'],
+      ['./assets/tortellini-alla-panna/bild-42.jpg', 'Veganer Parmesan wird über die Form gerieben'],
+      ['./assets/tortellini-alla-panna/bild-49.jpg', 'Goldbraun überbackene Tortellini mit Brokkoli in der Auflaufform'],
+    ],
+    ingredients: [
+      [
+        'Auflauf für 2–3 Portionen',
+        ['250 g vegane Tortellini, z. B. mit Spinatfüllung', '1 Packung veganer Schinken von LEKKA', 'Ca. 100 g TK-Brokkoliröschen'],
+      ],
+      [
+        'Tomaten-Sahne-Soße',
+        ['1 Dose gehackte Tomaten (ca. 400 g)', '150 ml vegane Sahne', '1 TL Oregano', '1 TL Basilikum', 'Salz', 'Pfeffer'],
+      ],
+      [
+        'Zum Überbacken',
+        ['Veganer Mozzarella', 'Etwas veganer Parmesan'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Tortellini vorgaren',
+        text: 'Den Backofen auf 200 °C Ober-/Unterhitze vorheizen. 250 g vegane Tortellini nur halb gar kochen und abgießen. 1 Packung veganen LEKKA-Schinken in Stücke schneiden.',
+      },
+      {
+        title: 'Soße in der Form anrühren',
+        text: '1 Dose gehackte Tomaten (ca. 400 g) in eine Auflaufform geben. Mit 150 ml veganer Sahne, 1 TL Oregano und 1 TL Basilikum verrühren. Mit Salz und Pfeffer abschmecken.',
+        photos: [
+          ['./assets/tortellini-alla-panna/bild-5.jpg', 'Gehackte Tomaten fließen in die Auflaufform'],
+          ['./assets/tortellini-alla-panna/bild-9.jpg', 'Vegane Sahne wird über die Tomaten gegossen'],
+          ['./assets/tortellini-alla-panna/bild-10.jpg', 'Getrocknete Kräuter kommen in die Soße'],
+          ['./assets/tortellini-alla-panna/bild-16.jpg', 'Ein Schneebesen vermischt Tomaten, Sahne und Kräuter'],
+          ['./assets/tortellini-alla-panna/bild-20.jpg', 'Die cremige Tomatensoße in der Form'],
+        ],
+      },
+      {
+        title: 'Tortellini, Schinken und Brokkoli unterheben',
+        text: '250 g halb gegarte Tortellini unter die Soße heben. Die Schinkenstücke aus 1 Packung und ca. 100 g TK-Brokkoliröschen dazugeben. Alles gleichmäßig in der Form verteilen.',
+        photos: [
+          ['./assets/tortellini-alla-panna/bild-21.jpg', 'Die ersten Tortellini fallen in die Soße'],
+          ['./assets/tortellini-alla-panna/bild-23.jpg', 'Die Tortellini werden aus einer Schüssel in die Form gegeben'],
+          ['./assets/tortellini-alla-panna/bild-29.jpg', 'Vegane Schinkenstücke werden über die Tortellini gestreut'],
+          ['./assets/tortellini-alla-panna/bild-32.jpg', 'Brokkoliröschen fallen in die Form'],
+          ['./assets/tortellini-alla-panna/bild-34.jpg', 'Die Zutaten werden mit einem Löffel untergehoben'],
+          ['./assets/tortellini-alla-panna/bild-37.jpg', 'Tortellini und Brokkoli sind mit Soße überzogen'],
+        ],
+      },
+      {
+        title: 'Käse verteilen',
+        text: 'Veganen Mozzarella in Stücke zupfen und auf dem Auflauf verteilen. Etwas veganen Parmesan darüberreiben.',
+        photos: [
+          ['./assets/tortellini-alla-panna/bild-38.jpg', 'Veganer Mozzarella wird in kleine Stücke gezupft'],
+          ['./assets/tortellini-alla-panna/bild-40.jpg', 'Mozzarellastücke werden auf dem Auflauf verteilt'],
+          ['./assets/tortellini-alla-panna/bild-42.jpg', 'Veganer Parmesan wird über die Form gerieben'],
+          ['./assets/tortellini-alla-panna/bild-43.jpg', 'Der Auflauf ist mit beiden Käsesorten bedeckt'],
+        ],
+      },
+      {
+        title: 'Goldbraun überbacken',
+        text: 'Bei 200 °C Ober-/Unterhitze etwa 20–25 Minuten backen. Nach 20 Minuten prüfen, ob die Oberfläche goldbraun und knusprig ist. Bei Bedarf bis zu 5 Minuten weiterbacken.',
+        seconds: 20 * 60,
+        photos: [
+          ['./assets/tortellini-alla-panna/bild-46.jpg', 'Die gefüllte Auflaufform wird von der Arbeitsfläche gehoben'],
+          ['./assets/tortellini-alla-panna/bild-47.jpg', 'Der gebackene Auflauf wird mit einem Küchentuch auf den Tisch gestellt'],
+          ['./assets/tortellini-alla-panna/bild-49.jpg', 'Goldbraun überbackene Tortellini mit Brokkoli in der Auflaufform'],
+        ],
+      },
+    ],
+  },
 ];
