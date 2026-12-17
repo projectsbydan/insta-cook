@@ -639,4 +639,94 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'bananen-walnuss-cookies',
+    title: 'Bananen-Walnuss-Cookies mit Datteln',
+    description: 'Neun weiche Haferflocken-Cookies mit Banane, Datteln und knackigen Walnüssen, verziert mit Zartbitterschokolade und Pistazien.',
+    symbol: '🍪',
+    sourceUrl: 'https://www.instagram.com/p/DgqW4vexmkg/',
+    cover: ['./assets/bananen-walnuss-cookies/cookie.jpg', 'Cookie mit Zartbitterschokolade und gehackten Pistazien'],
+    video: './assets/bananen-walnuss-cookies/rezept.mp4',
+    poster: './assets/bananen-walnuss-cookies/video-8.8s.jpg',
+    highlights: [
+      ['./assets/bananen-walnuss-cookies/video-2.8s.jpg', 'Ein Löffel hebt den stückigen Teig aus der Schüssel'],
+      ['./assets/bananen-walnuss-cookies/video-4.2s.jpg', 'Eine Teigkugel wird auf das Backpapier gesetzt'],
+      ['./assets/bananen-walnuss-cookies/video-6.2s.jpg', 'Mit dem Löffelrücken wird der nächste Cookie geformt'],
+      ['./assets/bananen-walnuss-cookies/video-7.8s.jpg', 'Goldbraune Cookies auf Backpapier'],
+      ['./assets/bananen-walnuss-cookies/video-8s.jpg', 'Ein Cookie steckt zur Hälfte in geschmolzener Schokolade'],
+      ['./assets/bananen-walnuss-cookies/video-10.6s.jpg', 'Der aufgebrochene Cookie zeigt sein weiches Inneres'],
+      ['./assets/bananen-walnuss-cookies/video-8.8s.jpg', 'Gehackte Pistazien auf der Schokoladenschicht'],
+    ],
+    ingredients: [
+      [
+        'Teig für 9 Cookies',
+        ['60 g Kokosöl', '30 g Nussmus (z. B. Mandelmus)', '1 Banane (80 g ohne Schale)', '80 g Haferflocken', '140 g Dinkelmehl', '80 g Walnüsse', '80 g entsteinte Datteln', '1 Prise Salz', 'Zimt nach Geschmack'],
+      ],
+      [
+        'Zum Verzieren',
+        ['Zartbitterschokolade', 'Gehackte Pistazien', 'Etwas Meersalz in Flocken'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Ofen und Blech vorbereiten',
+        text: 'Den Backofen auf 180 °C Ober-/Unterhitze oder 160 °C Umluft vorheizen. Ein Backblech mit Backpapier auslegen.',
+      },
+      {
+        title: 'Banane mit Kokosöl und Nussmus verrühren',
+        text: '60 g Kokosöl schmelzen. 1 geschälte Banane (80 g) mit einer Gabel zerdrücken. Mit dem flüssigen Kokosöl und 30 g Nussmus glatt rühren.',
+      },
+      {
+        title: 'Teig mischen',
+        text: '80 g Walnüsse und 80 g entsteinte Datteln hacken. Zusammen mit 80 g Haferflocken, 140 g Dinkelmehl, 1 Prise Salz und Zimt nach Geschmack unter die Bananenmasse rühren, bis ein zusammenhängender Teig entsteht.',
+        photos: [
+          ['./assets/bananen-walnuss-cookies/video-2.8s.jpg', 'Ein Löffel hebt den stückigen Teig aus der Schüssel'],
+          ['./assets/bananen-walnuss-cookies/video-3.6s.jpg', 'Der Teig wird mit einem Löffel vermengt'],
+        ],
+      },
+      {
+        title: '9 Cookies formen',
+        text: 'Den Teig in 9 gleich große Kugeln rollen. Mit Abstand auf das vorbereitete Blech setzen und mit einem Löffelrücken flach drücken.',
+        photos: [
+          ['./assets/bananen-walnuss-cookies/video-4.2s.jpg', 'Eine Teigkugel wird auf das Backpapier gesetzt'],
+          ['./assets/bananen-walnuss-cookies/video-4.8s.jpg', 'Zwei Teigkugeln mit Abstand auf dem Blech'],
+          ['./assets/bananen-walnuss-cookies/video-5.2s.jpg', 'Eine weitere Kugel wird auf das Blech gelegt'],
+          ['./assets/bananen-walnuss-cookies/video-5.6s.jpg', 'Ein Löffel drückt eine Teigkugel flach'],
+          ['./assets/bananen-walnuss-cookies/video-6.2s.jpg', 'Mit dem Löffelrücken wird der nächste Cookie geformt'],
+          ['./assets/bananen-walnuss-cookies/video-6.6s.jpg', 'Flach gedrückte Cookies auf dem Backblech'],
+        ],
+      },
+      {
+        title: 'Goldbraun backen',
+        text: 'Die Cookies bei 180 °C Ober-/Unterhitze oder 160 °C Umluft 20–22 Minuten backen. Nach 20 Minuten die Farbe prüfen und bei Bedarf bis zu 2 Minuten weiterbacken, bis sie goldbraun sind.',
+        seconds: 20 * 60,
+        photos: [
+          ['./assets/bananen-walnuss-cookies/video-6.8s.jpg', 'Das Blech mit den ungebackenen Cookies wird bewegt'],
+          ['./assets/bananen-walnuss-cookies/video-7.8s.jpg', 'Goldbraune Cookies auf Backpapier'],
+        ],
+      },
+      {
+        title: 'Auskühlen lassen',
+        text: 'Die Cookies aus dem Ofen nehmen und vollständig auskühlen lassen.',
+      },
+      {
+        title: 'Mit Schokolade und Pistazien verzieren',
+        text: 'Zartbitterschokolade schmelzen. Die Cookies zur Hälfte eintauchen oder mit der Schokolade beträufeln. Mit gehackten Pistazien und etwas Meersalz in Flocken bestreuen.',
+        photos: [
+          ['./assets/bananen-walnuss-cookies/video-8s.jpg', 'Ein Cookie steckt zur Hälfte in geschmolzener Schokolade'],
+          ['./assets/bananen-walnuss-cookies/video-8.2s.jpg', 'Die Schokolade überzieht den Rand des Cookies'],
+          ['./assets/bananen-walnuss-cookies/video-8.4s.jpg', 'Überschüssige Schokolade tropft zurück in die Schale'],
+          ['./assets/bananen-walnuss-cookies/video-8.8s.jpg', 'Gehackte Pistazien auf der Schokoladenschicht'],
+        ],
+      },
+      {
+        title: 'Schokolade fest werden lassen',
+        text: 'Die Cookies in den Kühlschrank stellen, bis die Schokolade fest ist. Luftdicht verschlossen halten sie sich dort bis zu 1 Woche. Alternativ einfrieren und nach Bedarf auftauen.',
+        photos: [
+          ['./assets/bananen-walnuss-cookies/video-9.6s.jpg', 'Ein Cookie mit Schokolade und Pistazien wird mit beiden Händen gehalten'],
+          ['./assets/bananen-walnuss-cookies/video-10.6s.jpg', 'Der aufgebrochene Cookie zeigt sein weiches Inneres'],
+        ],
+      },
+    ],
+  },
 ];
