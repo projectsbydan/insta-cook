@@ -543,4 +543,100 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'zitronenhaehnchen',
+    title: 'Griechisches Zitronenhähnchen mit Kartoffeln',
+    description: 'Die Kartoffeln garen unter knusprigen Hähnchenoberkeulen in einer Sauce aus Bio-Zitronen, Knoblauch und Olivenöl.',
+    symbol: '🍋',
+    sourceUrl: 'https://www.instagram.com/p/Dg_fQwRS5gT/',
+    cover: ['./assets/zitronenhaehnchen/teller.jpg', 'Knusprige Hähnchenoberkeule mit Kartoffeln in Zitronensauce'],
+    video: './assets/zitronenhaehnchen/rezept.mp4',
+    poster: './assets/zitronenhaehnchen/video-65s.jpg',
+    highlights: [
+      ['./assets/zitronenhaehnchen/video-24s.jpg', 'Zitronenabrieb im Olivenöl'],
+      ['./assets/zitronenhaehnchen/video-34s.jpg', 'Die fertig gemixte Sauce ist hell und schaumig'],
+      ['./assets/zitronenhaehnchen/video-38s.jpg', 'Zwiebelscheiben werden im Öl gerührt'],
+      ['./assets/zitronenhaehnchen/video-43s.jpg', 'Zitronensauce wird über die Kartoffeln gegossen'],
+      ['./assets/zitronenhaehnchen/video-60s.jpg', 'Gewürzte Hähnchenoberkeulen im Bräter'],
+      ['./assets/zitronenhaehnchen/video-65s.jpg', 'Goldbraune Hähnchenoberkeulen in der Sauce'],
+      ['./assets/zitronenhaehnchen/video-7s.jpg', 'Gebräuntes Hähnchen mit Kartoffeln und Petersilie auf einem Teller'],
+    ],
+    ingredients: [
+      [
+        'Zitronensauce',
+        ['2 Bio-Zitronen (Abrieb und Saft)', '100 ml natives Olivenöl extra', '3 große Knoblauchzehen', '2 Tassen Brühe oder Knochenbrühe', 'Honig', '1 TL Dijon-Senf', 'Salz', 'Schwarzer Pfeffer'],
+      ],
+      [
+        'Hähnchen und Kartoffeln',
+        ['6 Hähnchenoberkeulen mit Knochen und Haut', '1 kg Kartoffeln', '1 große gelbe Zwiebel', 'Olivenöl', 'Getrockneter Oregano', 'Salz', 'Schwarzer Pfeffer', 'Frische Petersilie'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Bio-Zitronen und Knoblauch vorbereiten',
+        text: '2 Bio-Zitronen waschen, abtrocknen und die gelbe Schale fein abreiben. Etwas Abrieb für das Hähnchen beiseitelegen. Beide Zitronen auspressen und 3 große Knoblauchzehen schälen.',
+      },
+      {
+        title: 'Zitronensauce mixen',
+        text: '100 ml natives Olivenöl extra mit dem Saft und dem übrigen Abrieb der 2 Bio-Zitronen, 3 Knoblauchzehen, 1 TL Dijon-Senf, Honig, 2 Tassen Brühe oder Knochenbrühe, Salz und schwarzem Pfeffer cremig mixen.',
+        photos: [
+          ['./assets/zitronenhaehnchen/video-24s.jpg', 'Zitronenabrieb im Olivenöl'],
+          ['./assets/zitronenhaehnchen/video-25s.jpg', 'Ein Löffel Senf über dem Mixbecher'],
+          ['./assets/zitronenhaehnchen/video-26s.jpg', 'Zitronensaft fließt in den Becher'],
+          ['./assets/zitronenhaehnchen/video-28s.jpg', 'Honig wird hinzugegeben'],
+          ['./assets/zitronenhaehnchen/video-29s.jpg', 'Brühe wird aus einem Messbecher eingegossen'],
+          ['./assets/zitronenhaehnchen/video-31s.jpg', 'Eine Pfeffermühle über dem Mixbecher'],
+          ['./assets/zitronenhaehnchen/video-34s.jpg', 'Die fertig gemixte Sauce ist hell und schaumig'],
+        ],
+      },
+      {
+        title: 'Gemüse schneiden und Ofen vorheizen',
+        text: '1 kg Kartoffeln schälen und in große Stücke schneiden. 1 große gelbe Zwiebel schälen und in Scheiben schneiden. Den Ofen auf 180 °C Umluft vorheizen.',
+      },
+      {
+        title: 'Zwiebel dünsten',
+        text: 'Etwas Olivenöl in einem großen ofenfesten Bräter erhitzen. Die Scheiben von 1 Zwiebel darin unter Rühren weich dünsten.',
+        photos: [
+          ['./assets/zitronenhaehnchen/video-36s.jpg', 'Olivenöl im Bräter'],
+          ['./assets/zitronenhaehnchen/video-38s.jpg', 'Zwiebelscheiben werden im Öl gerührt'],
+        ],
+      },
+      {
+        title: 'Kartoffeln würzen',
+        text: '1 kg Kartoffelstücke zu den Zwiebeln geben. Einen Teil der Zitronensauce darübergießen. Mit etwas Salz und getrocknetem Oregano würzen und alles gut vermengen.',
+        photos: [
+          ['./assets/zitronenhaehnchen/video-40s.jpg', 'Kartoffelspalten fallen auf die Zwiebeln'],
+          ['./assets/zitronenhaehnchen/video-43s.jpg', 'Zitronensauce wird über die Kartoffeln gegossen'],
+          ['./assets/zitronenhaehnchen/video-47s.jpg', 'Oregano auf den Kartoffeln'],
+        ],
+      },
+      {
+        title: 'Hähnchen auflegen',
+        text: '6 Hähnchenoberkeulen mit der Haut nach oben auf die Kartoffeln legen. Mit etwas Olivenöl beträufeln und mit Salz, schwarzem Pfeffer und dem beiseitegelegten Zitronenabrieb würzen.',
+        photos: [
+          ['./assets/zitronenhaehnchen/video-50s.jpg', 'Die Hähnchenteile werden auf die Kartoffeln gelegt'],
+          ['./assets/zitronenhaehnchen/video-52s.jpg', 'Zitronenabrieb auf der Hähnchenhaut'],
+          ['./assets/zitronenhaehnchen/video-60s.jpg', 'Gewürzte Hähnchenoberkeulen im Bräter'],
+        ],
+      },
+      {
+        title: 'Im Ofen rösten',
+        text: 'Den Bräter ohne Deckel bei 180 °C Umluft 1 Stunde in den Ofen stellen. Das Hähnchen soll durchgegart und die Haut goldbraun und knusprig sein. Die Kartoffeln sollen weich sein und den Bratensaft aufgenommen haben.',
+        seconds: 60 * 60,
+        photos: [
+          ['./assets/zitronenhaehnchen/video-63s.jpg', 'Der offene Bräter wird in den Ofen geschoben'],
+          ['./assets/zitronenhaehnchen/video-65s.jpg', 'Goldbraune Hähnchenoberkeulen in der Sauce'],
+        ],
+      },
+      {
+        title: 'Mit Petersilie servieren',
+        text: 'Den Bräter aus dem Ofen nehmen und die restliche Zitronensauce über das Gericht gießen. Reichlich frische Petersilie hacken und darüberstreuen.',
+        photos: [
+          ['./assets/zitronenhaehnchen/video-5s.jpg', 'Ein Löffel schöpft Sauce aus dem Bräter'],
+          ['./assets/zitronenhaehnchen/video-6s.jpg', 'Sauce wird über die Kartoffeln auf dem Teller gelöffelt'],
+          ['./assets/zitronenhaehnchen/video-7s.jpg', 'Gebräuntes Hähnchen mit Kartoffeln und Petersilie auf einem Teller'],
+        ],
+      },
+    ],
+  },
 ];
