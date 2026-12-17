@@ -1406,4 +1406,97 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'zimt-bananenbrot',
+    title: 'Bananenbrot mit Zimtstrudel und Streuseln',
+    description: 'Durch den Teig aus reifen Bananen und Pflanzenmilch zieht sich eine Zimt-Zucker-Spirale. Knusprige Zimtstreusel bilden die Kruste.',
+    symbol: '🍌',
+    sourceUrl: 'https://www.instagram.com/p/DdTRMe9oVS7/',
+    cover: ['./assets/zimt-bananenbrot/brot.jpg', 'Bananenbrot mit dunklem Zimtstrudel und goldbraunen Streuseln'],
+    video: './assets/zimt-bananenbrot/rezept.mp4',
+    poster: './assets/zimt-bananenbrot/video-11.5s.jpg',
+    highlights: [
+      ['./assets/zimt-bananenbrot/video-0.25s.jpg', 'Heller Bananenteig fließt in die Kastenform'],
+      ['./assets/zimt-bananenbrot/video-1.25s.jpg', 'Zimtzucker fällt auf die erste Teigschicht'],
+      ['./assets/zimt-bananenbrot/video-3s.jpg', 'Der restliche Teig wird über den Zimtzucker gegossen'],
+      ['./assets/zimt-bananenbrot/video-5.5s.jpg', 'Heller Teig und Zimtzucker bilden abwechselnde Bögen'],
+      ['./assets/zimt-bananenbrot/video-7.5s.jpg', 'Streusel werden über den marmorierten Teig gestreut'],
+      ['./assets/zimt-bananenbrot/video-9s.jpg', 'Das gebackene Bananenbrot mit goldbraunen Streuseln'],
+      ['./assets/zimt-bananenbrot/video-11.5s.jpg', 'Eine Scheibe zeigt die dunklen Zimtschichten unter den Streuseln'],
+    ],
+    ingredients: [
+      [
+        'Teig für eine 22 cm lange Kastenform',
+        ['250 g Mehl', '2 TL Backpulver', '½ TL Salz', '60 ml Rapsöl', '75 ml Pflanzenmilch', '50 g Zucker', '1 EL Apfelessig', '1 TL Vanilleextrakt', '3 reife Bananen', 'Etwas Fett für die Form'],
+      ],
+      [
+        'Zimtstrudel',
+        ['50 g Zucker', '1 EL Zimt'],
+      ],
+      [
+        'Streusel',
+        ['60 g Mehl', '20 g Zucker', '20 g brauner Zucker', '45 g kalte pflanzliche Margarine', '1 TL Zimt'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Zimtzucker mischen',
+        text: '50 g Zucker mit 1 EL Zimt vermischen und für den Strudel beiseitestellen.',
+      },
+      {
+        title: 'Streusel kneten',
+        text: '60 g Mehl, 20 g Zucker, 20 g braunen Zucker und 1 TL Zimt mit 45 g kalter pflanzlicher Margarine zügig zu Streuseln verkneten.',
+      },
+      {
+        title: 'Ofen und Form vorbereiten',
+        text: 'Den Backofen auf 180 °C Ober-/Unterhitze vorheizen. Eine 22 cm lange Kastenform leicht einfetten.',
+      },
+      {
+        title: 'Teig anrühren',
+        text: '250 g Mehl, 2 TL Backpulver und ½ TL Salz mischen. In einer zweiten Schüssel 60 ml Rapsöl, 75 ml Pflanzenmilch, 50 g Zucker, 1 EL Apfelessig und 1 TL Vanilleextrakt mit einem Schneebesen verrühren. Die Mischung vorsichtig unter die trockenen Zutaten rühren.',
+      },
+      {
+        title: 'Bananen unterrühren',
+        text: '3 reife Bananen schälen, mit einer Gabel fein zerdrücken und nur kurz unter den Teig rühren.',
+      },
+      {
+        title: 'Teig und Zimtzucker schichten',
+        text: 'Etwa die Hälfte des Teigs in die Form füllen. Den vorbereiteten Zimtzucker aus 50 g Zucker und 1 EL Zimt großzügig darauf verteilen. Mit dem restlichen Teig bedecken.',
+        photos: [
+          ['./assets/zimt-bananenbrot/video-0.25s.jpg', 'Heller Bananenteig fließt in die Kastenform'],
+          ['./assets/zimt-bananenbrot/video-1.25s.jpg', 'Zimtzucker fällt auf die erste Teigschicht'],
+          ['./assets/zimt-bananenbrot/video-2.25s.jpg', 'Eine Schicht Zimtzucker bedeckt den Teig'],
+          ['./assets/zimt-bananenbrot/video-3s.jpg', 'Der restliche Teig wird über den Zimtzucker gegossen'],
+        ],
+      },
+      {
+        title: 'Zimtstrudel ziehen und Streusel verteilen',
+        text: 'Eine Gabel spiralförmig durch beide Teigschichten ziehen, sodass sich der Zimtzucker als Strudel durch den Teig zieht. Die vorbereiteten Streusel gleichmäßig darüber verteilen.',
+        photos: [
+          ['./assets/zimt-bananenbrot/video-3.75s.jpg', 'Eine Gabel zieht die Zimtschicht am Ende der Form nach oben'],
+          ['./assets/zimt-bananenbrot/video-4.75s.jpg', 'Die erste Spirale im Teig'],
+          ['./assets/zimt-bananenbrot/video-5.5s.jpg', 'Heller Teig und Zimtzucker bilden abwechselnde Bögen'],
+          ['./assets/zimt-bananenbrot/video-6.75s.jpg', 'Die Marmorierung zieht sich durch die ganze Form'],
+          ['./assets/zimt-bananenbrot/video-7.5s.jpg', 'Streusel werden über den marmorierten Teig gestreut'],
+          ['./assets/zimt-bananenbrot/video-8.25s.jpg', 'Die Kastenform mit der Streuselschicht vor dem Backen'],
+        ],
+      },
+      {
+        title: 'Bananenbrot backen',
+        text: 'Bei 180 °C Ober-/Unterhitze 50–70 Minuten backen. Nach 50 Minuten mit einem Holzstäbchen in die Mitte stechen. Haftet noch feuchter Teig daran, weiterbacken und erneut prüfen.',
+        seconds: 50 * 60,
+        photos: [
+          ['./assets/zimt-bananenbrot/video-9s.jpg', 'Das gebackene Bananenbrot mit goldbraunen Streuseln'],
+        ],
+      },
+      {
+        title: 'Auskühlen lassen',
+        text: 'Das Bananenbrot aus dem Ofen nehmen und vor dem Anschneiden auskühlen lassen.',
+        photos: [
+          ['./assets/zimt-bananenbrot/video-10.25s.jpg', 'Das angeschnittene Bananenbrot auf einem Brett'],
+          ['./assets/zimt-bananenbrot/video-11.5s.jpg', 'Eine Scheibe zeigt die dunklen Zimtschichten unter den Streuseln'],
+        ],
+      },
+    ],
+  },
 ];
