@@ -916,4 +916,87 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'rote-bete-salat',
+    title: 'Rote-Bete-Salat mit Granatapfel und Walnüssen',
+    description: 'Granatapfelkerne und Walnüsse geben der weichen Roten Bete Biss. Frische Petersilie und ein Dressing aus Granatapfelsirup, Zitronensaft und Olivenöl runden den Salat ab.',
+    symbol: '🥗',
+    sourceUrl: 'https://www.instagram.com/p/DgKwZOZOQhS/',
+    cover: ['./assets/rote-bete-salat/salat.jpg', 'Rote-Bete-Würfel mit Granatapfelkernen, Petersilie und gehackten Walnüssen'],
+    video: './assets/rote-bete-salat/rezept.mp4',
+    poster: './assets/rote-bete-salat/video-13.25s.jpg',
+    highlights: [
+      ['./assets/rote-bete-salat/video-2.5s.jpg', 'Granatapfelkerne fallen in eine große Schüssel'],
+      ['./assets/rote-bete-salat/video-3s.jpg', 'Walnüsse werden auf einem Holzbrett gehackt'],
+      ['./assets/rote-bete-salat/video-5s.jpg', 'Gehackte Petersilie kommt in die Schüssel'],
+      ['./assets/rote-bete-salat/video-7.5s.jpg', 'Rote-Bete-Würfel fallen in die Schüssel'],
+      ['./assets/rote-bete-salat/video-8.75s.jpg', 'Dunkler Granatapfelsirup fließt ins Öl'],
+      ['./assets/rote-bete-salat/video-10.75s.jpg', 'Dressing fließt über die Rote-Bete-Würfel'],
+      ['./assets/rote-bete-salat/video-11.5s.jpg', 'Ein Löffel hebt die Zutaten untereinander'],
+      ['./assets/rote-bete-salat/video-13.25s.jpg', 'Fertiger Rote-Bete-Salat mit Granatapfelkernen, Walnüssen und Petersilie'],
+    ],
+    ingredients: [
+      [
+        'Salat',
+        ['Gekochte Rote Bete', 'Granatapfelkerne', 'Frische Petersilie', 'Walnüsse'],
+      ],
+      [
+        'Dressing',
+        ['Granatapfelsirup (Granatapfelmelasse)', 'Zitronensaft', 'Olivenöl', 'Salz'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Walnüsse hacken',
+        text: 'Granatapfelkerne in eine große Schüssel geben. Die Walnüsse hacken und zu den Kernen geben.',
+        photos: [
+          ['./assets/rote-bete-salat/video-2.5s.jpg', 'Granatapfelkerne fallen in eine große Schüssel'],
+          ['./assets/rote-bete-salat/video-3s.jpg', 'Walnüsse werden auf einem Holzbrett gehackt'],
+          ['./assets/rote-bete-salat/video-3.75s.jpg', 'Gehackte Walnüsse kommen zu den Granatapfelkernen'],
+        ],
+      },
+      {
+        title: 'Petersilie schneiden',
+        text: 'Die frische Petersilie fein hacken und in die Schüssel geben.',
+        photos: [
+          ['./assets/rote-bete-salat/video-4s.jpg', 'Ein Messer schneidet frische Petersilie'],
+          ['./assets/rote-bete-salat/video-4.75s.jpg', 'Die Petersilie wird fein gehackt'],
+          ['./assets/rote-bete-salat/video-5s.jpg', 'Gehackte Petersilie kommt in die Schüssel'],
+        ],
+      },
+      {
+        title: 'Rote Bete würfeln',
+        text: 'Die gekochte Rote Bete in kleine Würfel schneiden und zu den übrigen Salatzutaten geben.',
+        photos: [
+          ['./assets/rote-bete-salat/video-5.25s.jpg', 'Gekochte Rote Bete auf dem Schneidebrett'],
+          ['./assets/rote-bete-salat/video-6s.jpg', 'Ein Messer schneidet die Rote Bete in Streifen'],
+          ['./assets/rote-bete-salat/video-7s.jpg', 'Die Streifen werden quer in Würfel geschnitten'],
+          ['./assets/rote-bete-salat/video-7.5s.jpg', 'Rote-Bete-Würfel fallen in die Schüssel'],
+          ['./assets/rote-bete-salat/video-7.75s.jpg', 'Rote Bete liegt auf der gehackten Petersilie'],
+        ],
+      },
+      {
+        title: 'Dressing mischen',
+        text: 'Granatapfelsirup, Zitronensaft, Olivenöl und Salz in ein kleines Schraubglas geben. Fest verschließen und kräftig schütteln, bis sich alles verbunden hat. Alternativ die Zutaten in einem Kännchen mit einem kleinen Schneebesen verrühren.',
+        photos: [
+          ['./assets/rote-bete-salat/video-8s.jpg', 'Eine Zitrushälfte wird über dem Olivenöl ausgepresst'],
+          ['./assets/rote-bete-salat/video-8.75s.jpg', 'Dunkler Granatapfelsirup fließt ins Öl'],
+          ['./assets/rote-bete-salat/video-9.5s.jpg', 'Salz wird mit einem Löffel zugegeben'],
+          ['./assets/rote-bete-salat/video-9.75s.jpg', 'Das Salz liegt im Dressing'],
+          ['./assets/rote-bete-salat/video-10s.jpg', 'Ein kleiner Schneebesen verrührt die Zutaten'],
+          ['./assets/rote-bete-salat/video-10.25s.jpg', 'Das verrührte Dressing im Kännchen'],
+        ],
+      },
+      {
+        title: 'Salat anmachen',
+        text: 'Das Dressing über den Salat träufeln. Alles gut vermengen und servieren.',
+        photos: [
+          ['./assets/rote-bete-salat/video-10.75s.jpg', 'Dressing fließt über die Rote-Bete-Würfel'],
+          ['./assets/rote-bete-salat/video-11.5s.jpg', 'Ein Löffel hebt die Zutaten untereinander'],
+          ['./assets/rote-bete-salat/video-12.25s.jpg', 'Granatapfelkerne und Walnüsse verteilen sich im Salat'],
+          ['./assets/rote-bete-salat/video-13.25s.jpg', 'Fertiger Rote-Bete-Salat mit Granatapfelkernen, Walnüssen und Petersilie'],
+        ],
+      },
+    ],
+  },
 ];
