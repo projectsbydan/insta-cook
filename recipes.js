@@ -1677,4 +1677,85 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'airfryer-haehnchen',
+    title: 'Knusprige Hähnchenstreifen aus dem Airfryer',
+    description: 'Dünne Hähnchenstreifen bekommen eine knusprige Cornflakes-Panade und nach der Hälfte der Garzeit eine Schicht Parmesan.',
+    symbol: '🍗',
+    sourceUrl: 'https://www.instagram.com/p/DYXDaIcAxMJ/',
+    cover: ['./assets/airfryer-haehnchen/teller.jpg', 'Knusprige Hähnchenstreifen mit Parmesan und einer Schale Dip'],
+    video: './assets/airfryer-haehnchen/rezept.mp4',
+    poster: './assets/airfryer-haehnchen/bild-45.jpg',
+    highlights: [
+      ['./assets/airfryer-haehnchen/bild-16.jpg', 'Eine Hähnchenbrust wird längs in schmale Streifen geschnitten'],
+      ['./assets/airfryer-haehnchen/bild-24.jpg', 'Knoblauchpulver, Zwiebelpulver, geräucherte Paprika und Salz in einer Schale'],
+      ['./assets/airfryer-haehnchen/bild-30.jpg', 'Ein Hähnchenstreifen wird in Mehl gewendet'],
+      ['./assets/airfryer-haehnchen/bild-31.jpg', 'Der bemehlte Streifen wird durch verquirltes Ei gezogen'],
+      ['./assets/airfryer-haehnchen/bild-32.jpg', 'Ein Streifen liegt in zerkleinerten Cornflakes'],
+      ['./assets/airfryer-haehnchen/bild-35.jpg', 'Die panierten Hähnchenstreifen liegen nebeneinander im Garkorb'],
+      ['./assets/airfryer-haehnchen/bild-40.jpg', 'Die Hähnchenstreifen mit Parmesan im Garkorb'],
+      ['./assets/airfryer-haehnchen/bild-45.jpg', 'Knusprige Hähnchenstreifen mit Parmesan und einer Schale Dip'],
+    ],
+    ingredients: [
+      [
+        'Hähnchen und Gewürze',
+        ['600 g Hähnchenbrust', '1 TL Knoblauch- und Zwiebelpulver zusammen', '½ TL geräuchertes Paprikapulver', '½ TL Salz'],
+      ],
+      [
+        'Panade und Parmesan',
+        ['½ Tasse Mehl', '2 Eier', '1 TL Wasser', '1½ Tassen Cornflakes', 'Ölspray (2 Sekunden)', '½ Tasse geriebener Parmesan'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Hähnchen schneiden und würzen',
+        text: '600 g Hähnchenbrust längs in dünne, etwa pommesgroße Streifen schneiden. Insgesamt 1 TL Knoblauch- und Zwiebelpulver mit ½ TL geräuchertem Paprikapulver und ½ TL Salz mischen. Die Streifen gleichmäßig damit würzen.',
+        photos: [
+          ['./assets/airfryer-haehnchen/bild-16.jpg', 'Eine Hähnchenbrust wird längs in schmale Streifen geschnitten'],
+          ['./assets/airfryer-haehnchen/bild-17.jpg', 'Die rohen Hähnchenstreifen auf dem Schneidebrett'],
+          ['./assets/airfryer-haehnchen/bild-24.jpg', 'Knoblauchpulver, Zwiebelpulver, geräucherte Paprika und Salz in einer Schale'],
+          ['./assets/airfryer-haehnchen/bild-27.jpg', 'Die Hähnchenstreifen werden auf einem Teller gewürzt'],
+        ],
+      },
+      {
+        title: 'Panade vorbereiten',
+        text: '½ Tasse Mehl in einen tiefen Teller geben. In einem zweiten Teller 2 Eier mit 1 TL Wasser verquirlen. 1½ Tassen Cornflakes grob zerdrücken und in einen dritten Teller geben.',
+      },
+      {
+        title: 'Streifen panieren',
+        text: 'Die gewürzten Streifen erst im Mehl wenden, dann durch das Ei ziehen und zum Schluss in den Cornflakes wenden. Die Brösel leicht andrücken.',
+        photos: [
+          ['./assets/airfryer-haehnchen/bild-30.jpg', 'Ein Hähnchenstreifen wird in Mehl gewendet'],
+          ['./assets/airfryer-haehnchen/bild-31.jpg', 'Der bemehlte Streifen wird durch verquirltes Ei gezogen'],
+          ['./assets/airfryer-haehnchen/bild-32.jpg', 'Ein Streifen liegt in zerkleinerten Cornflakes'],
+        ],
+      },
+      {
+        title: 'Im Airfryer vorgaren',
+        text: 'Die Streifen nebeneinander in den Garkorb legen. Bei Bedarf portionsweise garen. Die Panade insgesamt 2 Sekunden mit Ölspray besprühen. Bei 200 °C zunächst 4 Minuten 30 Sekunden garen.',
+        seconds: 4 * 60 + 30,
+        photos: [
+          ['./assets/airfryer-haehnchen/bild-35.jpg', 'Die panierten Hähnchenstreifen liegen nebeneinander im Garkorb'],
+          ['./assets/airfryer-haehnchen/bild-37.jpg', 'Die Heißluftfritteuse wird eingestellt'],
+        ],
+      },
+      {
+        title: 'Parmesan darüberstreuen und fertig garen',
+        text: '½ Tasse geriebenen Parmesan auf die Streifen verteilen. Bei 200 °C weitere 4 Minuten 30 Sekunden garen, insgesamt 9 Minuten. Am dicksten Stück prüfen, ob das Fleisch durchgegart ist. Falls nötig, länger garen.',
+        seconds: 4 * 60 + 30,
+        photos: [
+          ['./assets/airfryer-haehnchen/bild-38.jpg', 'Geriebener Parmesan wird über die gebräunten Streifen gestreut'],
+          ['./assets/airfryer-haehnchen/bild-40.jpg', 'Die Hähnchenstreifen mit Parmesan im Garkorb'],
+        ],
+      },
+      {
+        title: 'Servieren',
+        text: 'Die knusprigen Hähnchenstreifen auf einen Teller geben und nach Wunsch mit einem Dip servieren.',
+        photos: [
+          ['./assets/airfryer-haehnchen/bild-44.jpg', 'Ein Teller mit Hähnchenstreifen und Dip wird auf den Tisch gestellt'],
+          ['./assets/airfryer-haehnchen/bild-45.jpg', 'Knusprige Hähnchenstreifen mit Parmesan und einer Schale Dip'],
+        ],
+      },
+    ],
+  },
 ];
