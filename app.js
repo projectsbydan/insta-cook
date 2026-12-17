@@ -59,19 +59,47 @@ function photoRow(photos, label) {
   </ol>`;
 }
 
-const filters = ['Rind', 'Schwein', 'Hähnchen', 'Eier', 'Vegetarisch', 'Desserts'];
+const todayLabel = 'Heute kochen';
+const todayKey = 'instacook.today';
+const today = new Set();
+try {
+  const ids = JSON.parse(localStorage.getItem(todayKey));
+  if (Array.isArray(ids)) ids.forEach(id => today.add(id));
+} catch {
+  // Keep the selection in memory if storage is unavailable.
+}
+
+function setToday(id, selected) {
+  if (selected) today.add(id);
+  else today.delete(id);
+  try {
+    localStorage.setItem(todayKey, JSON.stringify([...today]));
+  } catch {
+    // The selection still works for this session.
+  }
+}
+
+const filters = [todayLabel, 'Rind', 'Schwein', 'Hähnchen', 'Eier', 'Vegetarisch', 'Desserts'];
 let activeFilter = null;
+
+function matchesFilter(item) {
+  if (activeFilter === todayLabel) return today.has(item.id);
+  return !activeFilter || item.categories?.includes(activeFilter);
+}
 
 function libraryView() {
   return `<div class="stack"><h1 tabindex="-1">Rezeptbuch</h1>
     <div class="recipe-filters" role="group" aria-label="Rezepte filtern">
       ${filters.map(label => `<button data-filter="${label}" aria-pressed="${label === activeFilter}">${label}</button>`).join('')}
     </div>
+    ${activeFilter === todayLabel && !recipes.some(matchesFilter)
+      ? '<p>Noch keine Rezepte für heute. Tippe bei den Zutaten auf „Heute kochen“.</p>' : ''}
     <div class="recipe-list">
-      ${recipes.map((item, index) => `<article class="recipe"${!activeFilter || item.categories?.includes(activeFilter) ? '' : ' hidden'}>
+      ${recipes.map((item, index) => `<article class="recipe"${matchesFilter(item) ? '' : ' hidden'}>
         ${recipeCover(item)}
         <div class="stack">
           <h2>${escapeHtml(item.title)}</h2>
+          ${today.has(item.id) ? '<strong class="today-mark">✓ Heute kochen</strong>' : ''}
           <p>${escapeHtml(item.description)}${item.sourceUrl ? '' : ' · Beispielrezept'}</p>
           <button class="primary" data-view="detail" data-recipe="${index}" aria-label="Rezept öffnen: ${escapeHtml(item.title)}">Rezept öffnen</button>
         </div>
@@ -107,7 +135,10 @@ function detailView(recipe) {
     </div>
     <div class="detail-layout">
       <section class="ingredients" aria-labelledby="ingredients-title">
-        <h2 id="ingredients-title">Zutaten</h2>
+        <div class="ingredient-heading">
+          <h2 id="ingredients-title">Zutaten</h2>
+          <button id="today" aria-pressed="${today.has(recipe.id)}">Heute kochen</button>
+        </div>
         <div class="ingredient-groups">${recipe.ingredients.map(ingredientGroup).join('')}</div>
         ${recipe.nutrition ? `<p>${escapeHtml(recipe.nutrition)}</p>` : ''}
       </section>
@@ -140,7 +171,9 @@ function doneView(recipe) {
   return `<div class="stack"><h1 tabindex="-1">Fertig gekocht!</h1>
     ${recipe.highlights?.length ? photoRow(recipe.highlights, 'Höhepunkte und fertiges Gericht')
       : recipe.finishedPhoto ? `<img class="finished-photo" src="${escapeHtml(recipe.finishedPhoto)}" alt="Fertiges Gericht: ${escapeHtml(recipe.title)}">` : ''}
-    <div class="actions"><button class="primary" data-view="library">Zum Rezeptbuch</button></div></div>`;
+    <div class="actions">
+      ${today.has(recipe.id) ? '<button id="clear-today">Aus „Heute kochen“ entfernen</button>' : ''}
+      <button class="primary" data-view="library">Zum Rezeptbuch</button></div></div>`;
 }
 
 const views = {library: libraryView, detail: detailView, cook: cookView, done: doneView};
@@ -408,7 +441,15 @@ document.addEventListener('change', (event) => {
 document.addEventListener('click', (event) => {
   const button = event.target.closest('button');
   if (!button || button.disabled) return;
-  if (button.dataset.filter) {
+  if (button.id === 'today') {
+    const id = recipes[selectedRecipe].id;
+    setToday(id, !today.has(id));
+    button.setAttribute('aria-pressed', today.has(id));
+  } else if (button.id === 'clear-today') {
+    setToday(recipes[selectedRecipe].id, false);
+    button.nextElementSibling.focus();
+    button.remove();
+  } else if (button.dataset.filter) {
     const filter = button.dataset.filter;
     activeFilter = activeFilter === filter ? null : filter;
     app.innerHTML = libraryView();
