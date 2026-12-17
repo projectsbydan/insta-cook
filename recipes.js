@@ -2135,4 +2135,130 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'franzbroetchen-plaetzchen',
+    title: 'Franzbrötchen-Plätzchen',
+    description: 'Zwei kleine Zimtspiralen geben den Plätzchen ihre typische Form. Ein Anstrich aus Milch und Ahornsirup sorgt für eine goldbraune Oberfläche.',
+    symbol: '🍪',
+    sourceUrl: 'https://www.instagram.com/p/DSVeN5QAgWy/',
+    cover: ['./assets/franzbroetchen-plaetzchen/bild-48.jpg', 'Goldbraune Franzbrötchen-Plätzchen auf einem dunklen Teller'],
+    video: './assets/franzbroetchen-plaetzchen/rezept.mp4',
+    poster: './assets/franzbroetchen-plaetzchen/bild-48.jpg',
+    highlights: [
+      ['./assets/franzbroetchen-plaetzchen/bild-14.jpg', 'Der Teig bildet ein längliches Rechteck'],
+      ['./assets/franzbroetchen-plaetzchen/bild-16.jpg', 'Ein Messer verstreicht die Zimtfüllung'],
+      ['./assets/franzbroetchen-plaetzchen/bild-20.jpg', 'Die obere Hälfte wird von der Schnittkante her aufgerollt'],
+      ['./assets/franzbroetchen-plaetzchen/bild-29.jpg', 'Die Rolle ist in kleine Trapeze geteilt'],
+      ['./assets/franzbroetchen-plaetzchen/bild-32.jpg', 'Ein Holzstäbchen drückt von oben mittig auf das Teigstück'],
+      ['./assets/franzbroetchen-plaetzchen/bild-37.jpg', 'Ein geformtes Franzbrötchen mit zwei Spiralen'],
+      ['./assets/franzbroetchen-plaetzchen/bild-40.jpg', 'Ein Pinsel bestreicht die Plätzchen'],
+      ['./assets/franzbroetchen-plaetzchen/bild-48.jpg', 'Goldbraune Franzbrötchen-Plätzchen auf einem dunklen Teller'],
+    ],
+    ingredients: [
+      [
+        'Teig',
+        ['250 g Mehl', '½ TL Backpulver', '80 g zimmerweiche Butter oder vegane Butter', '50 g Zucker', '1 Päckchen Vanillezucker', '1 Prise Salz', '60 ml Milch oder Pflanzendrink, z. B. Mandelmilch', 'Bei normaler Butter zusätzlich 1–2 EL Milch oder Pflanzendrink', '1 TL Apfelessig oder Zitronensaft', 'Mehl für die Arbeitsfläche'],
+      ],
+      [
+        'Zimtfüllung',
+        ['75 g weiche Butter oder vegane Butter', '75 g feiner brauner Zucker oder Vollrohrzucker', '1–2 EL Zimt'],
+      ],
+      [
+        'Zum Bepinseln',
+        ['1 EL Milch oder Pflanzendrink', '1 EL Ahornsirup, Agaven-, Reis- oder Dattelsirup oder brauner Zucker'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Teig kneten',
+        text: '250 g Mehl, ½ TL Backpulver, 80 g wirklich weiche Butter auf Zimmertemperatur, 50 g Zucker, 1 Päckchen Vanillezucker, 1 Prise Salz, 60 ml Milch und 1 TL Apfelessig oder Zitronensaft geschmeidig verkneten. Bei normaler Butter zusätzlich 1–2 EL Milch einarbeiten. Vegane Butter und Pflanzendrink eignen sich ebenfalls.',
+      },
+      {
+        title: 'Teig kühlen',
+        text: 'Den Teig mindestens 30 Minuten in den Kühlschrank stellen.',
+        seconds: 30 * 60,
+      },
+      {
+        title: 'Zimtfüllung anrühren',
+        text: '75 g weiche Butter mit 75 g feinem braunem Zucker oder Vollrohrzucker und 1–2 EL Zimt cremig rühren. Ist die Füllung zu flüssig, nochmals kühlen, bis sie sich gut verstreichen lässt.',
+      },
+      {
+        title: 'Erste Hälfte ausrollen',
+        text: 'Den Teig halbieren. Eine Hälfte auf einer gut bemehlten Arbeitsfläche zu einem 20 × 30 cm großen Rechteck ausrollen. Der Teig soll 2–3 mm dünn sein.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-11.jpg', 'Eine Teigportion auf der bemehlten Arbeitsfläche'],
+          ['./assets/franzbroetchen-plaetzchen/bild-12.jpg', 'Mehl wird über die Teigportion gestreut'],
+          ['./assets/franzbroetchen-plaetzchen/bild-13.jpg', 'Ein Nudelholz rollt den Teig aus'],
+          ['./assets/franzbroetchen-plaetzchen/bild-14.jpg', 'Der Teig bildet ein längliches Rechteck'],
+        ],
+      },
+      {
+        title: 'Zimtfüllung verstreichen',
+        text: 'Die Hälfte der Zimtfüllung gleichmäßig auf dem Teigrechteck verstreichen.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-15.jpg', 'Zimtfüllung auf dem ausgerollten Teig'],
+          ['./assets/franzbroetchen-plaetzchen/bild-16.jpg', 'Ein Messer verstreicht die Zimtfüllung'],
+          ['./assets/franzbroetchen-plaetzchen/bild-17.jpg', 'Der Teig ist gleichmäßig mit Zimtfüllung bedeckt'],
+        ],
+      },
+      {
+        title: 'Von der Mitte aus aufrollen',
+        text: 'Das Rechteck quer halbieren, sodass zwei Rechtecke von je 20 × 15 cm entstehen. Beide von der Schnittkante aus fest nach außen aufrollen. Mit der zweiten Teighälfte und der restlichen Füllung genauso verfahren. So entstehen insgesamt 4 Rollen.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-18.jpg', 'Ein Messer teilt das Rechteck quer in der Mitte'],
+          ['./assets/franzbroetchen-plaetzchen/bild-19.jpg', 'Zwei bestrichene Teighälften liegen auseinander'],
+          ['./assets/franzbroetchen-plaetzchen/bild-20.jpg', 'Die obere Hälfte wird von der Schnittkante her aufgerollt'],
+          ['./assets/franzbroetchen-plaetzchen/bild-22.jpg', 'Beide Hände rollen den Teig straff nach oben'],
+          ['./assets/franzbroetchen-plaetzchen/bild-24.jpg', 'Die zweite Hälfte wird nach unten aufgerollt'],
+          ['./assets/franzbroetchen-plaetzchen/bild-25.jpg', 'Zwei fertige Teigrollen liegen parallel'],
+        ],
+      },
+      {
+        title: 'Trapeze schneiden',
+        text: 'Die 4 Rollen abwechselnd schräg nach links und rechts einschneiden und die Stücke vollständig abtrennen. Die Trapeze nicht zu klein schneiden. Die schmale Seite soll etwa 1 cm breit sein.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-26.jpg', 'Ein Messer setzt schräg an der Teigrolle an'],
+          ['./assets/franzbroetchen-plaetzchen/bild-27.jpg', 'Die Schnittrichtung wechselt nach jedem Stück'],
+          ['./assets/franzbroetchen-plaetzchen/bild-29.jpg', 'Die Rolle ist in kleine Trapeze geteilt'],
+          ['./assets/franzbroetchen-plaetzchen/bild-30.jpg', 'Ein Teigstück mit breiter Unterseite und schmaler Oberseite'],
+        ],
+      },
+      {
+        title: 'Zwei Spiralen formen',
+        text: 'Jedes Trapez auf die breite Seite stellen. Die schmale Seite zeigt nach oben. Dort mit einem Holzstäbchen mittig quer zur Rolle nach unten drücken. Mit dem Finger in der Mitte nachdrücken. So wölben sich die Spiralen rechts und links nach oben und die Füllung läuft weniger aus.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-32.jpg', 'Ein Holzstäbchen drückt von oben mittig auf das Teigstück'],
+          ['./assets/franzbroetchen-plaetzchen/bild-33.jpg', 'Die aufgerollten Enden wölben sich neben dem Stäbchen hoch'],
+          ['./assets/franzbroetchen-plaetzchen/bild-34.jpg', 'Zwei kleine Zimtschnecken bilden die Seiten'],
+          ['./assets/franzbroetchen-plaetzchen/bild-35.jpg', 'Ein Finger drückt die Mitte nach'],
+          ['./assets/franzbroetchen-plaetzchen/bild-37.jpg', 'Ein geformtes Franzbrötchen mit zwei Spiralen'],
+        ],
+      },
+      {
+        title: 'Plätzchen bepinseln',
+        text: 'Den Ofen auf 180 °C Ober-/Unterhitze vorheizen. Die Plätzchen auf ein Blech mit Backpapier setzen. 1 EL Milch oder Pflanzendrink mit 1 EL Ahornsirup verrühren und die Plätzchen damit bepinseln. Alternativ 1 EL Agaven-, Reis- oder Dattelsirup verwenden oder 1 EL braunen Zucker erst in der Milch auflösen.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-38.jpg', 'Geformte Plätzchen werden auf Backpapier gesetzt'],
+          ['./assets/franzbroetchen-plaetzchen/bild-40.jpg', 'Ein Pinsel bestreicht die Plätzchen'],
+          ['./assets/franzbroetchen-plaetzchen/bild-41.jpg', 'Die bepinselten Plätzchen liegen in Reihen auf dem Blech'],
+        ],
+      },
+      {
+        title: 'Goldbraun backen',
+        text: 'Die Franzbrötchen-Plätzchen bei 180 °C Ober-/Unterhitze 16 Minuten backen.',
+        seconds: 16 * 60,
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-43.jpg', 'Goldbraune Franzbrötchen auf dem Backblech'],
+        ],
+      },
+      {
+        title: 'Auskühlen und aufbewahren',
+        text: 'Die Plätzchen auskühlen lassen. Am besten schmecken sie in den ersten 1–2 Tagen. In einer Blechdose bei Zimmertemperatur halten sie sich laut Vorlage mehrere Wochen.',
+        photos: [
+          ['./assets/franzbroetchen-plaetzchen/bild-45.jpg', 'Ein gebackenes Plätzchen wird hochgehalten'],
+          ['./assets/franzbroetchen-plaetzchen/bild-48.jpg', 'Goldbraune Franzbrötchen-Plätzchen auf einem dunklen Teller'],
+        ],
+      },
+    ],
+  },
 ];
