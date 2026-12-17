@@ -1132,4 +1132,112 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'shawarma-haehnchen',
+    title: 'Shawarma-Hähnchen mit Jasminreis und Feta',
+    description: 'Gewürzte Hähnchenoberkeulen garen im Ofen auf Jasminreis mit Tomaten und Paprika. Zum Schluss kommen Spinat, Zitrone, Feta und Petersilie dazu.',
+    symbol: '🍗',
+    sourceUrl: 'https://www.instagram.com/p/DfUtX7jqfS1/',
+    cover: ['./assets/shawarma-haehnchen/fertig.jpg', 'Shawarma-Hähnchen mit Jasminreis, Spinat, Feta und frischer Petersilie'],
+    video: './assets/shawarma-haehnchen/rezept.mp4',
+    poster: './assets/shawarma-haehnchen/fertig.jpg',
+    highlights: [
+      ['./assets/shawarma-haehnchen/video-10.4s.jpg', 'Paprikawürfel fallen in die Form'],
+      ['./assets/shawarma-haehnchen/video-31.2s.jpg', 'Die gewürzte Reismischung ist gleichmäßig verteilt'],
+      ['./assets/shawarma-haehnchen/video-37.7s.jpg', 'Die gewürzten Oberkeulen liegen nebeneinander in der Form'],
+      ['./assets/shawarma-haehnchen/video-44.2s.jpg', 'Gebräuntes Hähnchen auf dem Reis'],
+      ['./assets/shawarma-haehnchen/video-53.3s.jpg', 'Die Spinatblätter werden unter den Reis gehoben'],
+      ['./assets/shawarma-haehnchen/video-61.1s.jpg', 'Gewürfeltes Hähnchen auf dem Reis'],
+      ['./assets/shawarma-haehnchen/video-66.3s.jpg', 'Zerbröselter Feta fällt auf das Gericht'],
+      ['./assets/shawarma-haehnchen/fertig.jpg', 'Shawarma-Hähnchen mit Jasminreis, Spinat, Feta und frischer Petersilie'],
+    ],
+    ingredients: [
+      [
+        'Hähnchen und Reis für 4 Portionen (1 US-Tasse ≈ 237 ml)',
+        ['Ca. 910 g Hähnchenoberkeulen ohne Haut und Knochen', '1 Tasse ungekochter Jasminreis', '1¾ Tassen salzarme Hühnerbrühe (ca. 415 ml)', '1 Tasse halbierte Kirschtomaten', '1 rote Paprika', '½ rote Zwiebel', '3 Knoblauchzehen', '1 Zitrone', '2 Tassen frischer Spinat', '½ Tasse zerbröselter Feta', 'Frische Petersilie'],
+      ],
+      [
+        'Shawarma-Gewürzmischung',
+        ['2 TL geräuchertes Paprikapulver', '2 TL gemahlener Kreuzkümmel', '1½ TL gemahlener Koriander', '1 TL Kurkuma', '1 TL Knoblauchpulver', '1 TL Zwiebelpulver', '½ TL Zimt', '½ TL gemahlener Ingwer', '1 TL Salz', '½ TL schwarzer Pfeffer'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Gemüse vorbereiten',
+        text: 'Den Backofen auf 205 °C vorheizen. Kirschtomaten halbieren und 1 Tasse abmessen. 1 rote Paprika entkernen und würfeln. ½ rote Zwiebel ebenfalls würfeln. 3 Knoblauchzehen fein hacken und 1 Zitrone halbieren.',
+      },
+      {
+        title: 'Shawarma-Gewürze mischen',
+        text: 'Je 2 TL geräuchertes Paprikapulver und Kreuzkümmel mit 1½ TL Koriander, je 1 TL Kurkuma, Knoblauchpulver, Zwiebelpulver und Salz sowie je ½ TL Zimt, Ingwer und schwarzem Pfeffer mischen. In zwei gleiche Portionen teilen.',
+        photos: [
+          ['./assets/shawarma-haehnchen/video-20.8s.jpg', 'Die Gewürze in einer kleinen Holzschale über der Auflaufform'],
+        ],
+      },
+      {
+        title: 'Reis und Gemüse vermengen',
+        text: '1 Tasse ungekochten Jasminreis, 1 Tasse halbierte Kirschtomaten, 1 gewürfelte Paprika, ½ gewürfelte rote Zwiebel und 3 gehackte Knoblauchzehen in eine für die Grillfunktion geeignete Auflaufform (ca. 23 × 33 cm) geben. Mit 415 ml Hühnerbrühe, dem Saft von ½ Zitrone und der Hälfte der Gewürzmischung vermengen. Gleichmäßig verteilen, sodass der Reis mit Flüssigkeit bedeckt ist.',
+        photos: [
+          ['./assets/shawarma-haehnchen/video-6.5s.jpg', 'Jasminreis wird in die Auflaufform geschüttet'],
+          ['./assets/shawarma-haehnchen/video-9.1s.jpg', 'Tomaten kommen zum Reis'],
+          ['./assets/shawarma-haehnchen/video-10.4s.jpg', 'Paprikawürfel fallen in die Form'],
+          ['./assets/shawarma-haehnchen/video-11.7s.jpg', 'Knoblauchzehen und eine Reibe über Reis und Gemüse'],
+          ['./assets/shawarma-haehnchen/video-14.3s.jpg', 'Hühnerbrühe wird abgemessen'],
+          ['./assets/shawarma-haehnchen/video-18.2s.jpg', 'Eine Zitronenhälfte wird über der Form ausgepresst'],
+          ['./assets/shawarma-haehnchen/video-28.6s.jpg', 'Reis und Gemüse werden mit einem Holzspatel vermengt'],
+          ['./assets/shawarma-haehnchen/video-31.2s.jpg', 'Die gewürzte Reismischung ist gleichmäßig verteilt'],
+        ],
+      },
+      {
+        title: 'Hähnchen würzen und auflegen',
+        text: 'Ca. 910 g ausgelöste Hähnchenoberkeulen ohne Haut im Ganzen mit der übrigen Hälfte der Gewürzmischung einreiben. Nebeneinander auf den Reis legen. Die Oberseiten sollen aus der Flüssigkeit ragen.',
+        photos: [
+          ['./assets/shawarma-haehnchen/video-32.5s.jpg', 'Gewürzte Hähnchenoberkeulen auf einem Teller'],
+          ['./assets/shawarma-haehnchen/video-35.1s.jpg', 'Das Fleisch wird auf den Reis gelegt'],
+          ['./assets/shawarma-haehnchen/video-37.7s.jpg', 'Die gewürzten Oberkeulen liegen nebeneinander in der Form'],
+        ],
+      },
+      {
+        title: 'Abgedeckt garen',
+        text: 'Die Form dicht mit Alufolie verschließen und bei 205 °C 40–50 Minuten garen. Nach 40 Minuten prüfen, ob der Reis weich ist und das Fleisch an der dicksten Stelle mindestens 74 °C Kerntemperatur erreicht hat. Falls nötig, abgedeckt weitergaren.',
+        seconds: 40 * 60,
+        photos: [
+          ['./assets/shawarma-haehnchen/video-39s.jpg', 'Alufolie wird über die Form gezogen'],
+          ['./assets/shawarma-haehnchen/video-40.3s.jpg', 'Die Auflaufform ist vollständig abgedeckt'],
+        ],
+      },
+      {
+        title: 'Unter dem Grill bräunen',
+        text: 'Die Folie entfernen und die Grillfunktion einschalten. Das Hähnchen 2–4 Minuten bräunen. Durchgehend im Blick behalten und nach 2 Minuten die Bräunung prüfen.',
+        seconds: 2 * 60,
+      },
+      {
+        title: 'Hähnchen würfeln',
+        text: 'Die Form aus dem Ofen nehmen. Das Hähnchen mit einer Zange herausheben und in mundgerechte Würfel schneiden.',
+        photos: [
+          ['./assets/shawarma-haehnchen/video-44.2s.jpg', 'Gebräuntes Hähnchen auf dem Reis'],
+          ['./assets/shawarma-haehnchen/video-45.5s.jpg', 'Die Hähnchenstücke werden mit einer Zange herausgenommen'],
+        ],
+      },
+      {
+        title: 'Spinat unterheben',
+        text: '2 Tassen frischen Spinat und den Saft der zweiten Zitronenhälfte unter den heißen Reis mischen, bis der Spinat zusammenfällt.',
+        photos: [
+          ['./assets/shawarma-haehnchen/video-48.1s.jpg', 'Frischer Spinat liegt auf dem heißen Reis'],
+          ['./assets/shawarma-haehnchen/video-49.4s.jpg', 'Eine Zitronenhälfte wird über dem Spinat ausgepresst'],
+          ['./assets/shawarma-haehnchen/video-53.3s.jpg', 'Die Spinatblätter werden unter den Reis gehoben'],
+          ['./assets/shawarma-haehnchen/video-57.2s.jpg', 'Der Spinat ist zusammengefallen und im Reis verteilt'],
+        ],
+      },
+      {
+        title: 'Mit Feta und Petersilie servieren',
+        text: 'Das gewürfelte Hähnchen wieder unter den Reis mischen. Mit ½ Tasse zerbröseltem Feta und frischer Petersilie bestreuen und auf 4 Portionen verteilen.',
+        photos: [
+          ['./assets/shawarma-haehnchen/video-61.1s.jpg', 'Gewürfeltes Hähnchen auf dem Reis'],
+          ['./assets/shawarma-haehnchen/video-63.7s.jpg', 'Die Fleischstücke werden mit dem Reis vermischt'],
+          ['./assets/shawarma-haehnchen/video-66.3s.jpg', 'Zerbröselter Feta fällt auf das Gericht'],
+          ['./assets/shawarma-haehnchen/fertig.jpg', 'Shawarma-Hähnchen mit Jasminreis, Spinat, Feta und frischer Petersilie'],
+        ],
+      },
+    ],
+  },
 ];
