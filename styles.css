@@ -1,0 +1,405 @@
+:root {
+  color-scheme: light;
+  --page-gutter: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #000;
+  font: clamp(19px,2.4vw,25px)/1.45 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  min-height: 58px;
+  padding: 12px 24px;
+  border: 2px solid #000;
+  border-radius: 12px;
+  background: #fff;
+  color: #000;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+.fullscreen-toggle {
+  position: fixed;
+  z-index: 1;
+  top: max(8px,env(safe-area-inset-top));
+  right: max(12px,env(safe-area-inset-right));
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid #bbb;
+  background: #fff;
+}
+
+.fullscreen-toggle svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Clear Safari's upper-left exit control without shifting the rest of the page. */
+body.is-fullscreen :is(main > .stack > h1:first-child, .cook header > p:first-child) {
+  padding-inline-start: max(0px,calc(max(64px,env(safe-area-inset-left)) - var(--page-gutter)));
+}
+
+body:has(.fullscreen-toggle:not([hidden])) main h1 {
+  padding-inline-end: 44px;
+}
+
+.primary {
+  background: #000;
+  color: #fff;
+}
+
+button:focus-visible, input:focus-visible {
+  outline: 2px dashed #000;
+  outline-offset: 4px;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+h1, h2 {
+  line-height: 1.08;
+  letter-spacing: -.04em;
+}
+
+h1 {
+  font-size: clamp(38px,6.6vw,72px);
+  overflow-wrap: anywhere;
+}
+
+h2 {
+  font-size: clamp(25px,3vw,34px);
+}
+
+.toolbar .actions {
+  width: calc(100% - 2 * var(--page-gutter));
+  margin-inline: auto;
+}
+
+main {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding-block: max(30px,env(safe-area-inset-top)) max(30px,env(safe-area-inset-bottom));
+  padding-inline: var(--page-gutter);
+}
+
+.stack {
+  display: grid;
+  justify-items: start;
+  gap: 22px;
+}
+
+.recipe img, .detail-art img, .detail-art video, .step-photos img, .finished-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #f3eee6;
+}
+
+.detail-art video {
+  aspect-ratio: 9/16;
+  object-fit: contain;
+}
+
+.finished-photo {
+  max-width: 480px;
+}
+
+.placeholder {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  padding: 10px;
+  border: 1px dashed #81766a;
+  border-radius: 12px;
+  background: #f3eee6;
+  color: #302820;
+  text-align: center;
+  font-size: 16px;
+}
+
+.placeholder-symbol {
+  font-size: clamp(32px,5vw,52px);
+  line-height: 1.15;
+}
+
+.detail-art .placeholder {
+  width: 100%;
+  aspect-ratio: 9/16;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.list label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+  cursor: pointer;
+}
+
+.list input {
+  accent-color: #000;
+  width: 23px;
+  height: 23px;
+  flex: none;
+  margin: 0;
+}
+
+.list input:checked + span {
+  text-decoration: line-through;
+}
+
+.cook {
+  min-height: min(65vh,700px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cook header, .cook .instruction {
+  touch-action: pan-y pinch-zoom;
+}
+
+.cook h1 {
+  font-size: clamp(26px,4vw,46px);
+}
+
+.cook p.instruction {
+  font-size: clamp(17px,2.4vw,24px);
+  max-width: 65ch;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+}
+
+.actions .primary {
+  flex: 1;
+}
+
+.toolbar, .timer {
+  flex: none;
+  background: #fff;
+  border-top: 2px solid #000;
+}
+
+.toolbar {
+  padding: 8px 0 max(8px,env(safe-area-inset-bottom));
+}
+
+.timer {
+  max-height: 35vh;
+  max-height: 35dvh;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.timer-inner:last-child {
+  padding-bottom: max(8px,env(safe-area-inset-bottom));
+}
+
+body:has(.timer:not([hidden])) .toolbar {
+  padding-bottom: 8px;
+}
+
+.toolbar button, .timer button {
+  min-height: 52px;
+  padding: 8px 16px;
+  font-size: clamp(16px,2.2vw,20px);
+}
+
+.timer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  padding: 8px var(--page-gutter);
+  font-size: clamp(15px,2.1vw,19px);
+}
+
+.timer-inner + .timer-inner {
+  border-top: 1px solid #ddd;
+}
+
+.timer-inner.is-overdue {
+  background: #ffdfdc;
+}
+
+.timer output {
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  margin-right: auto;
+}
+
+.timer-sound {
+  padding: 8px var(--page-gutter);
+  border-bottom: 1px solid #ddd;
+}
+
+.timer-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+[hidden] {
+  display: none!important;
+}
+
+.detail-layout, .ingredient-groups {
+  display: grid;
+  gap: 24px;
+  min-width: 0;
+}
+
+.detail-layout {
+  width: 100%;
+}
+
+.step-photos {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 0 0 8px;
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.step-photos li {
+  flex: 0 0 clamp(104px,19vw,184px);
+  min-width: 0;
+}
+
+.step-photos img {
+  aspect-ratio: 9/16;
+  object-fit: contain;
+}
+
+.step-photos:focus-visible {
+  outline: 2px dashed #000;
+  outline-offset: 4px;
+}
+
+.ingredient-group h3 {
+  margin: 0 0 8px;
+}
+
+.detail-art {
+  min-width: 0;
+}
+
+.ingredients h2 {
+  margin-bottom: 20px;
+}
+
+@media (min-width:1000px) {
+  :root {
+    --page-gutter: 48px;
+  }
+  main {
+    padding-block: 48px;
+  }
+  .detail-layout {
+    grid-template-columns: minmax(0,1.5fr) minmax(0,1fr);
+    align-items: start;
+    gap: clamp(36px,5vw,80px);
+  }
+  .detail-art {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .ingredients {
+    grid-column: 1;
+    grid-row: 1;
+    min-width: 0;
+  }
+  .actions .primary {
+    flex: 0 1 auto;
+  }
+}
+
+.recipe-list {
+  width: 100%;
+  display: grid;
+  gap: 24px;
+}
+
+.recipe {
+  display: grid;
+  align-items: center;
+  width: 100%;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #ddd;
+  grid-template-columns: minmax(0,320px) minmax(0,1fr);
+  gap: 24px;
+}
+
+.recipe > :first-child {
+  width: 100%;
+  height: clamp(144px,16vw,200px);
+}
+
+.recipe img {
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.recipe-list .stack {
+  gap: 12px;
+}
+
+@media (max-width:620px) {
+  :root {
+    --page-gutter: 16px;
+  }
+  button {
+    padding-inline: 16px;
+  }
+  .recipe {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
