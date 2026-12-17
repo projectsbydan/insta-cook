@@ -729,4 +729,92 @@ const recipes = [
       },
     ],
   },
+  {
+    id: 'suesskartoffel-quiche',
+    title: 'Süßkartoffel-Quiche mit Spinat und Feta',
+    description: 'Zerdrückte Süßkartoffeln bilden den Boden für eine Füllung aus Kichererbsen, Spinat, Frühlingszwiebeln, Feta und Eiern.',
+    symbol: '🍠',
+    sourceUrl: 'https://www.instagram.com/p/DeFZSbSRqwa/',
+    cover: ['./assets/suesskartoffel-quiche/quiche.jpg', 'Gebackene Quiche mit Spinat, Feta und orangefarbenem Süßkartoffelrand'],
+    video: './assets/suesskartoffel-quiche/rezept.mp4',
+    poster: './assets/suesskartoffel-quiche/video-8.5s.jpg',
+    highlights: [
+      ['./assets/suesskartoffel-quiche/video-1.25s.jpg', 'Ein Glas drückt die erste Süßkartoffel flach'],
+      ['./assets/suesskartoffel-quiche/video-2.75s.jpg', 'Ein Löffel streicht den Süßkartoffelboden glatt'],
+      ['./assets/suesskartoffel-quiche/video-3.75s.jpg', 'Kichererbsen fallen aus einem Messbecher auf den Boden'],
+      ['./assets/suesskartoffel-quiche/video-6s.jpg', 'Feta wird über der Füllung zerbröselt'],
+      ['./assets/suesskartoffel-quiche/video-6.75s.jpg', 'Verquirlte Eier fließen aus einer Schüssel in die Form'],
+      ['./assets/suesskartoffel-quiche/video-8.5s.jpg', 'Gebackene Quiche mit goldbraunem Rand in der Form'],
+      ['./assets/suesskartoffel-quiche/video-10s.jpg', 'Die in Streifen geschnittene Quiche von oben'],
+      ['./assets/suesskartoffel-quiche/video-11s.jpg', 'Ein Stück zeigt den Süßkartoffelboden unter der Füllung'],
+    ],
+    ingredients: [
+      [
+        'Boden',
+        ['3 Süßkartoffeln'],
+      ],
+      [
+        'Füllung',
+        ['250 g gekochte Kichererbsen', '1 große Handvoll gehackter Spinat', '2 Frühlingszwiebeln', '1 Handvoll zerbröselter Feta', '5 Eier', 'Gewürze nach Geschmack'],
+      ],
+    ],
+    steps: [
+      {
+        title: 'Süßkartoffeln garen',
+        text: '3 Süßkartoffeln weich kochen. Den Backofen auf 180 °C vorheizen und eine Kastenform mit Backpapier auslegen.',
+      },
+      {
+        title: 'Boden formen',
+        text: 'Die 3 weichen Süßkartoffeln in die Form legen und mit der Unterseite eines Glases oder Bechers zerdrücken. Die Masse mit einem Löffel gleichmäßig verstreichen und an den Rändern etwas hochziehen.',
+        photos: [
+          ['./assets/suesskartoffel-quiche/video-0s.jpg', 'Eine Süßkartoffel wird in die mit Backpapier ausgelegte Kastenform gelegt'],
+          ['./assets/suesskartoffel-quiche/video-1s.jpg', 'Drei Süßkartoffeln liegen nebeneinander in der Form'],
+          ['./assets/suesskartoffel-quiche/video-1.25s.jpg', 'Ein Glas drückt die erste Süßkartoffel flach'],
+          ['./assets/suesskartoffel-quiche/video-1.75s.jpg', 'Der Glasboden zerdrückt die mittlere Süßkartoffel'],
+          ['./assets/suesskartoffel-quiche/video-2.25s.jpg', 'Die letzte Süßkartoffel wird flach gedrückt'],
+          ['./assets/suesskartoffel-quiche/video-2.75s.jpg', 'Ein Löffel streicht den Süßkartoffelboden glatt'],
+        ],
+      },
+      {
+        title: 'Optional vorbacken',
+        text: 'Für einen knusprigeren Boden die Süßkartoffelmasse bei 180 °C 25 Minuten vorbacken. Für einen weicheren Boden diesen Schritt überspringen.',
+        seconds: 25 * 60,
+      },
+      {
+        title: 'Füllung vorbereiten',
+        text: '1 große Handvoll Spinat hacken und 2 Frühlingszwiebeln in feine Ringe schneiden. 1 Handvoll Feta zerbröseln. 5 Eier verquirlen und nach Geschmack würzen.',
+      },
+      {
+        title: 'Quiche füllen',
+        text: '250 g gekochte Kichererbsen auf dem Boden verteilen. Nacheinander 1 große Handvoll gehackten Spinat, die Ringe von 2 Frühlingszwiebeln und 1 Handvoll zerbröselten Feta daraufgeben. Die 5 verquirlten Eier gleichmäßig darübergießen.',
+        photos: [
+          ['./assets/suesskartoffel-quiche/video-3.75s.jpg', 'Kichererbsen fallen aus einem Messbecher auf den Boden'],
+          ['./assets/suesskartoffel-quiche/video-4.25s.jpg', 'Spinat wird über die Kichererbsen gestreut'],
+          ['./assets/suesskartoffel-quiche/video-5.25s.jpg', 'Frühlingszwiebelringe auf dem Spinat'],
+          ['./assets/suesskartoffel-quiche/video-6s.jpg', 'Feta wird über der Füllung zerbröselt'],
+          ['./assets/suesskartoffel-quiche/video-6.75s.jpg', 'Verquirlte Eier fließen aus einer Schüssel in die Form'],
+          ['./assets/suesskartoffel-quiche/video-7.25s.jpg', 'Die Eier verteilen sich über Spinat und Feta'],
+        ],
+      },
+      {
+        title: 'Quiche backen',
+        text: 'Die gefüllte Quiche bei 180 °C 25–30 Minuten backen. Nach 25 Minuten prüfen, ob die Eier auch in der Mitte gestockt sind. Bei Bedarf bis zu 5 Minuten weiterbacken.',
+        seconds: 25 * 60,
+        photos: [
+          ['./assets/suesskartoffel-quiche/video-7.5s.jpg', 'Die gefüllte Quiche vor dem Backen'],
+          ['./assets/suesskartoffel-quiche/video-8.5s.jpg', 'Gebackene Quiche mit goldbraunem Rand in der Form'],
+        ],
+      },
+      {
+        title: 'In Stücke schneiden',
+        text: 'Die Quiche am Backpapier aus der Kastenform heben, quer in Streifen schneiden und servieren.',
+        photos: [
+          ['./assets/suesskartoffel-quiche/video-9s.jpg', 'Die Quiche wird quer in Stücke geschnitten'],
+          ['./assets/suesskartoffel-quiche/video-10s.jpg', 'Die in Streifen geschnittene Quiche von oben'],
+          ['./assets/suesskartoffel-quiche/video-11s.jpg', 'Ein Stück zeigt den Süßkartoffelboden unter der Füllung'],
+          ['./assets/suesskartoffel-quiche/video-12.75s.jpg', 'Ein aufgebrochenes Stück Quiche mit Spinat und Feta'],
+        ],
+      },
+    ],
+  },
 ];
